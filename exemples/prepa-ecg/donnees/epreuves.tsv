@@ -1,0 +1,236 @@
+id	annee	banque	epreuve	filieres	domaines	vue	sujet
+bce-2026-esh-hec	2026	BCE	ESH — ESSEC / HEC	ECG2	ESH	ecrits	Le court terme est-il l'ennemi du long terme ?
+bce-2026-esh-escp	2026	BCE	ESH — ESCP / SKEMA	ECG2	ESH	ecrits	Y a-t-il une limite à l'endettement public ?
+bce-2025-esh-hec	2025	BCE	ESH — ESSEC / HEC	ECG2	ESH	ecrits	Les fractures sociales affectent-elles la réalisation des équilibres économiques ?
+bce-2025-esh-escp	2025	BCE	ESH — ESCP / SKEMA	ECG2	ESH	ecrits	Comment la théorie économique appréhende-t-elle l'entreprise ?
+bce-2024-esh-hec	2024	BCE	ESH — ESSEC / HEC	ECG2	ESH	ecrits	Pourquoi et comment évaluer les politiques publiques ?
+bce-2024-esh-escp	2024	BCE	ESH — ESCP / SKEMA	ECG2	ESH	ecrits	L'ouverture au commerce international appartient-elle au passé ?
+bce-2023-esh-hec	2023	BCE	ESH — ESSEC / HEC	ECG2	ESH	ecrits	La décroissance peut-elle être compatible avec l'État-providence ?
+bce-2023-esh-escp	2023	BCE	ESH — ESCP / SKEMA	ECG2	ESH	ecrits	« Le premier objectif de la banque centrale est d'assurer la stabilité des prix »
+bce-2026-hgg-essec	2026	BCE	HGG — ESSEC	ECG2	HGG	ecrits	Vers une désoccidentalisation du monde ?
+bce-2026-hgg-escp	2026	BCE	HGG — ESCP	ECG2	HGG	ecrits	Nouvelles convoitises étrangères et reconfigurations des alliances internationales en Afrique
+bce-2025-hgg-essec	2025	BCE	HGG — ESSEC	ECG2	HGG	ecrits	Les arcs de crise dans le monde depuis le début de la guerre froide
+bce-2025-hgg-escp	2025	BCE	HGG — ESCP	ECG2	HGG	ecrits	La Chine, puissance rattrapée par ses vulnérabilités ?
+bce-2024-hgg-essec	2024	BCE	HGG — ESSEC	ECG2	HGG	ecrits	Globalisation et multiplication des frontières depuis 1990 : un paradoxe ?
+bce-2024-hgg-escp	2024	BCE	HGG — ESCP	ECG2	HGG	ecrits	Le changement climatique, un facteur de recomposition de la mondialisation
+bce-2024-hgg-gem	2024	BCE	HGG — GEM	ECG2	HGG	ecrits	Quelle place pour l'Union européenne dans l'espace méditerranéen ?
+bce-2023-hgg-essec	2023	BCE	HGG — ESSEC	ECG2	HGG	ecrits	La France, puissance d'influence mondiale ?
+bce-2023-hgg-escp	2023	BCE	HGG — ESCP	ECG2	HGG	ecrits	Instabilités et violences en Amérique latine
+bce-2023-hgg-gem	2023	BCE	HGG — GEM	ECG2	HGG	ecrits	Une guerre économique permet-elle de régler un différend international ?
+ecricome-2026-esh	2026	ECRICOME	ESH	ECG2	ESH	ecrits	1. Innovation et croissance (depuis le XIXe siècle) — 2. L'expérience historique nous a-t-elle appris ce qu'était une bonne stratégie de développement ?
+ecricome-2025-esh	2025	ECRICOME	ESH	ECG2	ESH	ecrits	1. Le pouvoir d'achat, instrument ou objectif ? — 2. Quelles sont les limites de la responsabilité des entreprises ?
+ecricome-2024-esh	2024	ECRICOME	ESH	ECG2	ESH	ecrits	1. La consommation, moteur principal de la croissance depuis le XIXe siècle ? — 2. Faut-il lutter contre les délocalisations ?
+ecricome-2023-esh	2023	ECRICOME	ESH	ECG2	ESH	ecrits	1. Le rôle des banques centrales dans les économies développées — 2. Qu'est-ce qu'un bon système monétaire international ?
+ecricome-2026-hgg	2026	ECRICOME	HGG	ECG2	HGG	ecrits	1. Les États-Unis et l'Amérique du Nord — 2. Du Tiers-Monde au « Sud global » : une unité impossible ?
+ecricome-2025-hgg	2025	ECRICOME	HGG	ECG2	HGG	ecrits	1. L'eau douce, enjeu de développement durable et de paix ? — 2. Construire une Europe de la défense depuis les années 1950
+ecricome-2024-hgg	2024	ECRICOME	HGG	ECG2	HGG	ecrits	1. L'Afrique au XXIe siècle : de nouvelles dépendances post-coloniales ? — 2. Sommes-nous entrés dans l'ère de la démondialisation ?
+ecricome-2023-hgg	2023	ECRICOME	HGG	ECG2	HGG	ecrits	1. Les firmes transnationales, auxiliaires ou concurrentes de la puissance des États ? — 2. Inde - Chine : partenaires ou rivales ?
+hec-2025-oral-esh	2025	BCE	Oral ESH — HEC	ECG2	ESH	oraux	
+hec-2024-oral-esh	2024	BCE	Oral ESH — HEC	ECG2	ESH	oraux	
+hec-2023-oral-esh	2023	BCE	Oral ESH — HEC	ECG2	ESH	oraux	
+hec-2025-oral-hgg	2025	BCE	Oral HGG — HEC	ECG2	HGG	oraux	
+hec-2024-oral-hgg	2024	BCE	Oral HGG — HEC	ECG2	HGG	oraux	
+hec-2023-oral-hgg	2023	BCE	Oral HGG — HEC	ECG2	HGG	oraux	
+bce-2026-cg-audencia	2026	BCE	Culture générale — Audencia	ECG2 ECT	CG	ecrits	
+bce-2026-cg-edhec	2026	BCE	Culture générale — EDHEC / ESSEC	ECG2 ECT	CG	ecrits	
+bce-2026-cg-emlyon	2026	BCE	Culture générale — emlyon / HEC	ECG2 ECT	CG	ecrits	
+bce-2026-cg-excelia	2026	BCE	Culture générale — Excelia	ECT	CG	ecrits	
+bce-2026-ecodroit-essec	2026	BCE	Économie-droit — ESSEC	ECT	ED	ecrits	
+bce-2026-ecodroit-scbs	2026	BCE	Économie-droit — SCBS	ECT	ED	ecrits	
+bce-2026-lva-elvi	2026	BCE	Langue vivante A — ELVi	ECG2 ECT	LV	ecrits	
+bce-2026-lvb-elvi	2026	BCE	Langue vivante B — ELVi	ECG2 ECT	LV	ecrits	
+bce-2026-maths-appli-edhec	2026	BCE	Maths appliquées — EDHEC	ECG2	MATHS	ecrits	
+bce-2026-maths-appli-emlyon	2026	BCE	Maths appliquées — emlyon	ECG2	MATHS	ecrits	
+bce-2026-maths-appli-hec	2026	BCE	Maths appliquées — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2026-maths-appli2-essec	2026	BCE	Maths appliquées 2 — ESSEC	ECG2	MATHS	ecrits	
+bce-2026-maths-appro-edhec	2026	BCE	Maths approfondies — EDHEC	ECG2	MATHS	ecrits	
+bce-2026-maths-appro-emlyon	2026	BCE	Maths approfondies — emlyon	ECG2	MATHS	ecrits	
+bce-2026-maths-appro-hec	2026	BCE	Maths approfondies — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2026-maths-appro2-hec	2026	BCE	Maths approfondies 2 — ESCP / HEC	ECG2	MATHS	ecrits	
+bce-2026-maths-ect-bsb	2026	BCE	Maths ECT — BSB	ECT	MATHS	ecrits	
+bce-2026-maths-ect-escp	2026	BCE	Maths ECT — ESCP	ECT	MATHS	ecrits	
+bce-2026-msg-hec	2026	BCE	Management — HEC	ECT	MSG	ecrits	
+bce-2026-msg-inseec	2026	BCE	Management — INSEEC / EM Normandie	ECT	MSG	ecrits	
+bce-2026-resume-icn	2026	BCE	Résumé de texte — ICN / ISC	ECT	CG	ecrits	
+bce-2026-synthese-escp	2026	BCE	Synthèse de textes — ESCP / HEC	ECG2 ECT	CG	ecrits	
+ecricome-2026-cg	2026	ECRICOME	Culture générale	ECG2 ECT	CG	ecrits	
+ecricome-2026-ecodroit	2026	ECRICOME	Économie-droit	ECT	ED	ecrits	
+ecricome-2026-lva	2026	ECRICOME	Langue vivante A	ECG2 ECT	LV	ecrits	
+ecricome-2026-lvb	2026	ECRICOME	Langue vivante B	ECG2 ECT	LV	ecrits	
+ecricome-2026-maths-appli	2026	ECRICOME	Maths appliquées	ECG2	MATHS	ecrits	
+ecricome-2026-maths-appro	2026	ECRICOME	Maths approfondies	ECG2	MATHS	ecrits	
+ecricome-2026-maths-ect	2026	ECRICOME	Maths ECT	ECT	MATHS	ecrits	
+ecricome-2026-msg	2026	ECRICOME	Management	ECT	MSG	ecrits	
+bce-2025-cg-audencia	2025	BCE	Culture générale — Audencia	ECG2 ECT	CG	ecrits	
+bce-2025-cg-edhec	2025	BCE	Culture générale — EDHEC / ESSEC	ECG2 ECT	CG	ecrits	
+bce-2025-cg-emlyon	2025	BCE	Culture générale — emlyon / HEC	ECG2 ECT	CG	ecrits	
+bce-2025-cg-excelia	2025	BCE	Culture générale — Excelia	ECT	CG	ecrits	
+bce-2025-ecodroit-essec	2025	BCE	Économie-droit — ESSEC	ECT	ED	ecrits	
+bce-2025-ecodroit-scbs	2025	BCE	Économie-droit — SCBS	ECT	ED	ecrits	
+bce-2025-lva-elvi	2025	BCE	Langue vivante A — ELVi	ECG2 ECT	LV	ecrits	
+bce-2025-lvb-elvi	2025	BCE	Langue vivante B — ELVi	ECG2 ECT	LV	ecrits	
+bce-2025-maths-appli-edhec	2025	BCE	Maths appliquées — EDHEC	ECG2	MATHS	ecrits	
+bce-2025-maths-appli-emlyon	2025	BCE	Maths appliquées — emlyon	ECG2	MATHS	ecrits	
+bce-2025-maths-appli-hec	2025	BCE	Maths appliquées — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2025-maths-appli2-essec	2025	BCE	Maths appliquées 2 — ESSEC	ECG2	MATHS	ecrits	
+bce-2025-maths-appro-edhec	2025	BCE	Maths approfondies — EDHEC	ECG2	MATHS	ecrits	
+bce-2025-maths-appro-emlyon	2025	BCE	Maths approfondies — emlyon	ECG2	MATHS	ecrits	
+bce-2025-maths-appro-hec	2025	BCE	Maths approfondies — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2025-maths-appro2-hec	2025	BCE	Maths approfondies 2 — ESCP / HEC	ECG2	MATHS	ecrits	
+bce-2025-maths-ect-bsb	2025	BCE	Maths ECT — BSB	ECT	MATHS	ecrits	
+bce-2025-maths-ect-escp	2025	BCE	Maths ECT — ESCP	ECT	MATHS	ecrits	
+bce-2025-msg-hec	2025	BCE	Management — HEC	ECT	MSG	ecrits	
+bce-2025-msg-inseec	2025	BCE	Management — INSEEC / EM Normandie	ECT	MSG	ecrits	
+bce-2025-resume-icn	2025	BCE	Résumé de texte — ICN / ISC	ECT	CG	ecrits	
+bce-2025-synthese-escp	2025	BCE	Synthèse de textes — ESCP / HEC	ECG2 ECT	CG	ecrits	
+ecricome-2025-cg	2025	ECRICOME	Culture générale	ECG2 ECT	CG	ecrits	
+ecricome-2025-ecodroit	2025	ECRICOME	Économie-droit	ECT	ED	ecrits	
+ecricome-2025-lva	2025	ECRICOME	Langue vivante A	ECG2 ECT	LV	ecrits	
+ecricome-2025-lvb	2025	ECRICOME	Langue vivante B	ECG2 ECT	LV	ecrits	
+ecricome-2025-maths-appli	2025	ECRICOME	Maths appliquées	ECG2	MATHS	ecrits	
+ecricome-2025-maths-appro	2025	ECRICOME	Maths approfondies	ECG2	MATHS	ecrits	
+ecricome-2025-maths-ect	2025	ECRICOME	Maths ECT	ECT	MATHS	ecrits	
+ecricome-2025-msg	2025	ECRICOME	Management	ECT	MSG	ecrits	
+bce-2024-cg-audencia	2024	BCE	Culture générale — Audencia	ECG2 ECT	CG	ecrits	
+bce-2024-cg-edhec	2024	BCE	Culture générale — EDHEC / ESSEC	ECG2 ECT	CG	ecrits	
+bce-2024-cg-emlyon	2024	BCE	Culture générale — emlyon / HEC	ECG2 ECT	CG	ecrits	
+bce-2024-cg-excelia	2024	BCE	Culture générale — Excelia	ECT	CG	ecrits	
+bce-2024-ecodroit-essec	2024	BCE	Économie-droit — ESSEC	ECT	ED	ecrits	
+bce-2024-ecodroit-scbs	2024	BCE	Économie-droit — SCBS	ECT	ED	ecrits	
+bce-2024-lva-elvi	2024	BCE	Langue vivante A — ELVi	ECG2 ECT	LV	ecrits	
+bce-2024-lvb-elvi	2024	BCE	Langue vivante B — ELVi	ECG2 ECT	LV	ecrits	
+bce-2024-maths-appli-edhec	2024	BCE	Maths appliquées — EDHEC	ECG2	MATHS	ecrits	
+bce-2024-maths-appli-emlyon	2024	BCE	Maths appliquées — emlyon	ECG2	MATHS	ecrits	
+bce-2024-maths-appli-hec	2024	BCE	Maths appliquées — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2024-maths-appli2-essec	2024	BCE	Maths appliquées 2 — ESSEC	ECG2	MATHS	ecrits	
+bce-2024-maths-appro-edhec	2024	BCE	Maths approfondies — EDHEC	ECG2	MATHS	ecrits	
+bce-2024-maths-appro-emlyon	2024	BCE	Maths approfondies — emlyon	ECG2	MATHS	ecrits	
+bce-2024-maths-appro-hec	2024	BCE	Maths approfondies — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2024-maths-appro2-hec	2024	BCE	Maths approfondies 2 — ESCP / HEC	ECG2	MATHS	ecrits	
+bce-2024-maths-ect-bsb	2024	BCE	Maths ECT — BSB	ECT	MATHS	ecrits	
+bce-2024-maths-ect-escp	2024	BCE	Maths ECT — ESCP	ECT	MATHS	ecrits	
+bce-2024-msg-hec	2024	BCE	Management — HEC	ECT	MSG	ecrits	
+bce-2024-msg-inseec	2024	BCE	Management — INSEEC / EM Normandie	ECT	MSG	ecrits	
+bce-2024-resume-icn	2024	BCE	Résumé de texte — ICN / ISC	ECT	CG	ecrits	
+bce-2024-synthese-escp	2024	BCE	Synthèse de textes — ESCP / HEC	ECG2 ECT	CG	ecrits	
+ecricome-2024-cg	2024	ECRICOME	Culture générale	ECG2 ECT	CG	ecrits	
+ecricome-2024-ecodroit	2024	ECRICOME	Économie-droit	ECT	ED	ecrits	
+ecricome-2024-lva	2024	ECRICOME	Langue vivante A	ECG2 ECT	LV	ecrits	
+ecricome-2024-lvb	2024	ECRICOME	Langue vivante B	ECG2 ECT	LV	ecrits	
+ecricome-2024-maths-appli	2024	ECRICOME	Maths appliquées	ECG2	MATHS	ecrits	
+ecricome-2024-maths-appro	2024	ECRICOME	Maths approfondies	ECG2	MATHS	ecrits	
+ecricome-2024-maths-ect	2024	ECRICOME	Maths ECT	ECT	MATHS	ecrits	
+ecricome-2024-msg	2024	ECRICOME	Management	ECT	MSG	ecrits	
+bce-2023-cg-audencia	2023	BCE	Culture générale — Audencia	ECG2 ECT	CG	ecrits	
+bce-2023-cg-edhec	2023	BCE	Culture générale — EDHEC / ESSEC	ECG2 ECT	CG	ecrits	
+bce-2023-cg-emlyon	2023	BCE	Culture générale — emlyon / HEC	ECG2 ECT	CG	ecrits	
+bce-2023-cg-excelia	2023	BCE	Culture générale — Excelia	ECT	CG	ecrits	
+bce-2023-ecodroit-essec	2023	BCE	Économie-droit — ESSEC	ECT	ED	ecrits	
+bce-2023-ecodroit-scbs	2023	BCE	Économie-droit — SCBS	ECT	ED	ecrits	
+bce-2023-lva-elvi	2023	BCE	Langue vivante A — ELVi	ECG2 ECT	LV	ecrits	
+bce-2023-lva-iena	2023	BCE	Langue vivante A — IENA	ECG2 ECT	LV	ecrits	
+bce-2023-lvb-elvi	2023	BCE	Langue vivante B — ELVi	ECG2 ECT	LV	ecrits	
+bce-2023-lvb-iena	2023	BCE	Langue vivante B — IENA	ECG2 ECT	LV	ecrits	
+bce-2023-maths-appli-edhec	2023	BCE	Maths appliquées — EDHEC	ECG2	MATHS	ecrits	
+bce-2023-maths-appli-emlyon	2023	BCE	Maths appliquées — emlyon	ECG2	MATHS	ecrits	
+bce-2023-maths-appli-hec	2023	BCE	Maths appliquées — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2023-maths-appli-hec-0	2023	BCE	Maths appliquées — ESSEC / HEC (sujet zéro)	ECG2	MATHS	ecrits	
+bce-2023-maths-appli2-essec	2023	BCE	Maths appliquées 2 — ESSEC	ECG2	MATHS	ecrits	
+bce-2023-maths-appro-edhec	2023	BCE	Maths approfondies — EDHEC	ECG2	MATHS	ecrits	
+bce-2023-maths-appro-emlyon	2023	BCE	Maths approfondies — emlyon	ECG2	MATHS	ecrits	
+bce-2023-maths-appro-hec	2023	BCE	Maths approfondies — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2023-maths-appro-hec-0	2023	BCE	Maths approfondies — ESSEC / HEC (sujet zéro)	ECG2	MATHS	ecrits	
+bce-2023-maths-appro2-hec	2023	BCE	Maths approfondies 2 — ESCP / HEC	ECG2	MATHS	ecrits	
+bce-2023-maths-ect-bsb	2023	BCE	Maths ECT — BSB	ECT	MATHS	ecrits	
+bce-2023-maths-ect-escp	2023	BCE	Maths ECT — ESCP	ECT	MATHS	ecrits	
+bce-2023-msg-hec	2023	BCE	Management — HEC	ECT	MSG	ecrits	
+bce-2023-msg-inseec	2023	BCE	Management — INSEEC / EM Normandie	ECT	MSG	ecrits	
+bce-2023-resume-icn	2023	BCE	Résumé de texte — ICN / ISC	ECT	CG	ecrits	
+bce-2023-synthese-escp	2023	BCE	Synthèse de textes — ESCP / HEC	ECG2 ECT	CG	ecrits	
+ecricome-2023-cg	2023	ECRICOME	Culture générale	ECG2 ECT	CG	ecrits	
+ecricome-2023-ecodroit	2023	ECRICOME	Économie-droit	ECT	ED	ecrits	
+ecricome-2023-lva	2023	ECRICOME	Langue vivante A	ECG2 ECT	LV	ecrits	
+ecricome-2023-lvb	2023	ECRICOME	Langue vivante B	ECG2 ECT	LV	ecrits	
+ecricome-2023-maths-appli	2023	ECRICOME	Maths appliquées	ECG2	MATHS	ecrits	
+ecricome-2023-maths-appro	2023	ECRICOME	Maths approfondies	ECG2	MATHS	ecrits	
+ecricome-2023-maths-ect	2023	ECRICOME	Maths ECT	ECT	MATHS	ecrits	
+ecricome-2023-msg	2023	ECRICOME	Management	ECT	MSG	ecrits	
+bce-2022-cg-edhec	2022	BCE	Culture générale — EDHEC / ESSEC	ECG2 ECT	CG	ecrits	
+bce-2022-cg-emlyon	2022	BCE	Culture générale — emlyon / HEC	ECG2 ECT	CG	ecrits	
+bce-2022-cg-excelia	2022	BCE	Culture générale — Excelia	ECT	CG	ecrits	
+bce-2022-contraction-hec	2022	BCE	Contraction de texte — HEC	ECG2 ECT	CG	ecrits	
+bce-2022-ecodroit-essec	2022	BCE	Économie-droit — ESSEC	ECT	ED	ecrits	
+bce-2022-ecodroit-scbs	2022	BCE	Économie-droit — SCBS	ECT	ED	ecrits	
+bce-2022-esh-escp	2022	BCE	ESH — ESCP / SKEMA	ECG2	ESH	ecrits	
+bce-2022-esh-hec	2022	BCE	ESH — ESSEC / HEC	ECG2	ESH	ecrits	
+bce-2022-hgg-escp	2022	BCE	HGG — ESCP	ECG2	HGG	ecrits	
+bce-2022-hgg-essec	2022	BCE	HGG — ESSEC	ECG2	HGG	ecrits	
+bce-2022-hgg-gem	2022	BCE	HGG — GEM	ECG2	HGG	ecrits	
+bce-2022-lva-elvi	2022	BCE	Langue vivante A — ELVi	ECG2 ECT	LV	ecrits	
+bce-2022-lva-iena	2022	BCE	Langue vivante A — IENA	ECG2 ECT	LV	ecrits	
+bce-2022-lvb-elvi	2022	BCE	Langue vivante B — ELVi	ECG2 ECT	LV	ecrits	
+bce-2022-lvb-iena	2022	BCE	Langue vivante B — IENA	ECG2 ECT	LV	ecrits	
+bce-2022-maths-appli-edhec	2022	BCE	Maths appliquées (ECE) — EDHEC	ECG2	MATHS	ecrits	
+bce-2022-maths-appli-emlyon	2022	BCE	Maths appliquées (ECE) — emlyon	ECG2	MATHS	ecrits	
+bce-2022-maths-appli-hec	2022	BCE	Maths appliquées (ECE) — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2022-maths-appli2-essec	2022	BCE	Maths appliquées 2 (ECE) — ESSEC	ECG2	MATHS	ecrits	
+bce-2022-maths-appro-edhec	2022	BCE	Maths approfondies (ECS) — EDHEC	ECG2	MATHS	ecrits	
+bce-2022-maths-appro-emlyon	2022	BCE	Maths approfondies (ECS) — emlyon	ECG2	MATHS	ecrits	
+bce-2022-maths-appro-hec	2022	BCE	Maths approfondies (ECS) — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2022-maths-appro2-hec	2022	BCE	Maths approfondies 2 (ECS) — ESCP / HEC	ECG2	MATHS	ecrits	
+bce-2022-maths-ect-bsb	2022	BCE	Maths ECT — BSB	ECT	MATHS	ecrits	
+bce-2022-maths-ect-escp	2022	BCE	Maths ECT — ESCP	ECT	MATHS	ecrits	
+bce-2022-msg-hec	2022	BCE	Management — HEC	ECT	MSG	ecrits	
+bce-2022-msg-inseec	2022	BCE	Management — INSEEC / EM Normandie	ECT	MSG	ecrits	
+bce-2022-resume-icn	2022	BCE	Résumé de texte — ICN / ISC	ECT	CG	ecrits	
+bce-2022-synthese-escp	2022	BCE	Synthèse de textes — ESCP / HEC	ECG2 ECT	CG	ecrits	
+ecricome-2022-cg	2022	ECRICOME	Culture générale	ECG2 ECT	CG	ecrits	
+ecricome-2022-ecodroit	2022	ECRICOME	Économie-droit	ECT	ED	ecrits	
+ecricome-2022-esh	2022	ECRICOME	ESH	ECG2	ESH	ecrits	
+ecricome-2022-hgg	2022	ECRICOME	HGG	ECG2	HGG	ecrits	
+ecricome-2022-lva	2022	ECRICOME	Langue vivante A	ECG2 ECT	LV	ecrits	
+ecricome-2022-lvb	2022	ECRICOME	Langue vivante B	ECG2 ECT	LV	ecrits	
+ecricome-2022-maths-appli	2022	ECRICOME	Maths appliquées (ECE)	ECG2	MATHS	ecrits	
+ecricome-2022-maths-appro	2022	ECRICOME	Maths approfondies (ECS)	ECG2	MATHS	ecrits	
+ecricome-2022-maths-ect	2022	ECRICOME	Maths ECT	ECT	MATHS	ecrits	
+ecricome-2022-msg	2022	ECRICOME	Management	ECT	MSG	ecrits	
+bce-2021-cg-edhec	2021	BCE	Culture générale — EDHEC / ESSEC	ECG2 ECT	CG	ecrits	
+bce-2021-cg-emlyon	2021	BCE	Culture générale — emlyon / HEC	ECG2 ECT	CG	ecrits	
+bce-2021-cg-excelia	2021	BCE	Culture générale — Excelia	ECT	CG	ecrits	
+bce-2021-contraction-hec	2021	BCE	Contraction de texte — HEC	ECG2 ECT	CG	ecrits	
+bce-2021-ecodroit-essec	2021	BCE	Économie-droit — ESSEC	ECT	ED	ecrits	
+bce-2021-ecodroit-scbs	2021	BCE	Économie-droit — SCBS	ECT	ED	ecrits	
+bce-2021-esh-escp	2021	BCE	ESH — ESCP / SKEMA	ECG2	ESH	ecrits	
+bce-2021-esh-essec	2021	BCE	ESH — ESSEC	ECG2	ESH	ecrits	
+bce-2021-esh-hec-seul	2021	BCE	ESH — HEC	ECG2	ESH	ecrits	
+bce-2021-hgg-escp	2021	BCE	HGG — ESCP	ECG2	HGG	ecrits	
+bce-2021-hgg-essec	2021	BCE	HGG — ESSEC	ECG2	HGG	ecrits	
+bce-2021-hgg-gem	2021	BCE	HGG — GEM	ECG2	HGG	ecrits	
+bce-2021-lva-elvi	2021	BCE	Langue vivante A — ELVi	ECG2 ECT	LV	ecrits	
+bce-2021-lva-iena	2021	BCE	Langue vivante A — IENA	ECG2 ECT	LV	ecrits	
+bce-2021-lvb-elvi	2021	BCE	Langue vivante B — ELVi	ECG2 ECT	LV	ecrits	
+bce-2021-lvb-iena	2021	BCE	Langue vivante B — IENA	ECG2 ECT	LV	ecrits	
+bce-2021-maths-appli-edhec	2021	BCE	Maths appliquées (ECE) — EDHEC	ECG2	MATHS	ecrits	
+bce-2021-maths-appli-emlyon	2021	BCE	Maths appliquées (ECE) — emlyon	ECG2	MATHS	ecrits	
+bce-2021-maths-appli-hec	2021	BCE	Maths appliquées (ECE) — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2021-maths-appli2-essec	2021	BCE	Maths appliquées 2 (ECE) — ESSEC	ECG2	MATHS	ecrits	
+bce-2021-maths-appro-edhec	2021	BCE	Maths approfondies (ECS) — EDHEC	ECG2	MATHS	ecrits	
+bce-2021-maths-appro-emlyon	2021	BCE	Maths approfondies (ECS) — emlyon	ECG2	MATHS	ecrits	
+bce-2021-maths-appro-hec	2021	BCE	Maths approfondies (ECS) — ESSEC / HEC	ECG2	MATHS	ecrits	
+bce-2021-maths-appro2-hec	2021	BCE	Maths approfondies 2 (ECS) — ESCP / HEC	ECG2	MATHS	ecrits	
+bce-2021-maths-ect-bsb	2021	BCE	Maths ECT — BSB	ECT	MATHS	ecrits	
+bce-2021-maths-ect-escp	2021	BCE	Maths ECT — ESCP	ECT	MATHS	ecrits	
+bce-2021-msg-hec	2021	BCE	Management — HEC	ECT	MSG	ecrits	
+bce-2021-msg-inseec	2021	BCE	Management — INSEEC / EM Normandie	ECT	MSG	ecrits	
+bce-2021-resume-icn	2021	BCE	Résumé de texte — ICN / ISC	ECT	CG	ecrits	
+bce-2021-synthese-escp	2021	BCE	Synthèse de textes — ESCP / HEC	ECG2 ECT	CG	ecrits	
+ecricome-2021-cg	2021	ECRICOME	Culture générale	ECG2 ECT	CG	ecrits	
+ecricome-2021-ecodroit	2021	ECRICOME	Économie-droit	ECT	ED	ecrits	
+ecricome-2021-esh	2021	ECRICOME	ESH	ECG2	ESH	ecrits	
+ecricome-2021-hgg	2021	ECRICOME	HGG	ECG2	HGG	ecrits	
+ecricome-2021-lva	2021	ECRICOME	Langue vivante A	ECG2 ECT	LV	ecrits	
+ecricome-2021-lvb	2021	ECRICOME	Langue vivante B	ECG2 ECT	LV	ecrits	
+ecricome-2021-maths-appli	2021	ECRICOME	Maths appliquées (ECE)	ECG2	MATHS	ecrits	
+ecricome-2021-maths-appro	2021	ECRICOME	Maths approfondies (ECS)	ECG2	MATHS	ecrits	
+ecricome-2021-maths-ect	2021	ECRICOME	Maths ECT	ECT	MATHS	ecrits	
+ecricome-2021-msg	2021	ECRICOME	Management	ECT	MSG	ecrits	

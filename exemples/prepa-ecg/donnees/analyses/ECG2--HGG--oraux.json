@@ -1,0 +1,24 @@
+{
+ "texte": "Rapports de l'oral de HEC, 2023 à 2025 : un sujet imposé, trente minutes de préparation, dix minutes d'exposé, dix minutes d'entretien.",
+ "conseils": [
+  {
+   "titre": "Gérer les dix minutes",
+   "texte": "Une troisième partie commencée à neuf minutes, une conclusion à 9 min 50 : l'exposé est jugé mal conduit.",
+   "epreuves": [
+    "hec-2025-oral-hgg"
+   ]
+  },
+  {
+   "titre": "Annoncer le plan et marquer les transitions",
+   "texte": "Le jury y tient chaque année.",
+   "epreuves": [
+    "hec-2025-oral-hgg",
+    "hec-2024-oral-hgg"
+   ]
+  }
+ ],
+ "erreurs": [
+  "Accroche sans lien avec le sujet.",
+  "Afrique, Inde et France mal connues (2025)."
+ ]
+}

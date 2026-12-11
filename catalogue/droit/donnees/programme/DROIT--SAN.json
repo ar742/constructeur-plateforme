@@ -1,0 +1,25 @@
+{
+ "chapitres": [
+  {
+   "id": "droitsanc1",
+   "num": "I",
+   "titre": "Droits des patients et responsabilité médicale",
+   "notions": [],
+   "mots": "patient consentement médecin secret médical ONIAM aléa faute hôpital"
+  },
+  {
+   "id": "droitsanc2",
+   "num": "II",
+   "titre": "Bioéthique",
+   "notions": [],
+   "mots": "bioéthique embryon procréation don organes fin de vie génétique"
+  },
+  {
+   "id": "droitsanc3",
+   "num": "III",
+   "titre": "Système de santé et produits de santé",
+   "notions": [],
+   "mots": "hôpital agence régionale santé médicament assurance maladie pharmacie"
+  }
+ ]
+}

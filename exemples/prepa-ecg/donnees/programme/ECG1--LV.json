@@ -1,0 +1,140 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/0/spe776_annexe_1373640.pdf#page=134",
+  "titre": "Programme officiel ECG (BO spécial n° 1 du 11 février 2021) — langues vivantes"
+ },
+ "chapitres": [
+  {
+   "id": "l101",
+   "num": "1",
+   "titre": "Traduction : version et thème",
+   "partie": "Les épreuves",
+   "notions": [
+    {
+     "id": "l101n1",
+     "titre": "Version"
+    },
+    {
+     "id": "l101n2",
+     "titre": "Thème"
+    }
+   ],
+   "mots": "traduction version thème traduire translation"
+  },
+  {
+   "id": "l102",
+   "num": "2",
+   "titre": "Compréhension, essai et synthèse",
+   "partie": "Les épreuves",
+   "notions": [
+    {
+     "id": "l102n1",
+     "titre": "Compréhension et réponse argumentée"
+    },
+    {
+     "id": "l102n2",
+     "titre": "Essai"
+    }
+   ],
+   "mots": "essai expression écrite compréhension synthèse de documents essay summary"
+  },
+  {
+   "id": "l103",
+   "num": "3",
+   "titre": "Oraux de langue",
+   "partie": "Les épreuves",
+   "notions": [
+    {
+     "id": "l103n1",
+     "titre": "Colles et oraux"
+    }
+   ],
+   "mots": "oral colle vidéo prononciation phonologie compte rendu"
+  },
+  {
+   "id": "l104",
+   "num": "4",
+   "titre": "Grammaire et vocabulaire",
+   "partie": "Langue",
+   "notions": [
+    {
+     "id": "l104n1",
+     "titre": "Grammaire"
+    },
+    {
+     "id": "l104n2",
+     "titre": "Vocabulaire"
+    }
+   ],
+   "mots": "grammaire vocabulaire lexique conjugaison verbes syntaxe"
+  },
+  {
+   "id": "l105",
+   "num": "5",
+   "titre": "Monde anglophone",
+   "partie": "Civilisation",
+   "notions": [
+    {
+     "id": "l105n1",
+     "titre": "Royaume-Uni et Irlande"
+    },
+    {
+     "id": "l105n2",
+     "titre": "États-Unis"
+    }
+   ],
+   "mots": "anglais royaume-uni angleterre états-unis britannique américain brexit irlande commonwealth trump londres civilisation anglophone"
+  },
+  {
+   "id": "l106",
+   "num": "6",
+   "titre": "Monde hispanophone",
+   "partie": "Civilisation",
+   "notions": [
+    {
+     "id": "l106n1",
+     "titre": "Espagne"
+    },
+    {
+     "id": "l106n2",
+     "titre": "Amérique latine"
+    }
+   ],
+   "mots": "espagnol espagne amérique latine mexique argentine chili colombie catalogne cuba hispanique"
+  },
+  {
+   "id": "l107",
+   "num": "7",
+   "titre": "Monde germanophone",
+   "partie": "Civilisation",
+   "notions": [
+    {
+     "id": "l107n1",
+     "titre": "Allemagne"
+    },
+    {
+     "id": "l107n2",
+     "titre": "Autriche et Suisse"
+    }
+   ],
+   "mots": "allemand allemagne berlin autriche suisse bundestag germanophone réunification"
+  },
+  {
+   "id": "l108",
+   "num": "8",
+   "titre": "Autres langues",
+   "partie": "Civilisation",
+   "notions": [
+    {
+     "id": "l108n1",
+     "titre": "Italien, portugais"
+    },
+    {
+     "id": "l108n2",
+     "titre": "Arabe, chinois, russe, japonais"
+    }
+   ],
+   "mots": "italien portugais arabe chinois russe japonais italie brésil chine russie"
+  }
+ ]
+}

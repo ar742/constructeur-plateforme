@@ -1,0 +1,12 @@
+# Les sites construits restent sur l’ordinateur de leur auteur
+projets/*
+!projets/LISEZ-MOI.txt
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
+exemples/*/site/
+exemples/*/export/
+exemples/*/controles/
+exemples/*/courriels/

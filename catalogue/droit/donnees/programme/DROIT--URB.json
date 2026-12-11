@@ -1,0 +1,25 @@
+{
+ "chapitres": [
+  {
+   "id": "droiturbc1",
+   "num": "I",
+   "titre": "Droit de l'urbanisme",
+   "notions": [],
+   "mots": "PLU permis construire aménagement préemption expropriation littoral"
+  },
+  {
+   "id": "droiturbc2",
+   "num": "II",
+   "titre": "Droit de l'environnement",
+   "notions": [],
+   "mots": "environnement installation classée évaluation Charte précaution pollution climat biodiversité"
+  },
+  {
+   "id": "droiturbc3",
+   "num": "III",
+   "titre": "Construction, copropriété et immobilier",
+   "notions": [],
+   "mots": "construction décennale copropriété syndic promoteur maître ouvrage"
+  }
+ ]
+}

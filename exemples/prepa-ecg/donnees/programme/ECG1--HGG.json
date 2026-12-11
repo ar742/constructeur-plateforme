@@ -1,0 +1,128 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/0/spe776_annexe_1373640.pdf#page=127",
+  "titre": "Programme officiel ECG (BO spécial n° 1 du 11 février 2021)"
+ },
+ "chapitres": [
+  {
+   "id": "h11",
+   "num": "I.1",
+   "titre": "Panorama géopolitique du monde de 1913 à la fin de la guerre froide",
+   "partie": "Module I — Les grandes mutations du monde de 1913 à nos jours",
+   "notions": [
+    {
+     "id": "h111",
+     "titre": "Géopolitique et relations internationales : une introduction"
+    },
+    {
+     "id": "h112",
+     "titre": "Tableaux géopolitiques du monde en 1913, 1939 et 1945"
+    },
+    {
+     "id": "h113",
+     "titre": "Géopolitique de la guerre froide, de la décolonisation et des conflits jusqu'aux années 1990"
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "num": "I.2",
+   "titre": "Le monde depuis les années 1990 : ruptures et recompositions",
+   "partie": "Module I — Les grandes mutations du monde de 1913 à nos jours",
+   "notions": [
+    {
+     "id": "h121",
+     "titre": "Tableau géopolitique du monde à la fin de la guerre froide"
+    },
+    {
+     "id": "h122",
+     "titre": "Le monde actuel : ordre et désordre, émergences, espaces de paix et de guerres"
+    },
+    {
+     "id": "h123",
+     "titre": "La gouvernance mondiale : crises et redéfinitions"
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "num": "I.3",
+   "titre": "L'économie mondiale d'un siècle à l'autre",
+   "partie": "Module I — Les grandes mutations du monde de 1913 à nos jours",
+   "notions": [
+    {
+     "id": "h131",
+     "titre": "La croissance et le développement : une introduction"
+    },
+    {
+     "id": "h132",
+     "titre": "Économie, croissance et sociétés dans les pays occidentaux de 1913 à 1945"
+    },
+    {
+     "id": "h133",
+     "titre": "Les modèles de croissance de 1945 à nos jours"
+    }
+   ]
+  },
+  {
+   "id": "h21",
+   "num": "II.1",
+   "titre": "La mondialisation : acteurs, dynamiques et espaces",
+   "partie": "Module II — Mondialisation, développement, France",
+   "notions": [
+    {
+     "id": "h211",
+     "titre": "La mondialisation : une introduction"
+    },
+    {
+     "id": "h212",
+     "titre": "Les acteurs et leurs stratégies"
+    },
+    {
+     "id": "h213",
+     "titre": "Nouvelles frontières, nouveaux territoires et limites de la mondialisation"
+    }
+   ]
+  },
+  {
+   "id": "h22",
+   "num": "II.2",
+   "titre": "Les défis du développement et les enjeux d'un monde durable",
+   "partie": "Module II — Mondialisation, développement, France",
+   "notions": [
+    {
+     "id": "h221",
+     "titre": "Les défis géopolitiques et géoéconomiques du développement durable"
+    },
+    {
+     "id": "h222",
+     "titre": "Les ressources, un enjeu stratégique"
+    },
+    {
+     "id": "h223",
+     "titre": "Les défis du changement climatique"
+    }
+   ]
+  },
+  {
+   "id": "h23",
+   "num": "II.3",
+   "titre": "La France, une puissance en mutations depuis les années 1990",
+   "partie": "Module II — Mondialisation, développement, France",
+   "notions": [
+    {
+     "id": "h231",
+     "titre": "Un modèle entre héritages, crises et transformations"
+    },
+    {
+     "id": "h232",
+     "titre": "La France, une puissance européenne"
+    },
+    {
+     "id": "h233",
+     "titre": "La France, une puissance mondiale et maritime"
+    }
+   ]
+  }
+ ]
+}

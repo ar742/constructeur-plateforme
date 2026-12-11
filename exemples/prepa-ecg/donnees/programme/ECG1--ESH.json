@@ -1,0 +1,124 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/0/spe776_annexe_1373640.pdf#page=117",
+  "titre": "Programme officiel ECG (BO spécial n° 1 du 11 février 2021)"
+ },
+ "chapitres": [
+  {
+   "id": "e11",
+   "num": "1.1",
+   "titre": "Les fondements de l'économie",
+   "partie": "Module 1 — Les fondements de l'économie et de la sociologie",
+   "notions": [
+    {
+     "id": "e111",
+     "titre": "Les acteurs et les grandes fonctions de l'économie"
+    },
+    {
+     "id": "e112",
+     "titre": "La monnaie et le financement de l'économie"
+    },
+    {
+     "id": "e113",
+     "titre": "Les grands courants de la pensée économique depuis le XVIe siècle"
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "num": "1.2",
+   "titre": "Le comportement des agents et le fonctionnement du marché",
+   "partie": "Module 1 — Les fondements de l'économie et de la sociologie",
+   "notions": [
+    {
+     "id": "e121",
+     "titre": "L'équilibre micro-économique du producteur et du consommateur"
+    },
+    {
+     "id": "e122",
+     "titre": "L'offre, la demande et l'équilibre du marché en concurrence parfaite"
+    },
+    {
+     "id": "e123",
+     "titre": "Les défaillances de marché"
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "num": "1.3",
+   "titre": "Les fondements de la sociologie",
+   "partie": "Module 1 — Les fondements de l'économie et de la sociologie",
+   "notions": [
+    {
+     "id": "e131",
+     "titre": "Les grands courants de la pensée sociologique depuis le XIXe siècle"
+    },
+    {
+     "id": "e132",
+     "titre": "La pluralité des méthodes sociologiques"
+    }
+   ]
+  },
+  {
+   "id": "e21",
+   "num": "2.1",
+   "titre": "La croissance et le développement depuis le XIXe siècle",
+   "partie": "Module 2 — Croissance et développement du XIXe siècle à nos jours",
+   "notions": [
+    {
+     "id": "e211",
+     "titre": "La croissance économique"
+    },
+    {
+     "id": "e212",
+     "titre": "Inégalités et stratégies de développement"
+    },
+    {
+     "id": "e213",
+     "titre": "La soutenabilité de la croissance et du développement"
+    }
+   ]
+  },
+  {
+   "id": "e22",
+   "num": "2.2",
+   "titre": "Les transformations des structures économiques, sociales et démographiques",
+   "partie": "Module 2 — Croissance et développement du XIXe siècle à nos jours",
+   "notions": [
+    {
+     "id": "e221",
+     "titre": "Les transformations des structures économiques et financières"
+    },
+    {
+     "id": "e222",
+     "titre": "Mobilité sociale et transformations des structures sociales"
+    },
+    {
+     "id": "e223",
+     "titre": "Transformations démographiques et évolution des modes de vie"
+    }
+   ]
+  },
+  {
+   "id": "e23",
+   "num": "2.3",
+   "titre": "Entreprise et organisations",
+   "partie": "Module 2 — Croissance et développement du XIXe siècle à nos jours",
+   "notions": [
+    {
+     "id": "e231",
+     "titre": "Les transformations de l'entreprise et de sa gouvernance depuis le XIXe siècle"
+    },
+    {
+     "id": "e232",
+     "titre": "Concurrence imparfaite et stratégies des firmes"
+    },
+    {
+     "id": "e233",
+     "titre": "Éléments de sociologie du travail et des organisations"
+    }
+   ]
+  }
+ ]
+}

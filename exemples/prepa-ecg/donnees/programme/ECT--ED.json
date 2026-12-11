@@ -1,0 +1,211 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-11-2-2021/30/1/spe788_annexe_1374301.pdf#page=40",
+  "titre": "Programme officiel ECT (BO spécial n° 1 du 11 février 2021) — droit et économie"
+ },
+ "chapitres": [
+  {
+   "id": "d101",
+   "num": "E1",
+   "titre": "Fondements et finalités de l'activité économique",
+   "partie": "Économie",
+   "notions": [
+    {
+     "id": "d101n1",
+     "titre": "Création de richesse"
+    },
+    {
+     "id": "d101n2",
+     "titre": "Transformations du système productif"
+    },
+    {
+     "id": "d101n3",
+     "titre": "Interdépendance des acteurs"
+    }
+   ],
+   "mots": "valeur ajoutée pib production agents économiques circuit système productif désindustrialisation productivité"
+  },
+  {
+   "id": "d102",
+   "num": "E2",
+   "titre": "L'économie de marché",
+   "partie": "Économie",
+   "notions": [
+    {
+     "id": "d102n1",
+     "titre": "Marché, prix et concurrence"
+    },
+    {
+     "id": "d102n2",
+     "titre": "Défaillances de marché et rôle de l'État"
+    }
+   ],
+   "mots": "marché prix concurrence offre demande monopole oligopole externalités biens publics asymétrie d'information politique de la concurrence"
+  },
+  {
+   "id": "d103",
+   "num": "E3",
+   "titre": "La croissance et sa soutenabilité",
+   "partie": "Économie",
+   "notions": [
+    {
+     "id": "d103n1",
+     "titre": "Sources de la croissance"
+    },
+    {
+     "id": "d103n2",
+     "titre": "Banques et finance"
+    },
+    {
+     "id": "d103n3",
+     "titre": "Croissance inclusive et durable"
+    }
+   ],
+   "mots": "croissance innovation progrès technique schumpeter financement banque monnaie crise développement durable environnement"
+  },
+  {
+   "id": "d104",
+   "num": "E4",
+   "titre": "L'ouverture internationale",
+   "partie": "Économie",
+   "notions": [
+    {
+     "id": "d104n1",
+     "titre": "Commerce international"
+    },
+    {
+     "id": "d104n2",
+     "titre": "Controverses et politiques commerciales"
+    }
+   ],
+   "mots": "mondialisation commerce international libre-échange protectionnisme omc avantages comparatifs change multinationales balance"
+  },
+  {
+   "id": "d105",
+   "num": "E5",
+   "titre": "La régulation publique",
+   "partie": "Économie",
+   "notions": [
+    {
+     "id": "d105n1",
+     "titre": "Politiques budgétaire et monétaire"
+    },
+    {
+     "id": "d105n2",
+     "titre": "Emploi et chômage"
+    },
+    {
+     "id": "d105n3",
+     "titre": "Inégalités et protection sociale"
+    }
+   ],
+   "mots": "politique économique budgétaire monétaire bce dette chômage emploi inflation inégalités protection sociale redistribution climat"
+  },
+  {
+   "id": "d201",
+   "num": "D1",
+   "titre": "Le cadre juridique de la vie des entreprises",
+   "partie": "Droit",
+   "notions": [
+    {
+     "id": "d201n1",
+     "titre": "Sources du droit"
+    },
+    {
+     "id": "d201n2",
+     "titre": "Règlement des litiges"
+    }
+   ],
+   "mots": "sources du droit loi jurisprudence hiérarchie des normes juridiction tribunal litige arbitrage preuve règlement européen"
+  },
+  {
+   "id": "d202",
+   "num": "D2",
+   "titre": "La protection des droits des entreprises",
+   "partie": "Droit",
+   "notions": [
+    {
+     "id": "d202n1",
+     "titre": "Liberté d'entreprendre"
+    },
+    {
+     "id": "d202n2",
+     "titre": "Formes juridiques"
+    },
+    {
+     "id": "d202n3",
+     "titre": "Actifs immatériels"
+    }
+   ],
+   "mots": "liberté d'entreprendre société sarl sas fonds de commerce brevet marque propriété industrielle intellectuelle concurrence déloyale"
+  },
+  {
+   "id": "d203",
+   "num": "D3",
+   "titre": "Le contrat",
+   "partie": "Droit",
+   "notions": [
+    {
+     "id": "d203n1",
+     "titre": "Formation du contrat"
+    },
+    {
+     "id": "d203n2",
+     "titre": "Exécution et inexécution"
+    },
+    {
+     "id": "d203n3",
+     "titre": "Contrat de consommation"
+    }
+   ],
+   "mots": "contrat formation consentement vice clause inexécution résolution consommateur obligation imprévision nullité"
+  },
+  {
+   "id": "d204",
+   "num": "D4",
+   "titre": "La responsabilité extracontractuelle",
+   "partie": "Droit",
+   "notions": [
+    {
+     "id": "d204n1",
+     "titre": "Fondements de la responsabilité"
+    },
+    {
+     "id": "d204n2",
+     "titre": "Équilibre des relations commerciales"
+    }
+   ],
+   "mots": "responsabilité civile extracontractuelle faute dommage préjudice lien de causalité produits défectueux pratiques anticoncurrentielles"
+  },
+  {
+   "id": "d205",
+   "num": "D5",
+   "titre": "Les relations individuelles de travail",
+   "partie": "Droit",
+   "notions": [
+    {
+     "id": "d205n1",
+     "titre": "Le contrat de travail"
+    },
+    {
+     "id": "d205n2",
+     "titre": "Rupture du contrat de travail"
+    }
+   ],
+   "mots": "contrat de travail salarié employeur licenciement cdi cdd rupture conventionnelle clause non-concurrence droit du travail"
+  },
+  {
+   "id": "d301",
+   "num": "V",
+   "titre": "Veille juridique et méthode",
+   "partie": "Méthode",
+   "notions": [
+    {
+     "id": "d301n1",
+     "titre": "Cas pratique, note et argumentation"
+    }
+   ],
+   "mots": "veille juridique méthode cas pratique note structurée argumentation qcm"
+  }
+ ]
+}

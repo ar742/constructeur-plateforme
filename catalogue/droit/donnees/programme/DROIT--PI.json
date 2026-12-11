@@ -1,0 +1,45 @@
+{
+ "chapitres": [
+  {
+   "id": "droitpic1",
+   "num": "I",
+   "titre": "Propriété littéraire et artistique",
+   "notions": [],
+   "mots": "droit d'auteur oeuvre originalité droits moraux voisins contrefaçon logiciel"
+  },
+  {
+   "id": "droitpic2",
+   "num": "II",
+   "titre": "Propriété industrielle",
+   "notions": [
+    {
+     "id": "droitpic2n1",
+     "titre": "Brevets",
+     "mots": "brevet invention brevetabilité INPI licence secret"
+    },
+    {
+     "id": "droitpic2n2",
+     "titre": "Marques, dessins et modèles",
+     "mots": "marque signe distinctif dépôt dessin modèle contrefaçon"
+    }
+   ]
+  },
+  {
+   "id": "droitpic3",
+   "num": "III",
+   "titre": "Droit du numérique",
+   "notions": [
+    {
+     "id": "droitpic3n1",
+     "titre": "Données personnelles",
+     "mots": "RGPD CNIL données traitement consentement personne concernée"
+    },
+    {
+     "id": "droitpic3n2",
+     "titre": "Plateformes, contenus et cybersécurité",
+     "mots": "internet hébergeur plateforme DSA cyber contenu illicite intelligence artificielle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+titre: Échanges, monnaies, politiques
+groupe: Programme de 2e année
+Q: Pour produire un drap puis un litre de vin, le pays A emploie 10 h et 20 h de travail, le pays B 30 h et 40 h. D'après Ricardo :
++ A se spécialise dans le drap, B dans le vin
+- A se spécialise dans le vin, B dans le drap
+- A produit les deux biens, B n'échange pas
+- aucun échange n'est avantageux
+C: Un drap coûte 0,5 litre de vin en A et 0,75 litre en B : A a l'avantage comparatif pour le drap, bien qu'il soit meilleur partout.
+N: e312
+E: bce-2024-esh-escp
+Q: Selon le triangle d'incompatibilité de Mundell, un pays ne peut réunir :
++ changes fixes, libre circulation des capitaux et politique monétaire autonome
+- changes flottants, libre circulation des capitaux et politique monétaire autonome
+- changes fixes, contrôle des capitaux et politique monétaire autonome
+- changes fixes, libre-échange et équilibre budgétaire
+C: Avec des changes fixes et des capitaux libres, le taux d'intérêt est dicté par l'extérieur. Les membres de la zone euro ont renoncé à leur autonomie monétaire.
+N: e321 e332
+Q: Une dépréciation améliore le solde commercial si :
++ la somme des élasticités-prix des exportations et des importations dépasse 1, en valeur absolue
+- les importations sont insensibles aux prix
+- le solde était déjà positif
+- le taux d'intérêt augmente
+C: C'est la condition de Marshall-Lerner : l'effet sur les volumes doit l'emporter sur le renchérissement des importations.
+N: e321
+Q: Dans le modèle IS-LM, l'éviction de l'investissement par la dépense publique est totale si :
++ la courbe LM est verticale
+- la courbe LM est horizontale
+- la courbe IS est verticale
+- la propension à consommer est nulle
+C: Si la demande de monnaie ne dépend pas du taux d'intérêt, le revenu ne peut pas augmenter : seule la hausse du taux équilibre le marché. LM horizontale (trappe à liquidité) : éviction nulle.
+N: e412
+Q: Le taux d'intérêt apparent de la dette dépasse la croissance nominale. Pour stabiliser le ratio de dette, il faut :
++ un excédent primaire
+- un déficit primaire
+- un solde primaire nul
+- un excédent de la balance courante
+C: Le solde primaire stabilisant vaut environ (r − g) × d : positif quand r dépasse g.
+N: e423
+E: bce-2026-esh-escp
+Q: Pour Friedman, à long terme, la courbe de Phillips est :
++ verticale, au taux de chômage naturel
+- horizontale
+- décroissante
+- croissante
+C: Les agents corrigent leurs anticipations : la relance ne laisse que l'inflation.
+N: e411 e421
+Q: Un bien public pur est :
++ non rival et non excluable
+- rival et excluable
+- produit par une administration
+- gratuit pour l'usager
+C: La défense nationale en est l'exemple usuel ; la gratuité et le producteur public ne suffisent pas à le définir.
+N: e422 e123
+Q: Dans la typologie d'Esping-Andersen, la France relève du modèle :
++ conservateur-corporatiste
+- libéral
+- social-démocrate
+- méditerranéen
+C: Protection liée à l'emploi et à la cotisation. La typologie de 1990 ne compte que trois modèles : libéral, conservateur-corporatiste, social-démocrate.
+N: e433

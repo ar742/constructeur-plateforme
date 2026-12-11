@@ -1,0 +1,47 @@
+{
+ "chapitres": [
+  {
+   "id": "droithistc1",
+   "num": "I",
+   "titre": "Histoire des institutions",
+   "notions": [
+    {
+     "id": "droithistc1n1",
+     "titre": "Antiquité romaine",
+     "mots": "Rome république empire XII Tables Justinien magistrats droit romain"
+    },
+    {
+     "id": "droithistc1n2",
+     "titre": "Moyen Âge et Ancien Régime",
+     "mots": "féodalité roi coutume Église droit canonique absolutisme parlements monarchie"
+    },
+    {
+     "id": "droithistc1n3",
+     "titre": "De la Révolution au XXe siècle",
+     "mots": "Révolution Napoléon codification Code civil Consulat Empire"
+    }
+   ]
+  },
+  {
+   "id": "droithistc2",
+   "num": "II",
+   "titre": "Histoire du droit privé et pénal",
+   "notions": [],
+   "mots": "histoire obligations famille propriété peines justice criminelle"
+  },
+  {
+   "id": "droithistc3",
+   "num": "III",
+   "titre": "Philosophie et théorie du droit",
+   "notions": [],
+   "mots": "positivisme jusnaturalisme Kelsen Hart norme interprétation justice"
+  },
+  {
+   "id": "droithistc4",
+   "num": "IV",
+   "titre": "Droit comparé",
+   "notions": [],
+   "mots": "common law civil law système comparaison étranger"
+  }
+ ]
+}

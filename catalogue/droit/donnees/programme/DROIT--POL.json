@@ -1,0 +1,32 @@
+{
+ "chapitres": [
+  {
+   "id": "droitpolc1",
+   "num": "I",
+   "titre": "Vie politique et partis",
+   "notions": [],
+   "mots": "parti élection vote démocratie participation campagne"
+  },
+  {
+   "id": "droitpolc2",
+   "num": "II",
+   "titre": "Sociologie politique et politiques publiques",
+   "notions": [],
+   "mots": "sociologie État action publique politiques publiques mobilisation pouvoir"
+  },
+  {
+   "id": "droitpolc3",
+   "num": "III",
+   "titre": "Idées politiques",
+   "notions": [],
+   "mots": "idées politiques libéralisme socialisme Machiavel Hobbes Rousseau Marx"
+  },
+  {
+   "id": "droitpolc4",
+   "num": "IV",
+   "titre": "Relations internationales",
+   "notions": [],
+   "mots": "relations internationales géopolitique puissance conflit diplomatie mondialisation"
+  }
+ ]
+}

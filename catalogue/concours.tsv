@@ -1,0 +1,64 @@
+secteurs	nom	site	rang	metier	mots	annales	retenir
+36	CRFPA	https://cnb.avocat.fr/	1	Avocat	crfpa avocat barreau	https://cnb.avocat.fr/examen-d-acces-au-crfpa-2026-toutes-les-informations-utiles https://iej.unistra.fr/examen-dacces-au-crfpa/les-annales-de-lexamen/session-2025/ https://capavocat.fr/crfpa/annales-crfpa/	
+36	ENM	https://www.enm.justice.fr/	1	Magistrat	enm magistrat	https://www.enm.justice.fr/concours/ressources-utiles https://www.pamplemousse-magazine.co/post/annales-enm https://www.prepa-isp.fr/annale/magistrature/enm-1er-2eme-et-3eme-concours	
+36	Notariat	https://www.infn.fr/	1	Notaire	notariat notaire infn	https://www.infn.fr/?formation=ecct	
+36	Commissaire de justice	https://incj.fr/	1	Commissaire de justice (huissier)	huissier commissaire-de-justice	https://incj.fr/examen-acces/epreuves-infos-preparation/ https://www.prepa-isp.fr/annale/commissaire-de-justice https://www.prepa-isp.fr/annale/commissaire-de-justice/commissaire-de-justice/procedures https://www.pamplemousse-magazine.co/post/annales-examens-commissaire-justice	
+36	Greffier	https://lajusticerecrute.fr/	1	Greffier des services judiciaires	greffe greffier	https://lajusticerecrute.fr/actualites/devenez-greffier-ou-greffiere-concours-de-marsavril-2027 https://lajusticerecrute.fr/actualites/devenez-greffier-concours-doctobre-2026 https://www.prepa-isp.fr/annale/greffes	greffier|epreuve.?\d|g20\d\d
+36	Directeur de greffe	https://lajusticerecrute.fr/	1	Directeur des services de greffe judiciaires	greffe	https://lajusticerecrute.fr/actualites/directeur-ou-directrice-des-services-de-greffe-judiciaires	dsgj?|sujet
+36	Pénitentiaire (ENAP)	https://www.enap.justice.fr/	2	Directeur, conseiller d'insertion et de probation	penitentiaire enap	https://www.pamplemousse-magazine.co/post/annales-concours-penitentiaire https://www.prepa-isp.fr/annale/penitentiaire	
+36 37	Commissaire de police	https://www.police-nationale.interieur.gouv.fr/	1	Commissaire de police	police commissaire-de-police	https://www.police-nationale.interieur.gouv.fr/nous-rejoindre/nos-voies-dacces/devenir-policier/cre/ext https://www.prepa-isp.fr/annale/police-gendarmerie/commissaire-et-officier-de-police	^(?!.*(gpx|\boff\b|officier)).*(commissaire|\bcre\b)
+36 37	Officier de police	https://www.police-nationale.interieur.gouv.fr/	1	Officier de police	police officier-de-police	https://www.police-nationale.interieur.gouv.fr/nous-rejoindre/nos-voies-dacces/devenir-policier/off/ext https://www.prepa-isp.fr/annale/police-gendarmerie/commissaire-et-officier-de-police	^(?!.*(option|staps|mathem|geograph|gestion|informatique|gpx|histoire)).*(officier|\boff\b)
+36 37	Gendarmerie (officier)	https://www.gendarmerie.interieur.gouv.fr/	2	Officier de gendarmerie	gendarmerie	https://www.prepa-isp.fr/annale/police-gendarmerie/gendarmerie	
+36 37 38 40	IRA	https://www.ira-lyon.gouv.fr/	1	Attaché d'administration	ira attache	https://www.fonction-publique.gouv.fr/devenir-agent-public/les-rapports-de-jury	
+36 37 38 40	INSP	https://insp.gouv.fr/	1	Administrateur de l'État	insp ena	https://www.insp.gouv.fr/concours/ressources-utiles/sujets-meilleures-copies-et-rapports-des-jurys	
+36 37 38 40	Concours territoriaux	https://www.concours-territorial.fr/	1	Attaché, administrateur territorial	territorial	https://www.cdg-aura.fr/concours/attache	^(?!.*(conserv|\bacp\b|patrim))
+36 37 40	EN3S	https://en3s.fr/	2	Dirigeant de la Sécurité sociale	en3s		
+36 37 40	Directeur d'hôpital (EHESP)	https://www.ehesp.fr/	2	Directeur d'hôpital	ehesp hopital	https://www.cng.sante.fr/candidats/concours/devenir-dh-d3s-ds/annales-rapports-jurys	
+36	Magistrat administratif	https://www.conseil-etat.fr/	1	Conseiller de tribunal administratif	tribunal-administratif	https://conseil-etat.fr/pages/nous-rejoindre/les-metiers-de-juge-et-de-conseil-juridique/devenir-magistrat-et-magistrate-administratif/annales-des-epreuves-des-concours-magistrat-administratif	
+36 38 40	Finances publiques	https://www.economie.gouv.fr/	2	Inspecteur, contrôleur des finances publiques, de la concurrence	dgfip dgccrf impots	https://www.pamplemousse-magazine.co/post/annales-concours-finances-publiques	
+36 38 40	Douanes	https://www.douane.gouv.fr/	2	Inspecteur des douanes	douane	https://www.pamplemousse-magazine.co/post/annales-concours-douanes	
+36 40	Inspection du travail	https://travail-emploi.gouv.fr/	2	Inspecteur du travail	inspection-du-travail		
+36 37	Sénat	https://www.senat.fr/	3	Administrateur du Sénat	senat		
+36 37	Assemblée nationale	https://www.assemblee-nationale.fr/	3	Administrateur de l'Assemblée	assemblee		
+36 37	Affaires étrangères	https://www.diplomatie.gouv.fr/	2	Secrétaire, conseiller des affaires étrangères	quai-d-orsay diplomat	https://www.prepa-isp.fr/annale/secretaire-des-affaires-etrangeres	
+36 37	Sciences Po (réseau)	https://www.reseau-scpo.fr/	1	Diplômé d'institut d'études politiques	iep sciences-po	https://www.reseau-scpo.fr/annales-223 https://www.reseau-scpo.fr/rapports-de-jury	
+36 38 39	Agrégation économie et gestion	https://www.devenirenseignant.gouv.fr/	2	Professeur agrégé	agregation capet	https://www.devenirenseignant.gouv.fr/ressources	
+38 39	BCE	https://www.concours-bce.com/	1	Écoles de commerce	bce hec ecg ect ecs prepas-commerciales prepa-commerciale	https://www.concours-bce.com/annales	
+38 39	Ecricome	https://www.ecricome.org/	1	Écoles de commerce	ecricome ecg ect ecs prepas-commerciales prepa-commerciale		
+39	Passerelle	https://www.passerelle-esc.com/	2	Écoles de commerce, admissions parallèles	passerelle		
+39	Score IAE-Message	https://www.iae-message.fr/	2	Instituts d'administration des entreprises	iae		
+39	DCG, DSCG	https://siec.education.fr/	1	Expert-comptable	dcg dscg comptable		
+38	ENSAE, ENSAI	https://ensai.fr/	2	Statisticien, économiste	ensae ensai insee		
+38	Banque de France	https://www.banque-france.fr/	2	Cadre, rédacteur de la Banque de France	banque-de-france		
+01 02 03 43 14 15 11 12 16	Mines-Ponts	https://www.concoursminesponts.fr/	1	Ingénieur	mines ponts cpge	https://concoursminesponts.fr/annales/ https://concoursminesponts.fr/archives/	
+01 02 03 43 14 15 11 12 16	Centrale-Supélec	https://www.concours-centrale-supelec.fr/	1	Ingénieur	centrale cpge	https://www.concours-centrale-supelec.fr/sujets-rapports	
+01 02 03 43 14 15 11 12 16	CCINP	https://www.concours-commun-inp.fr/	1	Ingénieur	ccinp inp cpge	https://www.concours-commun-inp.fr/fr/epreuves/annales.html	
+11 15 16 12	Banque PT	https://www.banquept.fr/	2	Ingénieur	pt banque-pt	https://www.banquept.fr/rubrique38.html	
+01 02 03 43 14 15 11 12 16	Geipi Polytech	https://www.geipi-polytech.org/	2	Ingénieur, après le bac	geipi		
+01 02 03 43 14 15 11 12 16	Puissance Alpha	https://www.puissance-alpha.fr/	2	Ingénieur, après le bac	alpha		
+01 02 03 43 14 15 11 12 16 06 05	SCEI	https://www.scei-concours.fr/	2	Inscription aux grandes écoles scientifiques	scei		
+01	Agrégation de mathématiques	https://agreg.org/	2	Professeur agrégé	agregation	https://agreg.org/index.php?id=archives	
+06 05	Agro-Véto	https://www.concours-agro-veto.net/	1	Ingénieur agronome, vétérinaire	agro veto bcpst	https://www.concours-agro-veto.net/archives-bilans-statistiques/archives-sujets-rapports	
+05 12	G2E	https://concoursg2e.univ-lorraine.fr/	2	Ingénieur en géosciences	g2e	https://concoursg2e.univ-lorraine.fr/concours-precedents/	
+07 08 09	Internat (EDN)	https://www.cng.sante.fr/	1	Médecin, odontologiste, pharmacien spécialiste	ecn edn internat		
+07	Sciences médicales en ligne (UNESS)	https://www.uness.fr/	2	Études de santé	pass las		
+17 18 19 20 23 24 26 27 28	ENS de Lyon	https://www.ens-lyon.fr/	1	Professeur, chercheur	ens lyon bel cpge khagne		
+17 18 19 20 23 24 26 27 28 01 02	ENS (Ulm)	https://www.ens.psl.eu/	1	Professeur, chercheur	ens ulm bel cpge khagne		
+27 19 18 30	École des chartes	https://www.chartes.psl.eu/	2	Archiviste, conservateur	chartes		
+27 21 30	Institut national du patrimoine	https://www.inp.fr/	1	Conservateur, restaurateur du patrimoine	inp patrimoine	https://mediatheque-numerique.inp.fr/mediatheque/folder/rapports-jury-concours-320	
+27 35 19	Bibliothèques (Enssib)	https://www.enssib.fr/	2	Conservateur, bibliothécaire	enssib bibliothe		
+17 18 19 20 23 26 27 28 33 01 02 03 14 06 05 10 21 34 32	Enseignement (CAPES, agrégation, CRPE)	https://www.devenirenseignant.gouv.fr/	1	Professeur, conseiller d'éducation, psychologue scolaire	capes agregation crpe capeps enseign	https://www.devenirenseignant.gouv.fr/sujets-et-rapports-des-jurys-concours-du-Capes-de-2026-1657 https://www.devenirenseignant.gouv.fr/rapports-des-jurys-des-concours-du-capes-de-la-session-2026-1807	
+21	École du Louvre	https://www.ecoledulouvre.fr/	2	Métiers de l'histoire de l'art	louvre		
+21	Beaux-Arts de Paris	https://beauxartsparis.fr/	1	Artiste	beaux-arts		
+21	Arts décoratifs (Ensad)	https://www.ensad.fr/	1	Designer	ensad design		
+21	Écoles d'art (Anéa)	https://andea.fr/	2	Artiste, designer	ecole-d-art		
+21	La Fémis	https://www.femis.fr/	2	Métiers du cinéma	femis cinema	https://www.femis.fr/-sujets-des-epreuves- https://www.femis.fr/annales-des-concours	
+21	Louis-Lumière	https://www.ens-louis-lumiere.fr/	2	Image et son	louis-lumiere		
+21	Conservatoire de Paris (musique, danse)	https://www.conservatoiredeparis.fr/	1	Musicien, danseur	cnsm musique danse		
+21	Conservatoire d'art dramatique	https://cnsad.psl.eu/	2	Comédien	cnsad theatre		
+35	ESJ Lille	https://esj-lille.fr/	1	Journaliste	esj journalis		
+35	CFJ	https://www.cfjparis.com/	2	Journaliste	cfj		
+35	Celsa	https://www.celsa.fr/	2	Communication	celsa		
+12	Écoles d'architecture	https://www.culture.gouv.fr/	2	Architecte	archi		
+32 33 07	Directeur d'hôpital (EHESP)	https://www.ehesp.fr/	3	Cadre de santé publique	ehesp	https://www.cng.sante.fr/candidats/concours/devenir-dh-d3s-ds/annales-rapports-jurys	
+01 02 03 43 14 15 11 12 16	X-ENS	https://banques-ecoles.fr/	1	Ingénieur, chercheur	polytechnique ens x cpge		

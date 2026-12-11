@@ -1,0 +1,3 @@
+# Point de départ du site (les deux réponses du formulaire)
+domaines : prépas commerciales ECG et ECT : mathématiques, économie (ESH), géopolitique (HGG), culture générale, langues, économie et droit, management
+banques ou concours : BCE, Ecricome

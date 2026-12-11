@@ -1,0 +1,227 @@
+{
+ "nom": "Droit — cours, fiches et annales",
+ "textes": {
+  "accueil_titre": "Études et concours du droit"
+ },
+ "filieres": [
+  {
+   "id": "DROIT",
+   "nom": "Licence, master et concours",
+   "court": "Droit"
+  }
+ ],
+ "filiere_annales": "DROIT",
+ "domaines": [
+  {
+   "id": "INTRO",
+   "nom": "Introduction au droit et personnes",
+   "court": "Introduction",
+   "icone": "livre",
+   "reconnaitre": "personnes juridictionnelles"
+  },
+  {
+   "id": "CST",
+   "nom": "Droit constitutionnel",
+   "court": "Constitutionnel",
+   "icone": "colonne",
+   "reconnaitre": "constitution constitutionnel"
+  },
+  {
+   "id": "OBL",
+   "nom": "Droit des obligations",
+   "court": "Obligations",
+   "icone": "plume",
+   "reconnaitre": "obligations"
+  },
+  {
+   "id": "CIV",
+   "nom": "Droit civil",
+   "court": "Civil",
+   "icone": "livre"
+  },
+  {
+   "id": "SUCC",
+   "nom": "Successions et droit notarial",
+   "court": "Successions",
+   "icone": "arbre",
+   "reconnaitre": "successions liberalites notarial patrimoine"
+  },
+  {
+   "id": "ADM",
+   "nom": "Droit administratif",
+   "court": "Administratif",
+   "icone": "colonne"
+  },
+  {
+   "id": "PRA",
+   "nom": "Procédure administrative",
+   "court": "Procédure adm.",
+   "icone": "cloche"
+  },
+  {
+   "id": "PEN",
+   "nom": "Droit pénal",
+   "court": "Pénal",
+   "icone": "balance"
+  },
+  {
+   "id": "PRP",
+   "nom": "Procédure pénale",
+   "court": "Procédure pénale",
+   "icone": "arbre"
+  },
+  {
+   "id": "PRC",
+   "nom": "Procédure civile et modes amiables",
+   "court": "Procédure civile",
+   "icone": "bulle",
+   "reconnaitre": "procédures"
+  },
+  {
+   "id": "AFF",
+   "nom": "Droit des affaires",
+   "court": "Affaires",
+   "icone": "courbe"
+  },
+  {
+   "id": "CONC",
+   "nom": "Concurrence et consommation",
+   "court": "Concurrence",
+   "icone": "balance",
+   "reconnaitre": "concurrence consommation distribution"
+  },
+  {
+   "id": "SOC",
+   "nom": "Droit social",
+   "court": "Social",
+   "icone": "tete"
+  },
+  {
+   "id": "FIS",
+   "nom": "Droit fiscal",
+   "court": "Fiscal",
+   "icone": "hexagone"
+  },
+  {
+   "id": "FIN",
+   "nom": "Finances publiques",
+   "court": "Finances publ.",
+   "icone": "courbe",
+   "reconnaitre": "finances budget"
+  },
+  {
+   "id": "LIB",
+   "nom": "Libertés et droits fondamentaux",
+   "court": "Libertés",
+   "icone": "etoile"
+  },
+  {
+   "id": "EUR",
+   "nom": "Droit de l'Union européenne",
+   "court": "Union europ.",
+   "icone": "etoile",
+   "reconnaitre": "union europeenne communautaire"
+  },
+  {
+   "id": "DIPU",
+   "nom": "Droit international public",
+   "court": "Intern. public",
+   "icone": "globe",
+   "reconnaitre": "international public"
+  },
+  {
+   "id": "INT",
+   "nom": "Droit international privé et du commerce",
+   "court": "Intern. privé",
+   "icone": "globe",
+   "reconnaitre": "international prive commerce"
+  },
+  {
+   "id": "PI",
+   "nom": "Propriété intellectuelle et numérique",
+   "court": "Prop. intell.",
+   "icone": "hexagone",
+   "reconnaitre": "intellectuelle numerique informatique donnees"
+  },
+  {
+   "id": "URB",
+   "nom": "Urbanisme, environnement, immobilier",
+   "court": "Urbanisme",
+   "icone": "colonne",
+   "reconnaitre": "urbanisme environnement immobilier construction"
+  },
+  {
+   "id": "SAN",
+   "nom": "Droit de la santé et bioéthique",
+   "court": "Santé",
+   "icone": "bulle",
+   "reconnaitre": "sante medical bioethique"
+  },
+  {
+   "id": "HIST",
+   "nom": "Histoire et théorie du droit",
+   "court": "Histoire, théorie",
+   "icone": "plume",
+   "reconnaitre": "histoire philosophie theorie compare"
+  },
+  {
+   "id": "POL",
+   "nom": "Science politique",
+   "court": "Politique",
+   "icone": "bulle",
+   "reconnaitre": "politique geopolitique"
+  },
+  {
+   "id": "METH",
+   "nom": "Méthode et culture juridique",
+   "court": "Méthode",
+   "icone": "cloche",
+   "reconnaitre": "methodologie note de synthese grand oral culture"
+  }
+ ],
+ "banques": [
+  {
+   "id": "CRFPA",
+   "nom": "CRFPA",
+   "couleur": "bleu",
+   "site": "https://cnb.avocat.fr/",
+   "officiel": true
+  }
+ ],
+ "types_ressources": [
+  {
+   "id": "cours",
+   "nom": "Cours",
+   "couleur": "accent"
+  },
+  {
+   "id": "fiches",
+   "nom": "Fiches",
+   "couleur": "green"
+  },
+  {
+   "id": "exos",
+   "nom": "Exercices et cas pratiques",
+   "court": "Exercices",
+   "couleur": "petrole"
+  },
+  {
+   "id": "sujets",
+   "nom": "Sujets d'examen",
+   "court": "Sujets",
+   "couleur": "bleu"
+  },
+  {
+   "id": "articles",
+   "nom": "Articles et arrêts",
+   "court": "Articles",
+   "couleur": "gold"
+  },
+  {
+   "id": "videos",
+   "nom": "Vidéos",
+   "couleur": "violet"
+  }
+ ],
+ "polices": "google"
+}

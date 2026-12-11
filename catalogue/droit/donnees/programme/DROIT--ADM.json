@@ -1,0 +1,57 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=5",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpaadmc1",
+   "num": "I",
+   "titre": "Droit administratif général",
+   "notions": [
+    {
+     "id": "crfpaadmc1n1",
+     "titre": "Sources et principe de légalité",
+     "mots": "légalité bloc constitutionnalité principes généraux hiérarchie normes directive traité"
+    },
+    {
+     "id": "crfpaadmc1n2",
+     "titre": "Actes administratifs",
+     "mots": "acte unilatéral règlement circulaire retrait abrogation décision implicite motivation"
+    },
+    {
+     "id": "crfpaadmc1n3",
+     "titre": "Service public et police administrative",
+     "mots": "service public police administrative maire préfet ordre public délégation"
+    },
+    {
+     "id": "crfpaadmc1n4",
+     "titre": "Responsabilité administrative",
+     "mots": "responsabilité faute sans faute risque rupture égalité préjudice Blanco"
+    }
+   ]
+  },
+  {
+   "id": "crfpaadmc2",
+   "num": "II",
+   "titre": "Droit administratif spécial",
+   "notions": [
+    {
+     "id": "crfpaadmc2n1",
+     "titre": "Fonction publique d'État",
+     "mots": "fonctionnaire agent carrière discipline statut recrutement"
+    },
+    {
+     "id": "crfpaadmc2n2",
+     "titre": "Travaux publics, contrats et marchés publics",
+     "mots": "marché public concession contrat administratif travaux ouvrage commande publique"
+    },
+    {
+     "id": "crfpaadmc2n3",
+     "titre": "Droit des étrangers",
+     "mots": "étranger séjour asile éloignement OQTF CESEDA rétention"
+    }
+   ]
+  }
+ ]
+}

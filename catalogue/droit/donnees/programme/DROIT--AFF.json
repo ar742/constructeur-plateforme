@@ -1,0 +1,56 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=5",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpaaffc1",
+   "num": "I",
+   "titre": "Commerçants et sociétés commerciales",
+   "notions": [
+    {
+     "id": "crfpaaffc1n1",
+     "titre": "Commerçants et actes de commerce",
+     "mots": "commerçant acte de commerce tribunal registre immatriculation"
+    },
+    {
+     "id": "crfpaaffc1n2",
+     "titre": "Sociétés commerciales",
+     "mots": "société SARL SAS SA associé actionnaire gérant dirigeant assemblée capital parts sociales statuts"
+    }
+   ]
+  },
+  {
+   "id": "crfpaaffc2",
+   "num": "II",
+   "titre": "Fonds de commerce",
+   "notions": [
+    {
+     "id": "crfpaaffc2n1",
+     "titre": "Vente, nantissement et location-gérance",
+     "mots": "fonds de commerce cession clientèle nantissement location-gérance"
+    },
+    {
+     "id": "crfpaaffc2n2",
+     "titre": "Bail commercial",
+     "mots": "bail commercial preneur renouvellement loyer indemnité éviction"
+    }
+   ]
+  },
+  {
+   "id": "crfpaaffc3",
+   "num": "III",
+   "titre": "Opérations bancaires",
+   "notions": [],
+   "mots": "banque compte crédit chèque virement carte paiement effet commerce lettre de change Dailly affacturage"
+  },
+  {
+   "id": "crfpaaffc4",
+   "num": "IV",
+   "titre": "Droit des procédures collectives",
+   "notions": [],
+   "mots": "sauvegarde redressement liquidation judiciaire cessation paiements créanciers mandataire plan conciliation"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "titre": "Auteurs et notions à connaître",
+ "groupe": "Économie",
+ "ordre": 3,
+ "description": "cartes de mémorisation, ESH et géopolitique",
+ "type": "cartes",
+ "cartes": [
+  {
+   "theme": "Économie",
+   "recto": "Adam Smith, 1776",
+   "verso": "*La Richesse des nations* : division du travail, main invisible."
+  },
+  {
+   "theme": "Économie",
+   "recto": "David Ricardo, 1817",
+   "verso": "Avantage comparatif ; rente différentielle."
+  },
+  {
+   "theme": "Économie",
+   "recto": "Karl Marx, 1867",
+   "verso": "*Le Capital* : plus-value, baisse tendancielle du taux de profit."
+  },
+  {
+   "theme": "Économie",
+   "recto": "Léon Walras, 1874",
+   "verso": "Équilibre général des marchés."
+  },
+  {
+   "theme": "Économie",
+   "recto": "John Maynard Keynes, 1936",
+   "verso": "*Théorie générale* : demande effective, multiplicateur, préférence pour la liquidité."
+  },
+  {
+   "theme": "Économie",
+   "recto": "Ronald Coase, 1937",
+   "verso": "La firme existe parce que le marché a des coûts de transaction."
+  },
+  {
+   "theme": "Économie",
+   "recto": "Joseph Schumpeter, 1942",
+   "verso": "Destruction créatrice : l'innovation renouvelle les structures."
+  },
+  {
+   "theme": "Économie",
+   "recto": "Simon Kuznets, 1955",
+   "verso": "Les inégalités croîtraient, puis baisseraient avec le développement (U renversé)."
+  },
+  {
+   "theme": "Économie",
+   "recto": "Robert Solow, 1956",
+   "verso": "À long terme, la croissance par tête vient du progrès technique."
+  },
+  {
+   "theme": "Économie",
+   "recto": "Robert Triffin, 1960",
+   "verso": "Dilemme : fournir des liquidités au monde mine la confiance dans la monnaie qui les fournit."
+  },
+  {
+   "theme": "Économie",
+   "recto": "Robert Mundell, 1961",
+   "verso": "Zone monétaire optimale : mobilité des facteurs."
+  },
+  {
+   "theme": "Économie",
+   "recto": "Milton Friedman, 1968",
+   "verso": "Taux de chômage naturel ; pas d'arbitrage durable entre inflation et chômage."
+  },
+  {
+   "theme": "Économie",
+   "recto": "George Akerlof, 1970",
+   "verso": "Asymétrie d'information : l'antisélection peut faire disparaître un marché."
+  },
+  {
+   "theme": "Économie",
+   "recto": "Dani Rodrik, 2011",
+   "verso": "Trilemme : mondialisation poussée, souveraineté nationale, démocratie."
+  },
+  {
+   "theme": "Sociologie",
+   "recto": "Émile Durkheim, 1893",
+   "verso": "Solidarité mécanique et solidarité organique."
+  },
+  {
+   "theme": "Sociologie",
+   "recto": "Max Weber, 1905",
+   "verso": "L'éthique protestante et l'esprit du capitalisme."
+  },
+  {
+   "theme": "Sociologie",
+   "recto": "Pierre Bourdieu et Jean-Claude Passeron, 1970",
+   "verso": "*La Reproduction* : l'école transforme le capital culturel en mérite."
+  },
+  {
+   "theme": "Sociologie",
+   "recto": "John Rawls, 1971",
+   "verso": "Principe de différence : une inégalité n'est juste que si elle profite aux plus défavorisés."
+  },
+  {
+   "theme": "Sociologie",
+   "recto": "Raymond Boudon, 1973",
+   "verso": "*L'Inégalité des chances* : des choix scolaires rationnels selon la position sociale."
+  },
+  {
+   "theme": "Sociologie",
+   "recto": "Gøsta Esping-Andersen, 1990",
+   "verso": "Trois États-providence : libéral, conservateur-corporatiste, social-démocrate."
+  },
+  {
+   "theme": "Géopolitique",
+   "recto": "Alfred Mahan, 1890",
+   "verso": "La puissance vient de la maîtrise des mers."
+  },
+  {
+   "theme": "Géopolitique",
+   "recto": "Halford Mackinder, 1904",
+   "verso": "*Heartland* : le pivot eurasiatique."
+  },
+  {
+   "theme": "Géopolitique",
+   "recto": "Nicholas Spykman, 1944",
+   "verso": "*Rimland* : l'anneau qui entoure l'Eurasie."
+  },
+  {
+   "theme": "Géopolitique",
+   "recto": "Yves Lacoste, 1976",
+   "verso": "La géographie sert d'abord à faire la guerre."
+  },
+  {
+   "theme": "Géopolitique",
+   "recto": "Joseph Nye, 1990",
+   "verso": "*Soft power* : obtenir par l'attrait plutôt que par la contrainte."
+  },
+  {
+   "theme": "Géopolitique",
+   "recto": "Francis Fukuyama, 1992",
+   "verso": "La fin de l'histoire : victoire de la démocratie libérale."
+  },
+  {
+   "theme": "Géopolitique",
+   "recto": "Samuel Huntington, 1996",
+   "verso": "Le choc des civilisations."
+  },
+  {
+   "theme": "Géopolitique",
+   "recto": "Graham Allison, 2017",
+   "verso": "Piège de Thucydide : la puissance montante inquiète la puissance établie."
+  }
+ ]
+}

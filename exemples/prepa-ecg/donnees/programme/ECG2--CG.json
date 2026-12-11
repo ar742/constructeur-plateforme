@@ -1,0 +1,54 @@
+{
+ "officiel": {
+  "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/boesr-21-pdf-40232.pdf#page=3",
+  "titre": "Thème 2026-2027 : BO n° 21 du 21 mai 2026"
+ },
+ "chapitres": [
+  {
+   "id": "g201",
+   "num": "1",
+   "titre": "L'humanité (thème des concours 2027)",
+   "partie": "Deuxième année : le thème 2027",
+   "notions": [
+    {
+     "id": "g201n1",
+     "titre": "L'humanité : espèce, idée, valeur"
+    },
+    {
+     "id": "g201n2",
+     "titre": "L'humain, l'animal, la machine"
+    },
+    {
+     "id": "g201n3",
+     "titre": "Humanisme et droits de l'homme"
+    },
+    {
+     "id": "g201n4",
+     "titre": "Inhumanité et déshumanisation"
+    }
+   ],
+   "mots": "humanité humain homme humanisme animal machine transhumanisme dignité espèce inhumain barbarie crime contre l'humanité anthropologie genre humain"
+  },
+  {
+   "id": "g110",
+   "num": "10",
+   "titre": "Méthode : dissertation, contraction et synthèse",
+   "partie": "Méthode",
+   "notions": [
+    {
+     "id": "g110n1",
+     "titre": "Dissertation de culture générale"
+    },
+    {
+     "id": "g110n2",
+     "titre": "Contraction et synthèse de textes"
+    },
+    {
+     "id": "g110n3",
+     "titre": "Oraux"
+    }
+   ],
+   "mots": "méthode dissertation contraction synthèse résumé de textes introduction plan problématique copie conseils oral entretien"
+  }
+ ]
+}

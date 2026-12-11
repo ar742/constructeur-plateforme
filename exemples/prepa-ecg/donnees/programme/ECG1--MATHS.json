@@ -1,0 +1,343 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/0/spe776_annexe_1373640.pdf#page=2",
+  "titre": "Programme officiel ECG (BO spécial n° 1 du 11 février 2021) — mathématiques"
+ },
+ "chapitres": [
+  {
+   "id": "m101",
+   "num": "1",
+   "titre": "Raisonnement, ensembles et applications",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m101n1",
+     "titre": "Logique et raisonnement"
+    },
+    {
+     "id": "m101n2",
+     "titre": "Récurrence, sommes et produits"
+    },
+    {
+     "id": "m101n3",
+     "titre": "Ensembles et applications"
+    }
+   ],
+   "mots": "quantificateur implication contraposée absurde réunion intersection injective surjective bijective somme double"
+  },
+  {
+   "id": "m102",
+   "num": "2",
+   "titre": "Matrices et systèmes linéaires",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m102n1",
+     "titre": "Calcul matriciel"
+    },
+    {
+     "id": "m102n2",
+     "titre": "Systèmes linéaires, pivot de Gauss"
+    },
+    {
+     "id": "m102n3",
+     "titre": "Matrices inversibles"
+    }
+   ],
+   "mots": "matrice carrée inverse puissance transposée pivot triangulaire"
+  },
+  {
+   "id": "m103",
+   "num": "3",
+   "titre": "Suites de nombres réels",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m103n1",
+     "titre": "Suites usuelles"
+    },
+    {
+     "id": "m103n2",
+     "titre": "Convergence, théorèmes fondamentaux"
+    },
+    {
+     "id": "m103n3",
+     "titre": "Suites récurrentes"
+    }
+   ],
+   "mots": "arithmétique géométrique arithmético-géométrique monotone bornée limite adjacentes borne supérieure convergence"
+  },
+  {
+   "id": "m104",
+   "num": "4",
+   "titre": "Limites et continuité des fonctions",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m104n1",
+     "titre": "Fonctions usuelles"
+    },
+    {
+     "id": "m104n2",
+     "titre": "Limites"
+    },
+    {
+     "id": "m104n3",
+     "titre": "Continuité, valeurs intermédiaires"
+    }
+   ],
+   "mots": "logarithme exponentielle valeur absolue partie entière bijection asymptote fonction d'une variable réelle étude globale"
+  },
+  {
+   "id": "m105",
+   "num": "5",
+   "titre": "Dérivation et convexité",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m105n1",
+     "titre": "Dérivation"
+    },
+    {
+     "id": "m105n2",
+     "titre": "Accroissements finis"
+    },
+    {
+     "id": "m105n3",
+     "titre": "Fonctions convexes, extremums"
+    }
+   ],
+   "mots": "dérivée tangente rolle inégalité concave point d'inflexion variations"
+  },
+  {
+   "id": "m106",
+   "num": "6",
+   "titre": "Intégration sur un segment",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m106n1",
+     "titre": "Intégrale et primitives"
+    },
+    {
+     "id": "m106n2",
+     "titre": "Intégration par parties, changement de variable"
+    }
+   ],
+   "mots": "intégrale primitive aire riemann"
+  },
+  {
+   "id": "m107",
+   "num": "7",
+   "titre": "Séries numériques",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m107n1",
+     "titre": "Convergence des séries"
+    },
+    {
+     "id": "m107n2",
+     "titre": "Séries usuelles"
+    }
+   ],
+   "mots": "série géométrique exponentielle riemann somme partielle convergence absolue télescopage"
+  },
+  {
+   "id": "m108",
+   "num": "8",
+   "titre": "Espaces vectoriels",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m108n1",
+     "titre": "Sous-espaces vectoriels"
+    },
+    {
+     "id": "m108n2",
+     "titre": "Familles libres, bases, dimension"
+    }
+   ],
+   "mots": "espace vectoriel base dimension famille génératrice rang supplémentaires vect"
+  },
+  {
+   "id": "m109",
+   "num": "9",
+   "titre": "Applications linéaires",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m109n1",
+     "titre": "Noyau, image, rang"
+    },
+    {
+     "id": "m109n2",
+     "titre": "Matrice d'une application linéaire"
+    }
+   ],
+   "mots": "endomorphisme isomorphisme noyau image théorème du rang projecteur linéaire"
+  },
+  {
+   "id": "m110",
+   "num": "10",
+   "titre": "Probabilités et dénombrement",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m110n1",
+     "titre": "Dénombrement, coefficients binomiaux"
+    },
+    {
+     "id": "m110n2",
+     "titre": "Événements et probabilités"
+    },
+    {
+     "id": "m110n3",
+     "titre": "Probabilités conditionnelles, indépendance"
+    }
+   ],
+   "mots": "événement probabilité conditionnelle bayes indépendance dénombrement binôme combinaison arrangement espace probabilisé tribu"
+  },
+  {
+   "id": "m111",
+   "num": "11",
+   "titre": "Variables aléatoires discrètes",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m111n1",
+     "titre": "Loi, espérance, variance"
+    },
+    {
+     "id": "m111n2",
+     "titre": "Lois usuelles"
+    }
+   ],
+   "mots": "variable aléatoire espérance variance bernoulli binomiale géométrique poisson uniforme fonction de répartition"
+  },
+  {
+   "id": "m112",
+   "num": "12",
+   "titre": "Informatique : Python",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m112n1",
+     "titre": "Programmation en Python"
+    },
+    {
+     "id": "m112n2",
+     "titre": "Simulation de phénomènes aléatoires"
+    }
+   ],
+   "mots": "python algorithme numpy scilab boucle fonction simulation liste programme script"
+  },
+  {
+   "id": "m113",
+   "num": "13",
+   "titre": "Polynômes",
+   "partie": "Mathématiques approfondies",
+   "notions": [
+    {
+     "id": "m113n1",
+     "titre": "Racines et factorisation"
+    }
+   ],
+   "mots": "polynôme racine degré division euclidienne factorisation"
+  },
+  {
+   "id": "m114",
+   "num": "14",
+   "titre": "Comparaison, Taylor et développements limités",
+   "partie": "Mathématiques approfondies",
+   "notions": [
+    {
+     "id": "m114n1",
+     "titre": "Équivalents et négligeabilité"
+    },
+    {
+     "id": "m114n2",
+     "titre": "Formules de Taylor"
+    },
+    {
+     "id": "m114n3",
+     "titre": "Développements limités"
+    }
+   ],
+   "mots": "équivalent négligeable petit o taylor développement limité asymptotique"
+  },
+  {
+   "id": "m115",
+   "num": "15",
+   "titre": "Intégrales sur un intervalle quelconque",
+   "partie": "Mathématiques approfondies",
+   "notions": [
+    {
+     "id": "m115n1",
+     "titre": "Intégrales impropres"
+    }
+   ],
+   "mots": "intégrale impropre généralisée convergence absolue"
+  },
+  {
+   "id": "m116",
+   "num": "16",
+   "titre": "Couples de variables discrètes et convergences",
+   "partie": "Mathématiques approfondies",
+   "notions": [
+    {
+     "id": "m116n1",
+     "titre": "Couples, lois marginales et conditionnelles"
+    },
+    {
+     "id": "m116n2",
+     "titre": "Loi faible des grands nombres"
+    }
+   ],
+   "mots": "couple loi conjointe marginale covariance bienaymé-tchebychev markov loi faible des grands nombres convergence en loi"
+  },
+  {
+   "id": "m117",
+   "num": "17",
+   "titre": "Graphes",
+   "partie": "Mathématiques appliquées",
+   "notions": [
+    {
+     "id": "m117n1",
+     "titre": "Graphes, matrice d'adjacence"
+    },
+    {
+     "id": "m117n2",
+     "titre": "Plus courts chemins"
+    }
+   ],
+   "mots": "graphe sommet arête chaîne eulérien dijkstra adjacence"
+  },
+  {
+   "id": "m118",
+   "num": "18",
+   "titre": "Équations différentielles",
+   "partie": "Mathématiques appliquées",
+   "notions": [
+    {
+     "id": "m118n1",
+     "titre": "Équations linéaires à coefficients constants"
+    }
+   ],
+   "mots": "équation différentielle linéaire homogène second membre équilibre trajectoire"
+  },
+  {
+   "id": "m119",
+   "num": "19",
+   "titre": "Statistiques à une variable",
+   "partie": "Mathématiques appliquées",
+   "notions": [
+    {
+     "id": "m119n1",
+     "titre": "Indicateurs de position et de dispersion"
+    }
+   ],
+   "mots": "statistique univariée moyenne médiane quartile écart-type histogramme"
+  }
+ ]
+}

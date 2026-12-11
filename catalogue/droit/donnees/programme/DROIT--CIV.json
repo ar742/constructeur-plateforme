@@ -1,0 +1,88 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=4",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpacivc1",
+   "num": "I",
+   "titre": "Biens",
+   "notions": [
+    {
+     "id": "crfpacivc1n1",
+     "titre": "Propriété et possession",
+     "mots": "biens propriété possession revendication usucapion accession mitoyenneté servitude"
+    },
+    {
+     "id": "crfpacivc1n2",
+     "titre": "Propriété démembrée et indivision",
+     "mots": "usufruit nue-propriété indivision copropriété usufruitier"
+    }
+   ]
+  },
+  {
+   "id": "crfpacivc2",
+   "num": "II",
+   "titre": "Famille",
+   "notions": [
+    {
+     "id": "crfpacivc2n1",
+     "titre": "Couple : mariage, pacs, concubinage, divorce",
+     "mots": "mariage divorce pacs concubinage époux séparation prestation compensatoire"
+    },
+    {
+     "id": "crfpacivc2n2",
+     "titre": "Filiation et autorité parentale",
+     "mots": "filiation adoption parent enfant autorité parentale maternité paternité assistance médicale procréation"
+    }
+   ]
+  },
+  {
+   "id": "crfpacivc3",
+   "num": "III",
+   "titre": "Régimes matrimoniaux",
+   "notions": [],
+   "mots": "communauté réduite acquêts séparation biens participation récompenses époux passif liquidation"
+  },
+  {
+   "id": "crfpacivc4",
+   "num": "IV",
+   "titre": "Contrats spéciaux",
+   "notions": [
+    {
+     "id": "crfpacivc4n1",
+     "titre": "Vente",
+     "mots": "vente vendeur acheteur vices cachés délivrance conforme garantie éviction prix promesse"
+    },
+    {
+     "id": "crfpacivc4n2",
+     "titre": "Mandat, entreprise et prêt",
+     "mots": "mandat mandataire entreprise sous-traitance prêt usage consommation crédit dépôt"
+    },
+    {
+     "id": "crfpacivc4n3",
+     "titre": "Bail",
+     "mots": "bail bailleur locataire loyer habitation congé"
+    }
+   ]
+  },
+  {
+   "id": "crfpacivc5",
+   "num": "V",
+   "titre": "Sûretés",
+   "notions": [
+    {
+     "id": "crfpacivc5n1",
+     "titre": "Cautionnement",
+     "mots": "caution cautionnement créancier débiteur garantie autonome mise en garde"
+    },
+    {
+     "id": "crfpacivc5n2",
+     "titre": "Sûretés réelles",
+     "mots": "hypothèque gage nantissement privilège rétention fiducie réserve propriété"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=5",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpasocc1",
+   "num": "I",
+   "titre": "Droit du travail",
+   "notions": [
+    {
+     "id": "crfpasocc1n1",
+     "titre": "Contrat de travail",
+     "mots": "salarié employeur embauche période essai clause non-concurrence durée temps salaire harcèlement"
+    },
+    {
+     "id": "crfpasocc1n2",
+     "titre": "Rupture du contrat de travail",
+     "mots": "licenciement cause réelle sérieuse démission rupture conventionnelle prise acte motif économique"
+    },
+    {
+     "id": "crfpasocc1n3",
+     "titre": "Relations collectives de travail",
+     "mots": "syndicat comité social économique grève négociation convention accord collectif représentant"
+    }
+   ]
+  },
+  {
+   "id": "crfpasocc2",
+   "num": "II",
+   "titre": "Droit de la protection sociale",
+   "notions": [],
+   "mots": "sécurité sociale régime général accident travail maladie professionnelle cotisations URSSAF prestations"
+  },
+  {
+   "id": "crfpasocc3",
+   "num": "III",
+   "titre": "Circulation et détachement des travailleurs dans l'Union européenne",
+   "notions": [],
+   "mots": "détachement travailleur circulation directive détaché"
+  }
+ ]
+}

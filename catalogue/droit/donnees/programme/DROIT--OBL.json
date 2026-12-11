@@ -1,0 +1,76 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=4",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpaoblc1",
+   "num": "I",
+   "titre": "Contrats et autres sources des obligations",
+   "notions": [
+    {
+     "id": "crfpaoblc1n1",
+     "titre": "Formation du contrat",
+     "mots": "offre acceptation consentement vice erreur dol violence capacité contenu cause objet nullité caducité négociations pourparlers promesse pacte"
+    },
+    {
+     "id": "crfpaoblc1n2",
+     "titre": "Effets et inexécution du contrat",
+     "mots": "force obligatoire imprévision exécution forcée résolution exception inexécution clause pénale mise en demeure force majeure tiers"
+    },
+    {
+     "id": "crfpaoblc1n3",
+     "titre": "Quasi-contrats",
+     "mots": "gestion affaires paiement indu enrichissement injustifié"
+    }
+   ]
+  },
+  {
+   "id": "crfpaoblc2",
+   "num": "II",
+   "titre": "Responsabilité civile",
+   "notions": [
+    {
+     "id": "crfpaoblc2n1",
+     "titre": "Faits générateurs et lien de causalité",
+     "mots": "faute fait des choses fait d'autrui garde commettant préposé parents causalité préjudice délictuelle"
+    },
+    {
+     "id": "crfpaoblc2n2",
+     "titre": "Régimes spéciaux de responsabilité",
+     "mots": "accidents circulation loi 1985 produits défectueux troubles voisinage médical Badinter"
+    },
+    {
+     "id": "crfpaoblc2n3",
+     "titre": "Réparation du dommage",
+     "mots": "dommages intérêts préjudice réparation intégrale victime évaluation"
+    }
+   ]
+  },
+  {
+   "id": "crfpaoblc3",
+   "num": "III",
+   "titre": "Régime général de l'obligation",
+   "notions": [
+    {
+     "id": "crfpaoblc3n1",
+     "titre": "Modalités et transmission de l'obligation",
+     "mots": "condition terme solidarité indivisibilité cession créance dette subrogation délégation novation"
+    },
+    {
+     "id": "crfpaoblc3n2",
+     "titre": "Extinction de l'obligation",
+     "mots": "paiement compensation remise dette prescription consignation confusion"
+    }
+   ]
+  },
+  {
+   "id": "crfpaoblc4",
+   "num": "IV",
+   "titre": "Preuves",
+   "notions": [],
+   "mots": "preuve écrit charge acte sous signature privée témoignage aveu serment présomption"
+  }
+ ]
+}

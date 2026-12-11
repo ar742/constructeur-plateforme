@@ -1,0 +1,45 @@
+{
+ "chapitres": [
+  {
+   "id": "droiteurc1",
+   "num": "I",
+   "titre": "Institutions et compétences de l'Union",
+   "notions": [],
+   "mots": "Commission Conseil Parlement européen Lisbonne Maastricht compétence subsidiarité élargissement"
+  },
+  {
+   "id": "droiteurc2",
+   "num": "II",
+   "titre": "Ordre juridique de l'Union",
+   "notions": [
+    {
+     "id": "droiteurc2n1",
+     "titre": "Primauté et effet direct",
+     "mots": "primauté effet direct directive règlement Costa Simmenthal invocabilité"
+    },
+    {
+     "id": "droiteurc2n2",
+     "titre": "Contentieux : renvoi préjudiciel, manquement, annulation",
+     "mots": "renvoi préjudiciel recours manquement annulation carence Cour de justice"
+    }
+   ]
+  },
+  {
+   "id": "droiteurc3",
+   "num": "III",
+   "titre": "Marché intérieur",
+   "notions": [
+    {
+     "id": "droiteurc3n1",
+     "titre": "Libertés de circulation",
+     "mots": "circulation marchandises personnes services capitaux Cassis Dijon établissement citoyenneté"
+    },
+    {
+     "id": "droiteurc3n2",
+     "titre": "Concurrence et aides d'État",
+     "mots": "entente abus position dominante aide État concentration"
+    }
+   ]
+  }
+ ]
+}

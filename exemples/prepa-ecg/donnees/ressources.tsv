@@ -1,0 +1,385 @@
+cible	type	libelle	url	source	note	etat
+e111	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-les-acteurs-et-les-grandes-fonctions-de-l-economie	melchior		
+e112	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-la-monnaie-et-le-financement-de-l-economie	melchior		
+e113	cours	Melchior	https://www.melchior.fr/cours/complet/cours-3-les-grands-courants-de-l-analyse-economique-depuis-le-xvie-siecle	melchior		
+e121	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-l-equilibre-micro-economique-du-producteur-et-du-consommateur	melchior		
+e122	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-le-fonctionnement-de-l-economie-de-marche	melchior		
+e123	cours	Melchior	https://www.melchior.fr/cours/complet/cours-3-les-defaillances-du-marche	melchior		
+e131	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-les-grands-courants-de-la-pensee-sociologique-depuis-le-xixeme-siecle	melchior		
+e132	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-objet-et-methode-de-la-sociologie	melchior		
+e211	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-la-croissance-economique	melchior		
+e212	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-inegalites-et-strategies-de-developpement	melchior		
+e213	cours	Melchior	https://www.melchior.fr/cours/complet/cours-3-la-soutenabilite-de-la-croissance-et-du-developpement	melchior		
+e221	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-les-transformations-des-structures-economiques-et-financieres	melchior		
+e222	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-mobilite-sociale-et-transformations-des-structures-sociales	melchior		
+e223	cours	Melchior	https://www.melchior.fr/cours/complet/cours-3-transformations-demographiques-et-evolutions-des-modes-de-vie	melchior		
+e231	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-les-transformations-de-l-entreprise-et-de-sa-gouvernance-depuis-le-xixeme-siecle	melchior		
+e232	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-concurrence-imparfaite-et-strategies-des-firmes	melchior		
+e233	cours	Melchior	https://www.melchior.fr/cours/complet/cours-3-elements-de-sociologie-du-travail-et-des-organisations	melchior		
+e311	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-l-ouverture-des-economies-depuis-le-xixe-siecle-evolution-et-acteurs	melchior		
+e312	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-l-analyse-economique-des-echanges-internationaux	melchior		
+e313	cours	Melchior	https://www.melchior.fr/cours/complet/cours-3-regionalisation-gouvernance-et-regulations-internationales	melchior		
+e321	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-balance-des-paiements-cours-de-change-et-systeme-de-change	melchior		
+e322	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-l-evolution-du-systeme-monetaire-international-depuis-le-xixe-siecle	melchior		
+e323	cours	Melchior	https://www.melchior.fr/cours/complet/cours-3-constitution-et-fonctionnement-du-marche-international-des-capitaux	melchior		
+e331	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-la-dynamique-de-la-construction-europeenne	melchior		
+e332	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-l-europe-economique-et-monetaire	melchior		
+e411	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-l-inflation-et-le-chomage	melchior		
+e412	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-l-equilibre-macroeconomique-travers-les-modeles-lm-lm-bp-ogdg	melchior		
+e421	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-fluctuations-economiques-et-politiques-de-regulation-des-cycles	melchior		
+e422	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-politiques-structurelles-et-interventions-de-l-etat-face-aux-defaillances-de-marche	melchior		
+e423	cours	Melchior	https://www.melchior.fr/cours/complet/cours-3-les-contraintes-auxquelles-se-heurtent-les-politiques-economiques	melchior		
+e431	cours	Melchior	https://www.melchior.fr/cours/complet/cours-1-justice-sociale-et-legitimation-de-l-intervention-publique	melchior		
+e432	cours	Melchior	https://www.melchior.fr/cours/complet/cours-2-les-politiques-de-lutte-contre-les-inegalites	melchior		
+e433	cours	Melchior	https://www.melchior.fr/cours/complet/cours-3-etat-providence-et-protection-sociale	melchior		
+e112	fiches	La création de la monnaie	https://www.banque-france.fr/fr/publications-et-statistiques/publications/comment-est-creee-la-monnaie	bdf		
+e112	fiches	Masse monétaire et agrégats	https://www.banque-france.fr/fr/publications-et-statistiques/publications/masse-monetaire-agregats-monetaires-et-base-monetaire	bdf		
+e112	fiches	Le financement des entreprises	https://www.banque-france.fr/fr/publications-et-statistiques/publications/le-financement-des-entreprises	bdf		
+e112	fiches	Qu'est-ce qu'une banque centrale ?	https://www.banque-france.fr/fr/publications-et-statistiques/publications/quest-ce-quune-banque-centrale	bdf		
+e212 e432	fiches	Les inégalités de revenus	https://www.banque-france.fr/fr/publications-et-statistiques/publications/les-inegalites-de-revenus	bdf		
+e213	fiches	Les nouveaux indicateurs de richesse	https://www.banque-france.fr/fr/publications-et-statistiques/publications/les-nouveaux-indicateurs-de-richesse	bdf		
+e213	fiches	La finance durable	https://www.banque-france.fr/fr/publications-et-statistiques/publications/finance-durable	bdf		
+e221 h132	fiches	La crise de 1929	https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-crise-de-1929	bdf		
+e221	fiches	Les crises bancaires	https://www.banque-france.fr/fr/publications-et-statistiques/publications/les-crises-bancaires	bdf		
+e231	fiches	Responsabilité sociétale des entreprises	https://www.banque-france.fr/fr/publications-et-statistiques/publications/responsabilite-societale-des-entreprises	bdf		
+e321	fiches	Le taux de change	https://www.banque-france.fr/fr/publications-et-statistiques/publications/le-taux-de-change	bdf		
+e321	fiches	La balance des paiements	https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-balance-des-paiements-et-la-position-exterieure	bdf		
+e322	fiches	Le système monétaire international	https://www.banque-france.fr/fr/publications-et-statistiques/publications/le-systeme-monetaire-international	bdf		
+e322	fiches	L'or	https://www.banque-france.fr/fr/publications-et-statistiques/publications/lor	bdf		
+e323	fiches	La crise de 2008	https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-crise-de-2008	bdf		
+e323	fiches	La stabilité financière	https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-stabilite-financiere	bdf		
+e323	fiches	La titrisation	https://www.banque-france.fr/fr/publications-et-statistiques/publications/titrisation	bdf		
+e332	fiches	L'Union économique et monétaire	https://www.banque-france.fr/fr/publications-et-statistiques/publications/lunion-economique-et-monetaire-uem	bdf		
+e332	fiches	L'euro	https://www.banque-france.fr/fr/publications-et-statistiques/publications/leuro	bdf		
+e332 e423	fiches	La crise des dettes souveraines	https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-crise-des-dettes-souveraines-de-la-zone-euro-2010-2012	bdf		
+e411	fiches	Inflation et déflation	https://www.banque-france.fr/fr/publications-et-statistiques/publications/inflation-et-deflation	bdf		
+e411	fiches	La mesure du pouvoir d'achat	https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-mesure-du-pouvoir-dachat	bdf		
+e421	fiches	La politique monétaire	https://www.banque-france.fr/fr/publications-et-statistiques/publications/quest-ce-que-la-politique-monetaire	bdf		
+e421	fiches	La transmission de la politique monétaire	https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-transmission-de-la-politique-monetaire	bdf		
+e421	fiches	Les politiques monétaires non conventionnelles	https://www.banque-france.fr/fr/publications-et-statistiques/publications/les-politiques-monetaires-non-conventionnelles	bdf		
+e423	fiches	Politiques monétaire et budgétaire	https://www.banque-france.fr/fr/publications-et-statistiques/publications/interdependances-entre-la-politique-monetaire-et-la-politique-budgetaire	bdf		
+e423	fiches	La dette publique	https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-dette-publique	bdf		
+e113	articles	La physiocratie	https://ses.ens-lyon.fr/ressources/grands-dossiers/la-pensee-economique/la-physiocratie-et-le-circuit-economique-12142	ses		
+e113	articles	Les classiques : Smith et Ricardo	https://ses.ens-lyon.fr/ressources/grands-dossiers/la-pensee-economique/les-classiques-i-a-smith-et-d-ricardo-12143	ses		
+e113	articles	Les classiques : Malthus, Say, Mill	https://ses.ens-lyon.fr/ressources/grands-dossiers/la-pensee-economique/les-classiques-ii-t-r-malthus-j-b-say-j-s-mill-12144	ses		
+e113	articles	Les adversaires des classiques	https://ses.ens-lyon.fr/ressources/grands-dossiers/la-pensee-economique/les-adversaires-des-classiques-jusqu-a-marx-50161	ses		
+e112	articles	Monnaie, banque, finance après la crise	https://ses.ens-lyon.fr/articles/monnaie-banque-finance-ou-en-est-on-apres-la-crise--158460	ses		
+e131	articles	La socialisation (M. Darmon)	https://ses.ens-lyon.fr/articles/muriel-darmon-et-le-concept-de-socialisation-28849	ses		
+e131	articles	La sociologie des réseaux sociaux	https://ses.ens-lyon.fr/articles/les-reseaux-sociaux-138014	ses		
+e131	articles	Penser le lien social (S. Paugam)	https://ses.ens-lyon.fr/articles/serge-paugam-comment-penser-le-lien-social-et-la-solidarite--151169	ses		
+e132	articles	L'économie expérimentale	https://ses.ens-lyon.fr/articles/l-economie-experimentale-une-discipline-en-plein-essor-25417	ses		
+e211	articles	Le progrès technique	https://ses.ens-lyon.fr/articles/le-progres-technique-25369	ses		
+e212	articles	Le développement (E. Duflo)	https://ses.ens-lyon.fr/articles/esther-duflo-premiere-economiste-du-developpement-honoree-de-la-medaille-clark-96344	ses		
+e213	articles	Réflexions sur la croissance verte	https://ses.ens-lyon.fr/articles/reflexions-sur-la-croissance-verte-74827	ses		
+e213	articles	Le développement durable	https://ses.ens-lyon.fr/articles/developpement-durable-et-economie-de-l-environnement-25384	ses		
+e213 e422	articles	La politique climatique et ses choix éthiques	https://ses.ens-lyon.fr/articles/la-politique-climatique-et-les-choix-ethiques-289552	ses		
+e222	articles	Classes moyennes et déclassement (É. Maurin)	https://ses.ens-lyon.fr/articles/rencontre-avec-eric-maurin-183872	ses		
+e222	articles	La sociologie des classes moyennes	https://ses.ens-lyon.fr/articles/la-sociologie-des-classes-moyennes-autour-des-travaux-de-serge-bosc-50414	ses		
+e222	articles	Qu'est-ce qu'une école juste ?	https://ses.ens-lyon.fr/articles/marie-duru-bellat-et-eric-charbonnier-qu-est-ce-qu-une-ecole-juste--89769	ses		
+e223	articles	La sociologie de la famille	https://ses.ens-lyon.fr/articles/la-sociologie-de-la-famille-autour-de-jean-hugues-dechaux-31005	ses		
+e223	articles	Les migrations et leur effet économique	https://ses.ens-lyon.fr/articles/les-migrations-et-leur-impact-economique-174426	ses		
+e231	articles	Analyse économique de l'entreprise	https://ses.ens-lyon.fr/articles/analyse-economique-de-l-entreprise-au-dela-de-la-black-box--137908	ses		
+e232	articles	Théorie des jeux et information (J. Tirole)	https://ses.ens-lyon.fr/articles/jean-tirole-de-la-theorie-des-jeux-et-de-l-information-aux-sciences-humaines-50777	ses		
+e233	articles	L'économie des ressources humaines	https://ses.ens-lyon.fr/articles/l-economie-des-ressources-humaines-pouvoir-et-limites-des-incitations-25397	ses		
+e311	articles	Mondialisation : où en est-on ?	https://ses.ens-lyon.fr/articles/mondialisation-ou-en-est-on--43370	ses		
+e311	articles	La mondialisation après la crise	https://ses.ens-lyon.fr/articles/la-mondialisation-apres-la-crise-267281	ses		
+e312	articles	Mondialisation et commerce international	https://ses.ens-lyon.fr/articles/mondialisation-et-commerce-international-25427	ses		
+e331	articles	L'Union européenne après le Brexit	https://ses.ens-lyon.fr/articles/lunion-europeenne-apres-le-brexit	ses		
+e331	articles	Quel avenir pour l'Union européenne ?	https://ses.ens-lyon.fr/articles/quel-avenir-pour-l-union-europeenne--198741	ses		
+e323	articles	La finance de marché et ses crises (A. Orléan)	https://ses.ens-lyon.fr/articles/andre-orlean-la-finance-de-marche-et-ses-crises-77458	ses		
+e411 e233	articles	Dossier : le marché du travail	https://ses.ens-lyon.fr/ressources/grands-dossiers/travail-et-marche-du-travail	ses		
+e113	articles	La révolution marginaliste	https://ses.ens-lyon.fr/ressources/grands-dossiers/la-pensee-economique/la-revolution-marginaliste-en-question-12153	ses		
+e113 e412	articles	Keynes et la macroéconomie	https://ses.ens-lyon.fr/ressources/grands-dossiers/la-pensee-economique/j-m-keynes-et-la-macroeconomie	ses		
+e311	articles	Dossier : la mondialisation	https://ses.ens-lyon.fr/ressources/grands-dossiers/la-mondialisation	ses		
+e33	articles	Dossier : l'Union européenne	https://ses.ens-lyon.fr/ressources/grands-dossiers/lunion-europeenne	ses		
+e213	articles	Dossier : le développement durable	https://ses.ens-lyon.fr/ressources/grands-dossiers/le-developpement-durable	ses		
+e131	articles	Dossier : les socialisations	https://ses.ens-lyon.fr/ressources/grands-dossiers/les-socialisations	ses		
+e222 e432	articles	Dossier : les inégalités	https://ses.ens-lyon.fr/ressources/grands-dossiers/les-inegalites	ses		
+e411	articles	Les politiques de l'emploi	https://ses.ens-lyon.fr/articles/les-politiques-de-l-emploi-47267	ses		
+e412	articles	Les progrès de l'analyse macroéconomique	https://ses.ens-lyon.fr/articles/les-progres-dans-l-analyse-macroeconomique-par-hubert-kempf-26496	ses		
+e412	articles	Lire Keynes (B. Gazier)	https://ses.ens-lyon.fr/articles/bernard-gazier-comment-lire-keynes-aujourd-hui--85313	ses		
+e421	articles	Politiques économiques : théorie et pratique	https://ses.ens-lyon.fr/articles/les-politiques-economiques-entre-theorie-et-pratique-32366	ses		
+e421	articles	Politiques économiques : leçons de la crise	https://ses.ens-lyon.fr/articles/politiques-economiques-les-lecons-de-la-crise-114679	ses		
+e422	articles	Évaluer les politiques publiques	https://ses.ens-lyon.fr/articles/evaluer-les-politiques-publiques-pourquoi-et-comment-234388	ses		
+e431	articles	L'impôt sur les successions (T. Piketty)	https://ses.ens-lyon.fr/articles/conference-de-thomas-piketty-pour-les-enseignants-de-ses-a-quoi-sert-l-impot-sur-les-successions--35915	ses		
+e432	articles	Fiscalité et redistribution (E. Saez)	https://ses.ens-lyon.fr/articles/emmanuel-saez-fiscalite-et-politique-redistributive-84803	ses		
+e432	articles	Les politiques antidiscriminatoires	https://ses.ens-lyon.fr/articles/discriminations-et-politiques-antidiscriminatoires-31414	ses		
+e433	articles	Réformer le système de retraite	https://ses.ens-lyon.fr/articles/reformer-le-systeme-de-retraite-pourquoi-comment	ses		
+h111	articles	Dossier : géographie du politique	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-du-politique	geo		
+h122	articles	Guerre en Ukraine : quelques clés	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-du-politique/articles/guerre-en-ukraine-quelques-cles	geo		
+h122	articles	Le Sud global, nouvel acteur ?	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/inegalites/articles/sud-global	geo		
+h123	articles	Le droit comme arme (lawfare)	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-du-politique/articles/le-lawfare-ou-les-usages-strategiques-de-la-norme	geo		
+h123	articles	Géopolitique de l'Antarctique	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/changement-global/articles-scientifiques/geopolitique-de-l-antarctique	geo		
+h131	articles	La ligne Nord-Sud	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/inegalites/articles/limite-nord-sud	geo		
+h131	articles	Découper le monde selon la richesse	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/inegalites/articles/decoupage-economique-mondial	geo		
+h131 h221	articles	Dossier : développement et inégalités	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/inegalites	geo		
+h211	articles	Dossier : océans et mondialisation	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation	geo		
+h211	articles	Dossier : mobilités, flux et transports	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/mobilites-flux-et-transports	geo		
+h212	articles	Swift et la mondialisation financière	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/inegalites/articles/swift	geo		
+h212 h413	articles	La banane et ses firmes transnationales	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/amerique-latine/articles-scientifiques/le-systeme-productif-de-la-banane-en-amerique-tropicale-un-espace-mis-en-reseau-par-des-firmes-transnationales	geo		
+h213	articles	Détroits et canaux internationaux	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/articles-scientifiques/passages-strategiques-maritimes-ppo-geopolitique	geo		
+h213	articles	Centres de données et cyberespace	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-critique-des-ressources/articles/centres-de-donnees-intelligence-artificielle-cyberespace-pouvoir-et-territoire	geo		
+h213	articles	Dossier : la frontière	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/la-frontiere-discontinuites-et-dynamiques	geo		
+h221	articles	Dossier : le développement durable	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/developpement-durable-approches-geographiques	geo		
+h222	articles	Dossier : géographie des ressources	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-critique-des-ressources	geo		
+h222	articles	Géopolitique du blé	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-critique-des-ressources/articles/geopolitique-du-ble	geo		
+h222	articles	La Norvège et l'énergie	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-critique-des-ressources/articles/energie-fossile-norvege	geo		
+h222 h321	articles	L'Irak en manque d'eau	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-critique-des-ressources/articles/irak-un-pays-post-conflit-en-manque-deau	geo		
+h223	articles	Le réchauffement et les politiques climatiques	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/changement-global/articles-scientifiques/rechauffement-climatique-politiques-climatiques	geo		
+h223	articles	La crise climatique dans les atolls	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/changement-global/articles-scientifiques/crise-climatique-urgence-atolls	geo		
+h223	articles	Les forêts dans le monde	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/changement-global/articles-scientifiques/forets-dans-le-monde	geo		
+h231	articles	Dossier : la France, des territoires en mutation	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-france-des-territoires-en-mutation	geo		
+h231	articles	Le Havre, de l'industrie à la métropole	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-france-des-territoires-en-mutation/articles-scientifiques/desindustrialisation-metropolisation-le-havre	geo		
+h233	articles	Où en est la francophonie ?	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-du-politique/articles/francophonie	geo		
+h233	articles	Les îles Éparses	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-du-politique/articles/glorieuses-iles-eparses-et-diego-garcia-archipel-des-chagos-des-amp-au-service-des-zee	geo		
+h233	articles	Le cinéma français dans la mondialisation	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-du-politique/articles/cinema-france-mondialisation	geo		
+h311	articles	Dossier : territoires européens	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/territoires-europeens-regions-etats-union	geo		
+h311 h313	articles	Les élargissements futurs de l'Union	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/territoires-europeens-regions-etats-union/articles-scientifiques/elargissements-union-europeenne	geo		
+h311	articles	Les frontières de l'Union	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/territoires-europeens-regions-etats-union/articles-scientifiques/les-frontieres-de-l-union-europeenne-representations-et-defis	geo		
+h311 h232	articles	La politique de cohésion	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/territoires-europeens-regions-etats-union/articles-scientifiques/politique-de-cohesion-2021-2027	geo		
+h313	articles	Le Pacte vert européen	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/territoires-europeens-regions-etats-union/articles-scientifiques/pacte-vert	geo		
+h312	articles	Dossier : la Russie	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-russie-des-territoires-en-recomposition	geo		
+h312	articles	La Russie, puissance arctique contrariée	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-russie-des-territoires-en-recomposition/articles-scientifiques/puissance-arctique	geo		
+h312	articles	Kaliningrad	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-russie-des-territoires-en-recomposition/articles-scientifiques/kaliningrad	geo		
+h312	articles	Dossier : la Méditerranée	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-mediterranee-une-geographie-paradoxale	geo		
+h312	articles	La démographie en Méditerranée	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-mediterranee-une-geographie-paradoxale/articles-scientifiques/transitions-demographiques	geo		
+h321	articles	Dossier : Afrique(s)	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/afrique-dynamiques-regionales	geo		
+h322	articles	La présence économique chinoise en Afrique	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/afrique-dynamiques-regionales/articles-scientifiques/presence-economique-chinoise-en-afrique	geo		
+h322	articles	Diamniadio, ville nouvelle au Sénégal	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/afrique-dynamiques-regionales/articles-scientifiques/diamniadio-un-projet-de-ville-nouvelle-au-senegal	geo		
+h323	articles	Dossier : Afrique, territoires et conflits	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/afrique-subsaharienne-territoires-et-conflits	geo		
+h323	articles	Le canal de Suez	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/corpus-documentaire/canal-de-suez-strategique	geo		
+h412	articles	Dossier : les États-Unis	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/etats-unis-espaces-de-la-puissance-espaces-en-crises	geo		
+h412	articles	La Silicon Valley	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/etats-unis-espaces-de-la-puissance-espaces-en-crises/articles-scientifiques/silicon-valley-territoire-productif-innovation	geo		
+h412	articles	Les États-Unis et le changement climatique	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/etats-unis-espaces-de-la-puissance-espaces-en-crises/articles-scientifiques/etats-unis-changement-climatique	geo		
+h412	articles	Trump et le néoconservatisme	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-du-politique/articles/donald-trump-et-le-neoconservatisme-rupture-ou-continuite	geo		
+h411 h412	articles	Les territoires ultramarins des États-Unis	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/etats-unis-espaces-de-la-puissance-espaces-en-crises/articles-scientifiques/territoires-des-etats-unis	geo		
+h413	articles	Dossier : l'Amérique latine	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/amerique-latine	geo		
+h413	articles	Villes et inégalités en Amérique latine	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/amerique-latine/articles-scientifiques/systemes-urbains-latino-americains-metropolisation-inegalites-sociales	geo		
+h411	articles	Les fronts agricoles sud-américains	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/amerique-latine/le-bresil-ferme-du-monde/articles-scientifiques/fronts-agricoles-amerique-latine	geo		
+h421	articles	L'espace indopacifique	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/articles-scientifiques/espace-indopacifique-geopolitique	geo		
+h421	articles	Dossier : l'Asie du Sud-Est	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/asie-du-sud-est	geo		
+h421 h422	articles	Dossier : le Japon	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/japon	geo		
+h422	articles	Hô Chi Minh-Ville dans la mondialisation	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/asie-du-sud-est/articles-scientifiques/metropolisation-ho-chi-minh-ville-vietnam	geo		
+h422	articles	Les ports chinois et leurs arrière-pays	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-chine/articles-scientifiques/rangee-portuaire-chinoise	geo		
+h423	articles	Dossier : la Chine	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-chine	geo		
+h423	articles	Les nouvelles routes de la soie	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-chine/articles-scientifiques/nouvelles-routes-soie-bri-belt-and-road-initiative	geo		
+h423	articles	Le soft power chinois	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-chine/articles-scientifiques/forces-et-faiblesses-du-soft-power-chinois	geo		
+h423	articles	L'immobilier en Chine	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-chine/articles-scientifiques/limmobilier-en-chine-entre-vulnerabilite-et-relance	geo		
+h423	articles	Dossier : le monde indien	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/le-monde-indien-populations-et-espaces	geo		
+h423	articles	L'Inde, pharmacie du Sud	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/le-monde-indien-populations-et-espaces/articles-scientifiques/inde-dans-la-mondialisation-pharmaceutique-sud-sud	geo		
+h423	articles	La diaspora indienne	https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/le-monde-indien-populations-et-espaces/articles-scientifiques/diaspora-indienne	geo		
+h113	articles	Qu'est-ce que la décolonisation ?	https://ehne.fr/fr/encyclopedie/th%C3%A9matiques/l'europe-et-le-monde/les-europeens-et-les-decolonisations/qu'est-ce-que-la-decolonisation-definition-dates-cles-et-debats	ehne		
+h113 h131	articles	Qu'est-ce que le Tiers-Monde ?	https://ehne.fr/fr/encyclopedie/th%C3%A9matiques/relations-internationales/organiser-le-systeme-international/qu'est-ce-que-le-tiers-monde-definition-histoire-et-usages-d'un-concept	ehne		
+h113	articles	Les guerres d'Indochine et du Vietnam	https://ehne.fr/fr/eduscol/terminale-generale/la-multiplication-des-acteurs-internationaux-dans-un-monde-bipolaire-de-1945-au-debut-des-annees/une-nouvelle-donne-geopolitique-bipolarisation-et-emergence-du-tiers-monde/guerres-d'indochine-et-du-vietnam-les	ehne		
+h112	articles	1948 : le coup de Prague	https://ehne.fr/fr/eduscol/terminale-generale/la-multiplication-des-acteurs-internationaux-dans-un-monde-bipolaire-de-1945-au-debut-des-annees/la-fin-de-la-seconde-guerre-mondiale-et-les-debuts-d%27un-nouvel-ordre-mondial/le-coup-de-prague-25-fevrier-1948	ehne		
+h132	articles	La crise de 1929 en Amérique latine	https://ehne.fr/fr/eduscol/terminale-generale/fragilites-des-democraties-totalitarismes-et-seconde-guerre-mondiale-1929-1945/l%27impact-de-la-crise-de-1929-desequilibres-economiques-et-sociaux/consequences-de-la-crise-de-1929-en-amerique-latine-les	ehne		
+h123	articles	Les organisations internationales en Europe	https://ehne.fr/fr/encyclopedie/th%C3%A9matiques/relations-internationales/organiser-le-syst%C3%A8me-international/les-organisations-internationales-en-europe	ehne		
+h123	articles	La CNUCED et le tiers-mondisme	https://ehne.fr/fr/encyclopedie/th%C3%A9matiques/relations-internationales/organiser-le-systeme-international/la-cnuced-de-la-revendication-tiersmondiste-a-la-crise-de-la-dette	ehne		
+h111	articles	Dossier : la puissance	https://www.diploweb.com/Dossier-geopolitique-et-strategique-La-puissance.html	diploweb		
+h111	articles	La situation géographique	https://www.diploweb.com/2-La-situation-geographique.html	diploweb		
+h121	articles	Un monde en quête de puissance	https://www.diploweb.com/Un-monde-en-quete-de-puissance.html	diploweb		
+h133	cours	Melchior : la croissance économique	https://www.melchior.fr/cours/complet/cours-1-la-croissance-economique	melchior		
+h233	articles	La France face aux menaces maritimes	https://www.vie-publique.fr/parole-dexpert/281186-la-france-face-aux-nouvelles-menaces-maritimes-par-bernard-rogel	vp		
+h233	articles	Revue nationale stratégique 2022	https://www.vie-publique.fr/files/rapport/pdf/287163.pdf	vp		
+e211	videos	Le produit intérieur brut	https://www.youtube.com/watch?v=ROpFSrUMs-A	dme	Dessine-moi l'éco	
+e112	videos	La création monétaire	https://www.youtube.com/watch?v=o2u7Xa57y8A	dme	Dessine-moi l'éco	
+e232	videos	Monopoles et oligopoles	https://www.youtube.com/watch?v=RUJg5cZ-Bl0	dme	Dessine-moi l'éco	
+e123	videos	L'État doit-il interdire les monopoles ?	https://www.youtube.com/watch?v=yKx6VsHveCg	dme	Dessine-moi l'éco	
+e312	videos	L'avantage comparatif	https://www.youtube.com/watch?v=ip9d1UJ4RYg	dme	Dessine-moi l'éco	
+e332	videos	La BCE face à la crise de la dette	https://www.youtube.com/watch?v=cejxjT_4GA4	dme	Dessine-moi l'éco	
+e411	videos	La mesure du chômage	https://www.youtube.com/watch?v=0AJLLsL2mZg	dme	Dessine-moi l'éco	
+e411	videos	Les dangers de la déflation	https://www.youtube.com/watch?v=U0oti-8Wc6E	dme	Dessine-moi l'éco	
+e421	videos	Austérité ou relance ?	https://www.youtube.com/watch?v=rgiUVuzGxe0	dme	Dessine-moi l'éco	
+e421	videos	Le Quantitative Easing	https://www.youtube.com/watch?v=8NSCwGxXplQ	dme	Dessine-moi l'éco	
+e423	videos	Un État peut-il faire faillite ?	https://www.youtube.com/watch?v=_K7pOATTPqA	dme	Dessine-moi l'éco	
+e433	videos	La protection sociale	https://www.youtube.com/watch?v=Z0IPxLcD_fA	dme	Dessine-moi l'éco	
+e213	videos	La décroissance	https://www.youtube.com/watch?v=TJymoeijdDs	dme	Dessine-moi l'éco	
+e321	videos	La valeur d'une monnaie	https://www.youtube.com/watch?v=k8InNv3RfCA	dme	Dessine-moi l'éco	
+e322	videos	À quoi sert le FMI ?	https://www.youtube.com/watch?v=_1nwrugOePU	dme	Dessine-moi l'éco	
+e422	videos	Le budget de l'État	https://www.youtube.com/watch?v=TQkuaDfjmyU	dme	Dessine-moi l'éco	
+h122	videos	Pakistan, puissance montante	https://www.youtube.com/watch?v=qgFqg2EDivg	ddc	Le Dessous des cartes, ARTE	
+h123	videos	L'ONU et la succession de son secrétaire général	https://www.youtube.com/watch?v=vzzUw9olAz8	ddc	Le Dessous des cartes, ARTE	
+h223	videos	COP31, l'ère de l'électrique ?	https://www.youtube.com/watch?v=fnLlBS5fWHw	ddc	Le Dessous des cartes, ARTE	
+h233	videos	Afrique : la France en recul	https://www.youtube.com/watch?v=RixqgRPivP0	ddc	Le Dessous des cartes, ARTE	
+h311	videos	Quatre pays candidats à l'Union	https://www.youtube.com/watch?v=D-VJvYRyFt4	ddc	Le Dessous des cartes, ARTE	
+h312	videos	Russie - UE : la guerre hybride	https://www.youtube.com/watch?v=8dTRN2WCJ60	ddc	Le Dessous des cartes, ARTE	
+h313	videos	L'Union face aux crises	https://www.youtube.com/watch?v=3mPKa71R3zg	ddc	Le Dessous des cartes, ARTE	
+h313	videos	Défense européenne : le réarmement	https://www.youtube.com/watch?v=anRzNJXKMOM	ddc	Le Dessous des cartes, ARTE	
+h313	videos	L'Europe et les États-Unis	https://www.youtube.com/watch?v=7wbTWumOuQU	ddc	Le Dessous des cartes, ARTE	
+h321	videos	Nigeria, les failles d'un géant	https://www.youtube.com/watch?v=2IxN4A8KkE0	ddc	Le Dessous des cartes, ARTE	
+h322	videos	Afrique : l'année de la croissance	https://www.youtube.com/watch?v=7jbu6pIi_YA	ddc	Le Dessous des cartes, ARTE	
+h322	videos	Cacao : à qui profite le chocolat ?	https://www.youtube.com/watch?v=VJYy8k62JuE	ddc	Le Dessous des cartes, ARTE	
+h323	videos	Afrique : comprendre les coups d'État	https://www.youtube.com/watch?v=s6qiRtkk_uY	ddc	Le Dessous des cartes, ARTE	
+h323	videos	Émirats - Arabie saoudite	https://www.youtube.com/watch?v=ReieVCjOkto	ddc	Le Dessous des cartes, ARTE	
+h411	videos	UE - Mercosur	https://www.youtube.com/watch?v=6QHiTGdjWQk	ddc	Le Dessous des cartes, ARTE	
+h412	videos	L'économie selon Trump	https://www.youtube.com/watch?v=tUC1YZcHzEs	ddc	Le Dessous des cartes, ARTE	
+h412	videos	États-Unis : les fractures	https://www.youtube.com/watch?v=Wpk80jgXbdQ	ddc	Le Dessous des cartes, ARTE	
+h413	videos	L'Amérique latine sous les radars ?	https://www.youtube.com/watch?v=KsfEyCr4NCo	ddc	Le Dessous des cartes, ARTE	
+h413	videos	Le Brésil de Lula	https://www.youtube.com/watch?v=3G69LaJZijc	ddc	Le Dessous des cartes, ARTE	
+h421	videos	Les pays asiatiques du sommet de l'APEC	https://www.youtube.com/watch?v=NyfRoUgsSw4	ddc	Le Dessous des cartes, ARTE	
+h422	videos	Asie - Afrique : forces et faiblesses	https://www.youtube.com/watch?v=QG2nL-TKcas	ddc	Le Dessous des cartes, ARTE	
+h423	videos	Chine, l'autre grande puissance	https://www.youtube.com/watch?v=axvo9i3BR4Y	ddc	Le Dessous des cartes, ARTE	
+h423	videos	Inde, champion en devenir	https://www.youtube.com/watch?v=FqtB4A0qAVk	ddc	Le Dessous des cartes, ARTE	
+d102n2	cours	Le rôle de l’État dans l’innovation	https://misterprepa.net/importance-etat-innovation/	misterprepa		
+d104n1	cours	Le commerce international dans la pensée économique	https://ses.ens-lyon.fr/articles/le-commerce-international-dans-la-pensee-economique	ses		
+d104n1	cours	Les dates clés du commerce international et régional	https://misterprepa.net/dates-cles-commerce-international-regional/	misterprepa		
+d104n1	cours	Théories du commerce international	https://www.lafinancepourtous.com/decryptages/politiques-economiques/theories-economiques/theories-du-commerce-international/	lfpt		
+d104n2	cours	Quelles politiques commerciales pour concilier prospérité…	https://ses.ens-lyon.fr/articles/quelles-politiques-commerciales-pour-concilier-prosperite-resilience-et-stabilite-internationale	ses		
+d105n1	cours	Question 3. L’action des politiques budgétaire et…	https://www.melchior.fr/cours/question-3-l-action-des-politiques-budgetaire-et-monetaire-sur-la-conjoncture	melchior		
+d105n1	cours	Question 4. L’articulation des politiques budgétaire et…	https://www.melchior.fr/cours/question-4-l-articulation-des-politiques-budgetaire-et-monetaire-dans-le-cadre-europeen	melchior		
+d201n1	cours	Prépa ECT : Comprendre les sources du droit	https://misterprepa.net/comprendre-les-sources-du-droit/	misterprepa		
+d202n2	cours	Droit ECT : Les formes juridiques pour les concours	https://misterprepa.net/formes-juridiques-ect/	misterprepa		
+d205	cours	Comprendre les différentes spécificités du contrat de…	https://misterprepa.net/comprendre-les-differentes-specificites-du-contrat-de-travail/	misterprepa		
+e111	cours	COURS 1 : Les acteurs et les grandes fonctions de l’économie	https://www.melchior.fr/cours/cours-1-les-acteurs-et-les-grandes-fonctions-de-l-economie	melchior		
+e113	cours	COURS 3 : Les grands courants de l’analyse économique…	https://www.melchior.fr/cours/cours-3-les-grands-courants-de-l-analyse-economique-depuis-le-xvie-siecle	melchior		
+e121	cours	COURS 1: L’équilibre micro-économique du producteur et du…	https://www.melchior.fr/cours/cours-1-l-equilibre-micro-economique-du-producteur-et-du-consommateur	melchior		
+e13	cours	La sociologie en ESH: par où commencer ?	https://misterprepa.net/methodologie-en-sociologie-pour-comprendre-les-attentes/	misterprepa		
+e131	cours	COURS 2 : Les grands courants de la pensée sociologique…	https://www.melchior.fr/cours/cours-2-les-grands-courants-de-la-pensee-sociologique-depuis-le-xixeme-siecle	melchior		
+e211	cours	La croissance économique et le modèle de Solow	https://misterprepa.net/modele-de-solow-croissance-economique/	misterprepa		
+e213	cours	COURS 3 : La soutenabilité de la croissance et du…	https://www.melchior.fr/cours/cours-3-la-soutenabilite-de-la-croissance-et-du-developpement	melchior		
+e221	cours	COURS 1 : Les transformations des structures économiques…	https://www.melchior.fr/cours/cours-1-les-transformations-des-structures-economiques-et-financieres	melchior		
+e222	cours	COURS 2 : Mobilité sociale et transformations des…	https://www.melchior.fr/cours/cours-2-mobilite-sociale-et-transformations-des-structures-sociales	melchior		
+e223	cours	COURS 3 : Transformations démographiques et évolutions des…	https://www.melchior.fr/cours/cours-3-transformations-demographiques-et-evolutions-des-modes-de-vie	melchior		
+e231	cours	COURS 1 : Les transformations de l’entreprise et de sa…	https://www.melchior.fr/cours/cours-1-les-transformations-de-l-entreprise-et-de-sa-gouvernance-depuis-le-xixeme-siecle	melchior		
+e232	cours	COURS 2 : Concurrence imparfaite et stratégies des firmes	https://www.melchior.fr/cours/cours-2-concurrence-imparfaite-et-strategies-des-firmes	melchior		
+e233	cours	Cours 3 : Eléments de sociologie du travail et des…	https://www.melchior.fr/cours/cours-3-elements-de-sociologie-du-travail-et-des-organisations	melchior		
+e311	cours	COURS 1 : L'ouverture des économies depuis le XIXe siècle…	https://www.melchior.fr/cours/cours-1-l-ouverture-des-economies-depuis-le-xixe-siecle-evolution-et-acteurs	melchior		
+e312	cours	COURS 2 : L’analyse économique des échanges internationaux	https://www.melchior.fr/cours/cours-2-l-analyse-economique-des-echanges-internationaux	melchior		
+e313	cours	COURS 3 : Régionalisation, gouvernance et régulations…	https://www.melchior.fr/cours/cours-3-regionalisation-gouvernance-et-regulations-internationales	melchior		
+e321	cours	COURS 1 : Balance des paiements, cours de change et…	https://www.melchior.fr/cours/cours-1-balance-des-paiements-cours-de-change-et-systeme-de-change	melchior		
+e322	articles	Évolutions du système financier international et réformes…	https://ses.ens-lyon.fr/articles/evolutions-du-systeme-financier-international-et-reformes-bancaires	ses		
+e322	cours	COURS 2 : L’évolution du système monétaire international…	https://www.melchior.fr/cours/cours-2-l-evolution-du-systeme-monetaire-international-depuis-le-xixe-siecle	melchior		
+e331	cours	COURS 1 : La dynamique de la construction européenne	https://www.melchior.fr/cours/cours-1-la-dynamique-de-la-construction-europeenne	melchior		
+e332	cours	COURS 2 : L'Europe économique et monétaire	https://www.melchior.fr/cours/cours-2-l-europe-economique-et-monetaire	melchior		
+e412	cours	COURS 2 : L’équilibre macroéconomique à travers les…	https://www.melchior.fr/cours/cours-2-l-equilibre-macroeconomique-travers-les-modeles-lm-lm-bp-ogdg	melchior		
+e42	cours	Déficit structurel	https://www.lafinancepourtous.com/decryptages/vie-economique/politiques-economiques/comptes-publics/le-deficit-public/deficit-structurel/	lfpt		
+e42	cours	Le déficit public	https://www.lafinancepourtous.com/decryptages/politiques-economiques/economie-francaise/comptes-publics/le-deficit-public/	lfpt		
+e421	cours	COURS 1 : Fluctuations économiques et politiques de…	https://www.melchior.fr/cours/cours-1-fluctuations-economiques-et-politiques-de-regulation-des-cycles	melchior		
+e422	cours	COURS 2 : Politiques structurelles et interventions de…	https://www.melchior.fr/cours/cours-2-politiques-structurelles-et-interventions-de-l-etat-face-aux-defaillances-de-marche	melchior		
+e431	cours	COURS 1 : Justice sociale et légitimation de…	https://www.melchior.fr/cours/cours-1-justice-sociale-et-legitimation-de-l-intervention-publique	melchior		
+e432	cours	COURS 2 : Les politiques de lutte contre les inégalités	https://www.melchior.fr/cours/cours-2-les-politiques-de-lutte-contre-les-inegalites	melchior		
+e433	cours	COURS 3 : Etat-providence et protection sociale	https://www.melchior.fr/cours/cours-3-etat-providence-et-protection-sociale	melchior		
+g103	cours	La science doit "nous rendre comme maîtres et possesseurs…	https://www.philolog.fr/la-science-doit-nous-rendre-comme-maitres-et-possesseurs-de-la-nature-descartes/	philolog		
+g103	cours	La science est-elle incompatible avec la religion?	https://www.philolog.fr/la-science-est-elle-incompatible-avec-la-religion/	philolog		
+g103n1	cours	Descartes et la science moderne	https://www.coursdephilosophie.fr/post/descartes-et-la-science-moderne	philocours		
+g104n1	cours	Le progres technique definition et role economique	https://misterprepa.net/le-progres-technique-definition-et-role-economique/	misterprepa		
+g105	cours	Nature et souveraineté de l’opinion dans la société…	https://www.philolog.fr/nature-et-souverainete-de-lopinion-dans-la-societe-democratique-tocqueville-explication/	philolog		
+g107	cours	Eloge de l’esprit des Lumières.	https://www.philolog.fr/eloge-de-lesprit-des-lumieres/	philolog		
+g109	cours	Existentialisme et pensée existentielle. Benjamin Fondane.	https://www.philolog.fr/existentialisme-et-pensee-existentielle-benjamin-fondane/	philolog		
+g110	cours	Méthodologie de la dissertation philosophique.	https://www.philolog.fr/methodologie-de-la-dissertation-philosophique/	philolog		
+g110	exo	Réviser la méthode de la dissertation	https://www.coursdephilosophie.fr/méthode-dissertation-culture-generale	philocours		
+g110	exo	Corrigés de dissertation	https://www.coursdephilosophie.fr/erreurs-corrections-dissertation-cpge	philocours		
+g110n2	fiches	Est-ce utile de travailler la contraction/synthèse de…	https://misterprepa.net/travailler-contraction-synthese-prepa/	misterprepa		
+g201	cours	Analyse des sujets : récurrences, cartographie et priorités	https://ecg-humanite.fr/humanite/sujets-concours/analyse	humanite		
+g201	cours	Aristote, Les Politiques : l’homme est-il un animal…	https://ecg-humanite.fr/humanite/textes/aristote-politique-animal-politique	humanite		
+g201	cours	Culture générale 2027 : le kit de survie sur le thème de…	https://misterprepa.net/culture-generale-humanite-kit-romain-treffel/	misterprepa		
+g201	cours	Descartes, Discours de la méthode : l’homme, la machine et…	https://ecg-humanite.fr/humanite/textes/descartes-machine-nature	humanite		
+g201	cours	Existe-t-il un progrès moral de l’humanité ?	https://ecg-humanite.fr/humanite/problematiques/progres-moral-humanite	humanite		
+g201	cours	Existe-t-il une seule humanité ?	https://ecg-humanite.fr/humanite/problematiques/une-seule-humanite	humanite		
+g201	cours	Homo, humanus, humanitas : trois mots pour comprendre…	https://ecg-humanite.fr/humanite/homo-humanus-humanitas	humanite		
+g201	cours	Kant : traiter l’humanité comme une fin en soi	https://ecg-humanite.fr/humanite/textes/kant-humanite-fin-en-soi	humanite		
+g201	cours	L'humanité	https://www.coursdephilosophie.fr/dossier-humanit%C3%A9	philocours		
+g201	cours	La machine déshumanise-t-elle l’homme ?	https://ecg-humanite.fr/humanite/problematiques/machine-deshumanise-t-elle-homme	humanite		
+g201	cours	Le transhumanisme accomplit-il ou détruit-il l’humanisme ?	https://ecg-humanite.fr/humanite/problematiques/transhumanisme-humanisme	humanite		
+g201	cours	L’animalité est-elle le contraire de l’humanité ?	https://ecg-humanite.fr/humanite/problematiques/animalite-contraire-humanite	humanite		
+g201	cours	l’humanité est-elle universelle ?	https://ecg-humanite.fr/humanite/problematiques/humanite-universelle	humanite		
+g201	cours	L’inhumain appartient-il à l’humanité ?	https://ecg-humanite.fr/humanite/problematiques/inhumain-appartient-humanite	humanite		
+g201	cours	Peut-on perdre son humanité ?	https://ecg-humanite.fr/humanite/problematiques/perdre-son-humanite	humanite		
+g201	cours	Voltaire, Candide : peut-on encore croire que tout est…	https://ecg-humanite.fr/humanite/textes/voltaire-candide-optimisme-humanite	humanite		
+g201	exo	Faut-il préserver l’homme tel qu’il est ?	https://ecg-humanite.fr/humanite/dissertations/plans/faut-il-preserver-homme-tel-quil-est	humanite		
+g201	exo	L’inhumain est-il le propre de l’homme ?	https://ecg-humanite.fr/humanite/dissertations/plan-inhumain-propre-de-homme	humanite		
+g201n2	cours	Une machine peut-elle devenir humaine ?	https://ecg-humanite.fr/humanite/problematiques/machine-devenir-humaine	humanite		
+g201n3	cours	Dostoïevski, Les Frères Karamazov : pourquoi est-il plus…	https://ecg-humanite.fr/humanite/textes/dostoievski-freres-karamazov-amour-humanite	humanite		
+g201n3	cours	Hannah Arendt, Condition de l’homme moderne : pourquoi…	https://ecg-humanite.fr/humanite/textes/arendt-condition-homme-moderne	humanite		
+g201n3	cours	Homme, humain, humanité : quelles différences ?	https://ecg-humanite.fr/humanite/homme-humain-humanite	humanite		
+g201n3	cours	Primo Levi, Si c’est un homme : peut-on détruire…	https://ecg-humanite.fr/humanite/textes/primo-levi-si-cest-un-homme	humanite		
+g201	cours	Tombé en ECG : les sujets des concours des grandes écoles…	https://ecg-humanite.fr/humanite/sujets-concours/ecg	humanite		
+h113	articles	Guerre froide : articles et cartes	https://www.diploweb.com/+-Guerre-froide-+.html	diploweb		
+h113	articles	Les États-Unis et la nouvelle Guerre froide : la fin des…	https://www.diploweb.com/Les-Etats-Unis-et-la-nouvelle-Guerre-froide-la-fin-des-illusions.html	diploweb		
+h221	articles	Guerres invisibles : Nos prochains défis géopolitiques.…	https://www.diploweb.com/Guerres-invisibles-Nos-prochains-defis-geopolitiques-Entretien-avec-Thomas-Gomart.html	diploweb		
+h221	cours	Les défis géopolitiques et économiques de Taïwan	https://www.lafinancepourtous.com/2020/01/15/les-defis-geopolitiques-et-economiques-de-taiwan/	lfpt		
+h31	articles	Carte. Géopolitique de l'Union européenne (2024). Concours…	https://www.diploweb.com/Carte-Geopolitique-de-l-Union-europeenne-2024.html	diploweb		
+h31	articles	Europe puissance. D’une Union européenne pusillanime à une…	https://www.diploweb.com/D-une-Union-europeenne-pusillanime-a-une-UE-puissance.html	diploweb		
+h31	articles	Quelle est l’ampleur des défis énergétiques que l’UE doit…	https://www.diploweb.com/Quelle-est-l-ampleur-des-defis-energetiques-que-l-UE-doit-affronter.html	diploweb		
+h31	articles	Une analyse géopolitique de l'Union européenne, par P.…	https://www.diploweb.com/L-UE-modele-multipolaire.html	diploweb		
+h31	articles	Vidéo. J. Bueb et P. Durand La construction d’une…	https://www.diploweb.com/Video-J-Bueb-et-P-Durand-La-construction-d-une-puissance-verte-europeenne-Green-Deal-ou.html	diploweb		
+h31	cours	La dépendance de l’Union Européenne au gaz russe	https://misterprepa.net/dependance-union-europeenne-au-gaz-russe/	misterprepa		
+h31	cours	Pourquoi l’Union européenne a du mal à s’agrandir ?	https://misterprepa.net/difficile-union-europeenne-agrandir/	misterprepa		
+h323	articles	Afrique et Moyen-Orient : articles et cartes	https://www.diploweb.com/+-Afrique-et-Moyen-Orient-+.html	diploweb		
+h323	articles	Carte. Les partis islamistes et les institutions en…	https://www.diploweb.com/Carte-Les-partis-islamistes-et-les-institutions-en-Afrique-du-Nord-et-au-Moyen-Orient.html	diploweb		
+h323	articles	FMES. Les intérêts stratégiques de la France en Afrique du…	https://www.diploweb.com/Carte-commentee-Les-interets-strategiques-de-la-France-en-Afrique-du-Nord-et-au-Moyen-Orient.html	diploweb		
+h323	cours	Le Moyen-Orient : entre abondance et rareté	https://misterprepa.net/le-moyen-orient-entre-abondance-et-rarete/	misterprepa		
+h412	fiches	Fiche et carte pays. Les Etats-Unis : objectifs…	https://www.diploweb.com/Fiche-et-carte-pays-Les-Etats-Unis-d-Amerique-Objectifs-strategiques-pour-la-region-Mediterranee-et.html	diploweb		
+h413	articles	Amérique latine : articles et cartes	https://www.diploweb.com/+-Amerique-latine-+.html	diploweb		
+h413	articles	Dossier de données statistiques des pays d'Amérique…	https://www.diploweb.com/Dossier-de-donnees-statistiques-des-pays-d-Amerique-latine.html	diploweb		
+h42	articles	Asie du Sud-Est : articles et cartes	https://www.diploweb.com/+-Asie-du-sud-est-+.html	diploweb		
+h42	articles	Inde : articles et cartes	https://www.diploweb.com/Relations-Inde-Chine-des.html	diploweb		
+h42	cours	RCEP : l’Asie orientale toujours plus polarisée par la Chine	https://misterprepa.net/rcep-asie-orientale-polarisation-chine/	misterprepa		
+k101n1	cours	Réussir le diagnostic stratégique externe	https://misterprepa.net/comment-reussir-le-diagnostic-strategique-externe/	misterprepa		
+k104n1	cours	Tout ce qu’il faut savoir sur l’analyse du compte de…	https://misterprepa.net/tout-ce-quil-faut-savoir-sur-lanalyse-du-compte-de-resultat-et-la-caf/	misterprepa		
+k201n1	articles	Étude de cas : l'acquisition d'Elf par Total	https://www.melchior.fr/etude-de-cas/etude-de-cas-l-acquisition-d-elf-par-total-une-nouvelle-dimension-pour-l-entreprise	melchior		
+k201n1	articles	Étude de cas : L'adaptation de la stratégie commerciale de…	https://www.melchior.fr/etude-de-cas/etude-de-cas-l-adaptation-de-la-strategie-commerciale-de-schneider-electric-l	melchior		
+k201n1	articles	Étude de cas : La question environnementale. Le cas de…	https://www.melchior.fr/etude-de-cas/etude-de-cas-la-question-environnementale-le-cas-de-vinci-autoroutes	melchior		
+l101	cours	ANGLAIS: Versions type ELVI pour s’entraîner #01	https://misterprepa.net/anglais-versions-type-elvi-pour-sentrainer-01/	misterprepa		
+l102	cours	Allemand : comment progresser en essai en allemand LV2 ?	https://misterprepa.net/allemand-comment-progresser-en-essai-en-allemand-lv2/	misterprepa		
+l103	cours	Comment cartonner à ses oraux de langues ?	https://misterprepa.net/cartonner-aux-oraux-de-langues/	misterprepa		
+l103	cours	Les conseils d’un jury pour réussir les écrits et les…	https://misterprepa.net/oraux-ecrits-langues-concours-conseils/	misterprepa		
+l103	cours	Mode d’emploi : Comment réussir les oraux de langues ?	https://misterprepa.net/mode-demploi-reussir-les-oraux-de-langues/	misterprepa		
+l104	cours	Thème grammatical espagnol : Ser/Estar	https://misterprepa.net/theme-grammatical-espagnol-ser-estar/	misterprepa		
+l104	cours	Thème grammatical espagnol : proposition subordonnée…	https://misterprepa.net/theme-grammatical-espagnol-proposition-subordonnee-temporelle/	misterprepa		
+l105n1	cours	Point sur la situation actuelle du Royaume-Uni	https://misterprepa.net/point-sur-la-situation-actuelle-du-royaume-uni/	misterprepa		
+h412	articles	États-Unis : articles et cartes	https://www.diploweb.com/+-Etats-Unis-+.html	diploweb		
+l106	cours	La condition féminine dans le monde hispanique	https://misterprepa.net/la-condition-feminine-dans-le-monde-hispanique/	misterprepa		
+l106	cours	La journée des droits des femmes dans le monde hispanique	https://misterprepa.net/la-journee-des-droits-des-femmes-dans-le-monde-hispanique/	misterprepa		
+l106n2	cours	Gauche, droite, où en est l’Amérique Latine ?	https://misterprepa.net/gauche-droite-ou-en-est-l-amerique-latine/	misterprepa		
+l102	articles	Comment booster ses notes en essai d’Espagnol ?	https://misterprepa.net/booster-ses-notes-en-essai-despagnol/	misterprepa		
+m101n1	cours	Chapitre 2 : Logique et raisonnements	https://tatianaaudeval.wordpress.com/wp-content/uploads/2026/09/chapitre2-1.pdf	audeval		
+m101n2	cours	Chapitre 1 : Récurrence, somme et produit	https://tatianaaudeval.wordpress.com/wp-content/uploads/2026/08/chapitre1.pdf	audeval		
+m101n3	cours	Chapitre7 : Ensembles et applications	https://tatianaaudeval.wordpress.com/wp-content/uploads/2026/10/chapitre7.pdf	audeval		
+m102	cours	Chapitre9 : Matrices	https://tatianaaudeval.wordpress.com/wp-content/uploads/2026/11/chapitre9.pdf	audeval		
+m102n1	cours	Calcul matriciel	https://www.mathieu-mansuy.fr/pdf/ECG2-Chapitre1.pdf	mansuy		
+m102n2	cours	Chapitre5 : Systèmes linéaires	https://tatianaaudeval.wordpress.com/wp-content/uploads/2026/09/chapitre5.pdf	audeval		
+m103	cours	Chapitre3 : Exemples de suites	https://tatianaaudeval.wordpress.com/wp-content/uploads/2026/09/chapitre3.pdf	audeval		
+m103	cours	Chapitre4 : Suites réelles	https://tatianaaudeval.wordpress.com/wp-content/uploads/2026/09/chapitre4.pdf	audeval		
+m103n3	articles	Étude pratique des suites récurrentes	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=suiterec	bibmath		
+m104	cours	Chapitre8 : Limite et continuité	https://tatianaaudeval.wordpress.com/wp-content/uploads/2026/10/chapitre8.pdf	audeval		
+m106	cours	Intégrer en toute simplicité	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=intsimp1	bibmath		
+m107	cours	Formulaire et méthodes- Séries numériques	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=serienum	bibmath		
+m107	cours	Sommes et séries	https://www.mathieu-mansuy.fr/pdf/ECG2-Chapitre2.pdf	mansuy		
+m108	cours	Les questions classiques #5 : Les matrices de changement…	https://misterprepa.net/matrices-de-changement-de-base-ecricome-annale/	misterprepa		
+m108n1	cours	Espaces vectoriels	https://www.mathieu-mansuy.fr/pdf/ECG2-Chapitre4.pdf	mansuy		
+m110	cours	Notions fondamentales et classiques en probabilité	https://misterprepa.net/notions-fondamentales-et-classiques-en-probabilite/	misterprepa		
+m110	cours	Principes généraux de calculs des probabilités	https://www.mathieu-mansuy.fr/pdf/ECG2-Chapitre3.pdf	mansuy		
+m111	cours	Formulaire de Mathématiques : Approximation de lois	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=approximloi	bibmath		
+m111	cours	Formulaire de Mathématiques : Lois discrètes de probabilités	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=loidiscrete	bibmath		
+m111n2	cours	ECT : maîtriser les lois usuelles pour les concours	https://misterprepa.net/lois-usuelles-ect/	misterprepa		
+m112	cours	Python en prépa : les commandes et algorithmes essentiels	https://misterprepa.net/python-prepa-2/	misterprepa		
+m113	cours	Chapitre12 : Polynômes	https://tatianaaudeval.wordpress.com/wp-content/uploads/2026/12/chapitre12.pdf	audeval		
+m114n2	cours	Formules de Taylor	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=taylor	bibmath		
+m114n3	cours	Développements limités	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=limite3	bibmath		
+m115n1	cours	Comment étudier une intégrale impropre?	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=intimpropres	bibmath		
+m118n1	cours	Formulaire : Equations différentielles linéaires scalaires	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=equadiff2	bibmath		
+m118n1	cours	Formulaire : Equations différentielles à coefficients…	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=equadiff1	bibmath		
+m119	cours	Statistique descriptive à une variable	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=statdesc	bibmath		
+m201	exo	Devoir surveillé n°6 - type EML	https://frederic.gaunard.com/2122/DS6A.pdf	gaunard		
+m201	exo	Devoir surveillé n°6 - type HEC/ESSEC	https://frederic.gaunard.com/2122/DS6B.pdf	gaunard		
+m203n1	cours	Point Méthode 1 : Fonctions de répartitions et densités	https://www.mathieu-mansuy.fr/pdf/ECG2-methode1.pdf	mansuy		
+m205n2	cours	Estimation : estimateurs et intervalles de confiance	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=estimation	bibmath		
+m207	cours	Algèbre Linéaire	https://frederic.gaunard.com/2122/al_app.pdf	gaunard		
+m211n1	cours	Formulaire : Système différentiel linéaire	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=equadiff4	bibmath		
+m203	cours	Formulaire de Mathématiques : Lois continues de probabilités	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=loicont	bibmath		
+m212	cours	Statistique à deux variables et régression linéaire	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=regression	bibmath		
+k106n1	fiches	Pourquoi et comment faire une étude de marché ?	https://bpifrance-creation.fr/moments-de-vie/pourquoi-comment-faire-etude-marche	creation		
+k101n1	fiches	Analyser la concurrence d’un marché avec les 5 forces de…	https://bpifrance-creation.fr/encyclopedie/letude-marche/outils-danalyse/analyser-concurrence-dun-marche-5-forces-porter	creation		
+d202n2	fiches	Comment choisir le bon statut juridique pour son…	https://bpifrance-creation.fr/moments-de-vie/comment-choisir-bon-statut-juridique-son-entreprise	creation		
+d202n2	fiches	Quelles structures juridiques pour entreprendre dans l’ESS ?	https://bpifrance-creation.fr/moment-de-vie/quelles-structures-juridiques-entreprendre-less	creation		
+d101n2	articles	Les effets du télétravail sur les systèmes productifs	https://ses.ens-lyon.fr/articles/les-effets-du-teletravail-sur-les-systemes-productifs	ses		
+d103n3	articles	Les limites du PIB et de la croissance comme indicateurs…	https://ses.ens-lyon.fr/articles/les-limites-du-pib-et-de-la-croissance-comme-indicateurs-de-richesse-et-de-progres	ses		
+g105n1	cours	Etat de nature et contrat social.	https://www.philolog.fr/etat-de-nature-et-contrat-social/	philolog		
+g105	cours	La politique et le droit	https://www.coursdephilosophie.fr/cours-la-politique-le-droit	philocours		
+g201n2	cours	Le propre de l’homme en question. E. de Fontenay.	https://www.philolog.fr/le-propre-de-lhomme-en-question-e-de-fontenay/	philolog		
+d102n2	articles	Le rôle de l'État dans la croissance de long terme	https://ses.ens-lyon.fr/articles/le-role-de-letat-dans-la-croissance-de-long-terme	ses		
+m106n2	cours	Intégrer en toute simplicité (partie 2)	https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=intsimp2	bibmath		
+e41	cours	J. M. Keynes et la macroéconomie : L'auteur	https://ses.ens-lyon.fr/articles/j-m-keynes-et-la-macroeconomie-lauteur	ses		
+e322	fiches	Fonds monétaire international	https://www.lafinancepourtous.com/decryptages/marches-financiers/acteurs-de-la-finance/institutions-financieres-internationales/fonds-monetaire-international/	lfpt		
+e332	fiches	Banque centrale européenne	https://www.lafinancepourtous.com/decryptages/marches-financiers/acteurs-de-la-finance/banque-centrale-europeenne/	lfpt		

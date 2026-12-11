@@ -1,0 +1,88 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/0/spe776_annexe_1373640.pdf#page=129",
+  "titre": "Programme officiel ECG (BO spécial n° 1 du 11 février 2021)"
+ },
+ "chapitres": [
+  {
+   "id": "h31",
+   "num": "III.1",
+   "titre": "L'Union européenne, l'Europe et le monde",
+   "partie": "Module III — Géodynamique continentale : Europe, Afrique, Proche et Moyen-Orient",
+   "notions": [
+    {
+     "id": "h311",
+     "titre": "L'Union européenne et ses territoires : intégrations et fragmentations"
+    },
+    {
+     "id": "h312",
+     "titre": "Le voisinage proche : la Russie et l'espace méditerranéen"
+    },
+    {
+     "id": "h313",
+     "titre": "L'Union européenne dans le monde"
+    }
+   ]
+  },
+  {
+   "id": "h32",
+   "num": "III.2",
+   "titre": "Le continent africain, le Proche et le Moyen-Orient",
+   "partie": "Module III — Géodynamique continentale : Europe, Afrique, Proche et Moyen-Orient",
+   "notions": [
+    {
+     "id": "h321",
+     "titre": "États et territoires, cultures et sociétés"
+    },
+    {
+     "id": "h322",
+     "titre": "Le développement : politiques et enjeux"
+    },
+    {
+     "id": "h323",
+     "titre": "Géopolitique du continent africain, du Proche et du Moyen-Orient"
+    }
+   ]
+  },
+  {
+   "id": "h41",
+   "num": "IV.1",
+   "titre": "Les Amériques",
+   "partie": "Module IV — Géodynamique continentale : Amériques et Asie",
+   "notions": [
+    {
+     "id": "h411",
+     "titre": "Géopolitique des Amériques"
+    },
+    {
+     "id": "h412",
+     "titre": "Les États-Unis : société, politique et puissance"
+    },
+    {
+     "id": "h413",
+     "titre": "L'Amérique latine : émergences et crises"
+    }
+   ]
+  },
+  {
+   "id": "h42",
+   "num": "IV.2",
+   "titre": "L'Asie",
+   "partie": "Module IV — Géodynamique continentale : Amériques et Asie",
+   "notions": [
+    {
+     "id": "h421",
+     "titre": "Géopolitique d'une région multipolaire"
+    },
+    {
+     "id": "h422",
+     "titre": "Les espaces asiatiques dans la mondialisation"
+    },
+    {
+     "id": "h423",
+     "titre": "Deux géants : la Chine, puissance mondiale ; l'Inde, puissance émergente"
+    }
+   ]
+  }
+ ]
+}

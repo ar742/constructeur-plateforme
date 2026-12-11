@@ -1,0 +1,74 @@
+{
+ "titre": "La dissertation en quatre heures",
+ "groupe": "Méthode",
+ "ordre": 4,
+ "description": "sujets tirés au sort, étapes et durées",
+ "type": "methode",
+ "sujets": [
+  {
+   "texte": "Le court terme est-il l'ennemi du long terme ?",
+   "source": "ESSEC / HEC 2026",
+   "lien": "annales.html?f=ECG2&d=ESH&e=bce-2026-esh-hec"
+  },
+  {
+   "texte": "Y a-t-il une limite à l'endettement public ?",
+   "source": "ESCP / SKEMA 2026",
+   "lien": "annales.html?f=ECG2&d=ESH&e=bce-2026-esh-escp"
+  },
+  {
+   "texte": "Faut-il lutter contre les délocalisations ?",
+   "source": "Ecricome 2024",
+   "lien": "annales.html?f=ECG2&d=ESH&e=ecricome-2024-esh"
+  },
+  {
+   "texte": "Vers une désoccidentalisation du monde ?",
+   "source": "ESSEC 2026",
+   "lien": "annales.html?f=ECG2&d=HGG&e=bce-2026-hgg-essec"
+  },
+  {
+   "texte": "La Chine, puissance rattrapée par ses vulnérabilités ?",
+   "source": "ESCP 2025",
+   "lien": "annales.html?f=ECG2&d=HGG&e=bce-2025-hgg-escp"
+  },
+  {
+   "texte": "Sommes-nous entrés dans l'ère de la démondialisation ?",
+   "source": "Ecricome 2024",
+   "lien": "annales.html?f=ECG2&d=HGG&e=ecricome-2024-hgg"
+  }
+ ],
+ "etapes": [
+  {
+   "titre": "Termes du sujet",
+   "duree": "20 min",
+   "consigne": "Définir chaque mot, borner le temps et l'espace.",
+   "aide": "Un même mot a souvent plusieurs sens selon la discipline : les distinguer, puis choisir."
+  },
+  {
+   "titre": "Connaissances",
+   "duree": "30 min",
+   "consigne": "Mécanismes, auteurs, faits datés, données.",
+   "aide": "Pour chaque auteur : ce qu'il démontre, et ce qu'on lui objecte."
+  },
+  {
+   "titre": "Problématique et plan",
+   "duree": "30 min",
+   "consigne": "Une question que le sujet ne pose pas telle quelle ; deux ou trois parties qui y répondent.",
+   "aide": "Chaque partie doit pouvoir se résumer en une phrase qui avance la réponse."
+  },
+  {
+   "titre": "Introduction",
+   "duree": "20 min",
+   "consigne": "Accroche, termes, problématique, plan annoncé."
+  },
+  {
+   "titre": "Rédaction",
+   "duree": "2 h",
+   "consigne": "Une idée, une explication, un exemple par paragraphe."
+  },
+  {
+   "titre": "Conclusion et relecture",
+   "duree": "20 min",
+   "consigne": "Répondre nettement ; corriger l'orthographe et les noms propres."
+  }
+ ]
+}

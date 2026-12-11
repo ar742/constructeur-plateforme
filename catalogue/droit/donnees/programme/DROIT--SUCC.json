@@ -1,0 +1,45 @@
+{
+ "chapitres": [
+  {
+   "id": "droitsuccc1",
+   "num": "I",
+   "titre": "Successions",
+   "notions": [
+    {
+     "id": "droitsuccc1n1",
+     "titre": "Dévolution successorale",
+     "mots": "héritier conjoint survivant ordre degré réserve quotité dévolution légale"
+    },
+    {
+     "id": "droitsuccc1n2",
+     "titre": "Option, indivision et partage",
+     "mots": "option successorale partage rapport réduction passif indivision"
+    }
+   ]
+  },
+  {
+   "id": "droitsuccc2",
+   "num": "II",
+   "titre": "Libéralités",
+   "notions": [
+    {
+     "id": "droitsuccc2n1",
+     "titre": "Donations",
+     "mots": "donation donation-partage donateur donataire révocation"
+    },
+    {
+     "id": "droitsuccc2n2",
+     "titre": "Testaments et legs",
+     "mots": "testament legs légataire exécuteur olographe"
+    }
+   ]
+  },
+  {
+   "id": "droitsuccc3",
+   "num": "III",
+   "titre": "Pratique notariale et immobilière",
+   "notions": [],
+   "mots": "notaire acte authentique vente immobilière VEFA publicité foncière"
+  }
+ ]
+}

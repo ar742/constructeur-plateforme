@@ -1,0 +1,174 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/0/spe776_annexe_1373640.pdf#page=131",
+  "titre": "Programme officiel ECG (BO spécial n° 1 du 11 février 2021) — lettres et philosophie"
+ },
+ "chapitres": [
+  {
+   "id": "g101",
+   "num": "1",
+   "titre": "L'héritage de la pensée grecque et latine",
+   "partie": "Première année",
+   "notions": [
+    {
+     "id": "g101n1",
+     "titre": "Mythes et tragédie"
+    },
+    {
+     "id": "g101n2",
+     "titre": "Platon, Aristote et les écoles antiques"
+    }
+   ],
+   "mots": "grec latin antiquité platon aristote socrate stoïcisme épicure tragédie mythe homère rome cicéron sénèque"
+  },
+  {
+   "id": "g102",
+   "num": "2",
+   "titre": "Judaïsme, christianisme et islam",
+   "partie": "Première année",
+   "notions": [
+    {
+     "id": "g102n1",
+     "titre": "Les apports des monothéismes à la pensée occidentale"
+    }
+   ],
+   "mots": "religion bible judaïsme christianisme islam monothéisme foi augustin thomas d'aquin averroès maïmonide théologie"
+  },
+  {
+   "id": "g103",
+   "num": "3",
+   "titre": "Les sciences exactes et les sciences de l'homme",
+   "partie": "Première année",
+   "notions": [
+    {
+     "id": "g103n1",
+     "titre": "Naissance de la science moderne"
+    },
+    {
+     "id": "g103n2",
+     "titre": "Les sciences humaines"
+    }
+   ],
+   "mots": "science galilée descartes newton darwin épistémologie bachelard popper méthode sciences humaines sociologie freud"
+  },
+  {
+   "id": "g104",
+   "num": "4",
+   "titre": "L'essor technologique, l'idée de progrès",
+   "partie": "Première année",
+   "notions": [
+    {
+     "id": "g104n1",
+     "titre": "Technique et progrès"
+    }
+   ],
+   "mots": "technique progrès machine travail technologie heidegger outil écologie numérique intelligence artificielle"
+  },
+  {
+   "id": "g105",
+   "num": "5",
+   "titre": "La société, le droit et l'État modernes",
+   "partie": "Première année",
+   "notions": [
+    {
+     "id": "g105n1",
+     "titre": "Contrat social et souveraineté"
+    },
+    {
+     "id": "g105n2",
+     "titre": "Justice, liberté, démocratie"
+    }
+   ],
+   "mots": "état droit société contrat social hobbes rousseau locke machiavel démocratie justice pouvoir politique arendt tocqueville"
+  },
+  {
+   "id": "g106",
+   "num": "6",
+   "titre": "Les figures du moi et la question du sujet",
+   "partie": "Première année",
+   "notions": [
+    {
+     "id": "g106n1",
+     "titre": "Le sujet, de Montaigne à Descartes"
+    },
+    {
+     "id": "g106n2",
+     "titre": "Conscience, inconscient, autrui"
+    }
+   ],
+   "mots": "moi sujet conscience autrui montaigne descartes rousseau confessions freud inconscient identité autobiographie sartre"
+  },
+  {
+   "id": "g107",
+   "num": "7",
+   "titre": "L'esprit des Lumières et leur destin",
+   "partie": "Première année",
+   "notions": [
+    {
+     "id": "g107n1",
+     "titre": "Les Lumières"
+    },
+    {
+     "id": "g107n2",
+     "titre": "Critiques des Lumières"
+    }
+   ],
+   "mots": "lumières voltaire diderot rousseau kant montesquieu encyclopédie tolérance raison émancipation romantisme"
+  },
+  {
+   "id": "g108",
+   "num": "8",
+   "titre": "Courants artistiques et esthétiques",
+   "partie": "Première année",
+   "notions": [
+    {
+     "id": "g108n1",
+     "titre": "De la Renaissance au romantisme"
+    },
+    {
+     "id": "g108n2",
+     "titre": "Modernité et avant-gardes"
+    }
+   ],
+   "mots": "art beau esthétique renaissance baroque classicisme romantisme réalisme impressionnisme surréalisme peinture roman poésie théâtre cinéma"
+  },
+  {
+   "id": "g109",
+   "num": "9",
+   "titre": "Les courants de pensée contemporains",
+   "partie": "Première année",
+   "notions": [
+    {
+     "id": "g109n1",
+     "titre": "Nietzsche, Marx, Freud"
+    },
+    {
+     "id": "g109n2",
+     "titre": "Existentialisme, phénoménologie, structuralisme"
+    }
+   ],
+   "mots": "nietzsche marx sartre heidegger husserl bergson foucault deleuze levinas ricoeur existentialisme phénoménologie structuralisme contemporain"
+  },
+  {
+   "id": "g110",
+   "num": "10",
+   "titre": "Méthode : dissertation, contraction et synthèse",
+   "partie": "Méthode",
+   "notions": [
+    {
+     "id": "g110n1",
+     "titre": "Dissertation de culture générale"
+    },
+    {
+     "id": "g110n2",
+     "titre": "Contraction et synthèse de textes"
+    },
+    {
+     "id": "g110n3",
+     "titre": "Oraux"
+    }
+   ],
+   "mots": "méthode dissertation contraction synthèse résumé de textes introduction plan problématique copie conseils oral entretien"
+  }
+ ]
+}

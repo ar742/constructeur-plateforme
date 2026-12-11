@@ -1,0 +1,45 @@
+{
+ "texte": "D'après quatorze sujets de 2023 à 2026 : dix à la BCE, quatre sessions d'Ecricome. Un sujet sur deux porte sur une région (Chine, Afrique, Amérique latine, Méditerranée, Amérique du Nord), l'autre sur un processus mondial (désoccidentalisation, frontières, climat, guerre économique).",
+ "conseils": [
+  {
+   "titre": "Discuter chaque mot du libellé",
+   "texte": "Le mot « vers » de 2026 invitait à parler d'un processus incertain, non d'un fait accompli.",
+   "epreuves": [
+    "bce-2026-hgg-essec"
+   ]
+  },
+  {
+   "titre": "Changer d'échelle",
+   "texte": "Du système international aux territoires : le jury sanctionne le face-à-face de deux puissances.",
+   "epreuves": [
+    "bce-2026-hgg-essec",
+    "bce-2025-hgg-essec"
+   ]
+  },
+  {
+   "titre": "Prendre parti",
+   "texte": "Une question appelle une réponse dans tout le devoir et dans la conclusion.",
+   "epreuves": [
+    "bce-2025-hgg-escp"
+   ]
+  },
+  {
+   "titre": "Traiter d'abord les questions d'Ecricome",
+   "texte": "Six points sur vingt, une page et demie à deux pages, sur le sujet choisi pour la dissertation.",
+   "epreuves": [
+    "ecricome-2026-hgg",
+    "ecricome-2024-hgg"
+   ]
+  }
+ ],
+ "erreurs": [
+  "Chronique de l'actualité à la place d'une analyse.",
+  "Introduction trop longue, conclusion bâclée.",
+  "Sigles non explicités.",
+  "Cours récité sur la région, sans la notion du sujet."
+ ],
+ "banques": {
+  "BCE": "Documents et cartes d'accompagnement : une aide, sans commentaire exigé.",
+  "ECRICOME": "Questions sur carte ou statistiques (6 points) et dissertation (14 points)."
+ }
+}

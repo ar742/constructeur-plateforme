@@ -1,0 +1,37 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=6",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpaprpc1",
+   "num": "I",
+   "titre": "Procédure pénale",
+   "notions": [
+    {
+     "id": "crfpaprpc1n1",
+     "titre": "Enquête et poursuites",
+     "mots": "enquête flagrance préliminaire garde à vue perquisition contrôle identité procureur action publique partie civile"
+    },
+    {
+     "id": "crfpaprpc1n2",
+     "titre": "Instruction",
+     "mots": "instruction juge mise en examen détention provisoire contrôle judiciaire nullité chambre"
+    },
+    {
+     "id": "crfpaprpc1n3",
+     "titre": "Jugement et voies de recours",
+     "mots": "tribunal correctionnel cour assises appel cassation comparution immédiate CRPC"
+    }
+   ]
+  },
+  {
+   "id": "crfpaprpc2",
+   "num": "II",
+   "titre": "Droit de l'exécution des peines",
+   "notions": [],
+   "mots": "exécution aménagement juge application peines libération conditionnelle détention surveillance électronique"
+  }
+ ]
+}

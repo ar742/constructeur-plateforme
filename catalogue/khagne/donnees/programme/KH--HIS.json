@@ -1,0 +1,61 @@
+{
+ "officiel": {
+  "url": "https://bulletin-officiel-dsfr.education.gouv.fr/sites/default/files/2026-09/ensup768_mep_ok.pdf#page=1",
+  "titre": "Programme des concours de l'École normale supérieure, session 2027 (BO n° 37 du 1er octobre 2026)"
+ },
+ "chapitres": [
+  {
+   "id": "khhisc1",
+   "num": "1",
+   "titre": "Voter en France de 1848 à 2002",
+   "partie": "Programme de l'écrit",
+   "notions": [
+    {
+     "id": "khhisc1n1",
+     "titre": "Le suffrage universel masculin, 1848-1875",
+     "mots": "1848 Deuxième République Second Empire plébiscite suffrage universel candidature officielle"
+    },
+    {
+     "id": "khhisc1n2",
+     "titre": "La IIIe République",
+     "mots": "IIIe République républicains radicaux Boulanger Dreyfus cartel Front populaire isoloir 1913"
+    },
+    {
+     "id": "khhisc1n3",
+     "titre": "Le vote des femmes et la IVe République",
+     "mots": "femmes 1944 1945 IVe République proportionnelle MRP communistes suffragettes"
+    },
+    {
+     "id": "khhisc1n4",
+     "titre": "La Ve République",
+     "mots": "Ve République de Gaulle référendum présidentielle Mitterrand cohabitation Front national abstention 2002"
+    }
+   ],
+   "mots": "vote élection suffrage électeur scrutin parti politique isoloir campagne abstention"
+  },
+  {
+   "id": "khhisc2",
+   "num": "2",
+   "titre": "Les relations Est-Ouest de 1917 à 1991",
+   "partie": "Programme de l'oral",
+   "notions": [
+    {
+     "id": "khhisc2n1",
+     "titre": "De la révolution russe à la Seconde Guerre mondiale",
+     "mots": "1917 bolchevik Komintern Lénine Staline Rapallo pacte germano-soviétique Grande Alliance"
+    },
+    {
+     "id": "khhisc2n2",
+     "titre": "La guerre froide",
+     "mots": "guerre froide Berlin Corée Cuba OTAN Varsovie Truman Khrouchtchev"
+    },
+    {
+     "id": "khhisc2n3",
+     "titre": "De la détente à la fin de l'URSS",
+     "mots": "détente Helsinki Afghanistan Gorbatchev Reagan mur 1989 1991 SALT"
+    }
+   ],
+   "mots": "bloc Est Ouest URSS États-Unis communisme diplomatie"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/0/spe776_annexe_1373640.pdf#page=121",
+  "titre": "Programme officiel ECG (BO spécial n° 1 du 11 février 2021)"
+ },
+ "chapitres": [
+  {
+   "id": "e31",
+   "num": "3.1",
+   "titre": "La dynamique de la mondialisation économique",
+   "partie": "Module 3 — La mondialisation économique et financière",
+   "notions": [
+    {
+     "id": "e311",
+     "titre": "L'ouverture des économies depuis le XIXe siècle : évolution et acteurs"
+    },
+    {
+     "id": "e312",
+     "titre": "L'analyse économique des échanges internationaux"
+    },
+    {
+     "id": "e313",
+     "titre": "Régionalisation, gouvernance et régulations internationales"
+    }
+   ]
+  },
+  {
+   "id": "e32",
+   "num": "3.2",
+   "titre": "La dynamique de la mondialisation financière",
+   "partie": "Module 3 — La mondialisation économique et financière",
+   "notions": [
+    {
+     "id": "e321",
+     "titre": "Balance des paiements, cours de change et systèmes de change"
+    },
+    {
+     "id": "e322",
+     "titre": "L'évolution du système monétaire international depuis le XIXe siècle"
+    },
+    {
+     "id": "e323",
+     "titre": "Constitution et fonctionnement du marché international des capitaux"
+    }
+   ]
+  },
+  {
+   "id": "e33",
+   "num": "3.3",
+   "titre": "L'intégration européenne",
+   "partie": "Module 3 — La mondialisation économique et financière",
+   "notions": [
+    {
+     "id": "e331",
+     "titre": "La dynamique de la construction européenne"
+    },
+    {
+     "id": "e332",
+     "titre": "L'Europe économique et monétaire"
+    },
+    {
+     "id": "e333",
+     "titre": "L'Europe sociale"
+    }
+   ]
+  },
+  {
+   "id": "e41",
+   "num": "4.1",
+   "titre": "Équilibres et déséquilibres macroéconomiques",
+   "partie": "Module 4 — Déséquilibres, régulation et action publique",
+   "notions": [
+    {
+     "id": "e411",
+     "titre": "L'inflation et le chômage"
+    },
+    {
+     "id": "e412",
+     "titre": "L'équilibre macroéconomique : modèles IS-LM, IS-LM-BP et OGDG"
+    }
+   ]
+  },
+  {
+   "id": "e42",
+   "num": "4.2",
+   "titre": "L'intervention économique des pouvoirs publics",
+   "partie": "Module 4 — Déséquilibres, régulation et action publique",
+   "notions": [
+    {
+     "id": "e421",
+     "titre": "Fluctuations économiques et politiques de régulation des cycles"
+    },
+    {
+     "id": "e422",
+     "titre": "Politiques structurelles et interventions de l'État face aux défaillances de marché"
+    },
+    {
+     "id": "e423",
+     "titre": "Les contraintes auxquelles se heurtent les politiques économiques"
+    }
+   ]
+  },
+  {
+   "id": "e43",
+   "num": "4.3",
+   "titre": "Les politiques sociales",
+   "partie": "Module 4 — Déséquilibres, régulation et action publique",
+   "notions": [
+    {
+     "id": "e431",
+     "titre": "Justice sociale et légitimation de l'intervention publique"
+    },
+    {
+     "id": "e432",
+     "titre": "Les politiques de lutte contre les inégalités"
+    },
+    {
+     "id": "e433",
+     "titre": "État-providence et protection sociale"
+    }
+   ]
+  }
+ ]
+}

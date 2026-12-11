@@ -1,0 +1,123 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-11-2-2021/30/1/spe788_annexe_1374301.pdf#page=56",
+  "titre": "Programme officiel ECT (BO spécial n° 1 du 11 février 2021) — management et sciences de gestion"
+ },
+ "chapitres": [
+  {
+   "id": "k101",
+   "num": "1",
+   "titre": "Analyse du contexte stratégique",
+   "partie": "Les six thèmes",
+   "notions": [
+    {
+     "id": "k101n1",
+     "titre": "Diagnostic stratégique"
+    },
+    {
+     "id": "k101n2",
+     "titre": "Choix stratégiques"
+    }
+   ],
+   "mots": "stratégie diagnostic swot pestel porter chaîne de valeur environnement parties prenantes compétences fondamentales domaine d'activité stratégique entrepreneur croissance externe"
+  },
+  {
+   "id": "k102",
+   "num": "2",
+   "titre": "Système d'information et décision",
+   "partie": "Les six thèmes",
+   "notions": [
+    {
+     "id": "k102n1",
+     "titre": "Système d'information"
+    },
+    {
+     "id": "k102n2",
+     "titre": "Prise de décision"
+    }
+   ],
+   "mots": "système d'information progiciel erp pgi décision simon processus workflow big data"
+  },
+  {
+   "id": "k103",
+   "num": "3",
+   "titre": "Organisation et coordination des activités",
+   "partie": "Les six thèmes",
+   "notions": [
+    {
+     "id": "k103n1",
+     "titre": "Structures et coordination"
+    },
+    {
+     "id": "k103n2",
+     "titre": "Coûts et contrôle"
+    }
+   ],
+   "mots": "structure mintzberg organisation coordination coût complet coût variable seuil de rentabilité budget contrôle de gestion qualité logistique production stocks"
+  },
+  {
+   "id": "k104",
+   "num": "4",
+   "titre": "Performance et équilibres financiers",
+   "partie": "Les six thèmes",
+   "notions": [
+    {
+     "id": "k104n1",
+     "titre": "Bilan et compte de résultat"
+    },
+    {
+     "id": "k104n2",
+     "titre": "Choix d'investissement et de financement"
+    }
+   ],
+   "mots": "bilan fonctionnel compte de résultat soldes intermédiaires de gestion sig caf fonds de roulement bfr trésorerie investissement van financement rentabilité ratio amortissement"
+  },
+  {
+   "id": "k105",
+   "num": "5",
+   "titre": "Mobilisation des ressources humaines",
+   "partie": "Les six thèmes",
+   "notions": [
+    {
+     "id": "k105n1",
+     "titre": "Compétences et emploi"
+    },
+    {
+     "id": "k105n2",
+     "titre": "Motivation, rémunération, climat social"
+    }
+   ],
+   "mots": "ressources humaines gpec motivation maslow herzberg rémunération masse salariale formation recrutement leadership style de direction climat social"
+  },
+  {
+   "id": "k106",
+   "num": "6",
+   "titre": "Élaboration et valorisation de l'offre",
+   "partie": "Les six thèmes",
+   "notions": [
+    {
+     "id": "k106n1",
+     "titre": "Étude de marché"
+    },
+    {
+     "id": "k106n2",
+     "titre": "Mercatique : produit, prix, distribution, communication"
+    }
+   ],
+   "mots": "marketing mercatique marché segmentation cible positionnement produit prix distribution communication marque client fidélisation étude de marché"
+  },
+  {
+   "id": "k201",
+   "num": "M",
+   "titre": "Méthode de l'étude de cas",
+   "partie": "Méthode",
+   "notions": [
+    {
+     "id": "k201n1",
+     "titre": "Étude de cas"
+    }
+   ],
+   "mots": "étude de cas méthode annexe question structurée épreuve"
+  }
+ ]
+}

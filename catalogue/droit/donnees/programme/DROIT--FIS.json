@@ -1,0 +1,43 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=5",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpafisc1",
+   "num": "I",
+   "titre": "Sources du droit fiscal",
+   "notions": [],
+   "mots": "principe légalité impôt convention fiscale doctrine administrative directive Constitution"
+  },
+  {
+   "id": "crfpafisc2",
+   "num": "II",
+   "titre": "Imposition du résultat des entreprises",
+   "notions": [],
+   "mots": "impôt sociétés bénéfices bilan amortissement provision charges déductibles intégration fiscale mère-fille"
+  },
+  {
+   "id": "crfpafisc3",
+   "num": "III",
+   "titre": "Imposition du chiffre d'affaires",
+   "notions": [],
+   "mots": "TVA taxe valeur ajoutée exigible déductible assujetti livraison prestation"
+  },
+  {
+   "id": "crfpafisc4",
+   "num": "IV",
+   "titre": "Imposition du revenu et du patrimoine des personnes physiques",
+   "notions": [],
+   "mots": "impôt revenu foyer fiscal plus-values traitements salaires revenus fonciers IFI donation succession"
+  },
+  {
+   "id": "crfpafisc5",
+   "num": "V",
+   "titre": "Contrôle et contentieux fiscal",
+   "notions": [],
+   "mots": "contrôle vérification comptabilité redressement rectification abus de droit contentieux réclamation"
+  }
+ ]
+}

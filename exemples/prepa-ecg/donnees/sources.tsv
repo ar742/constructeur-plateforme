@@ -1,0 +1,28 @@
+id	nom	url	type	hotes	contact	veille	remarque
+bce	Concours BCE	https://www.concours-bce.com/	officiel	concours-bce.com		https://www.concours-bce.com/annales	Sujets, rapports et statistiques ; filtres d'adresse de la page Annales
+ecricome	Ecricome	https://www.ecricome.org/	officiel	ecricome.org		https://www.ecricome.org/ecricome-prepa-mathematiques/ https://www.ecricome.org/ecricome-prepa-culture-generale/ https://www.ecricome.org/ecricome-prepa-esh/ https://www.ecricome.org/ecricome-prepa-hgg/ https://www.ecricome.org/ecricome-prepa-economie-et-droit/ https://www.ecricome.org/ecricome-prepa-management/ https://www.ecricome.org/ecricome-prepa-langues/	Le site coupe la connexion après une vingtaine d'essais rapprochés : espacer
+hec	HEC Paris	https://www.hec.edu/fr	officiel	hec.edu			Rapports d'oral
+mesri	Ministère de l'Enseignement supérieur	https://www.enseignementsup-recherche.gouv.fr/	officiel	enseignementsup-recherche.gouv.fr cache.media.education.gouv.fr			Programmes
+bdf	Banque de France — ABC de l'économie	https://abc-economie.banque-france.fr/	officiel	banque-france.fr abc-economie.banque-france.fr			
+vp	Vie publique	https://www.vie-publique.fr/	officiel	vie-publique.fr			
+ses	SES-ENS, École normale supérieure de Lyon	https://ses.ens-lyon.fr/	universite	ses.ens-lyon.fr		+https://ses.ens-lyon.fr/	
+geo	Géoconfluences, École normale supérieure de Lyon	https://geoconfluences.ens-lyon.fr/	universite	geoconfluences.ens-lyon.fr		+https://geoconfluences.ens-lyon.fr/	
+ehne	EHNE, Sorbonne Université	https://ehne.fr/fr	universite	ehne.fr			Encyclopédie d'histoire numérique de l'Europe
+melchior	Melchior	https://www.melchior.fr/espace-prepa-sup	autre	melchior.fr		+https://www.melchior.fr/espace-prepa-sup	Cours d'ESH suivant le programme ECG
+diploweb	Diploweb	https://www.diploweb.com/	autre	diploweb.com			
+ddc	Le Dessous des cartes, ARTE	https://www.youtube.com/@LeDessousdesCartesARTE	video	youtube.com			
+dme	Dessine-moi l'éco	https://dessinemoileco.com/	video	youtube.com			
+gaunard	Frédéric Gaunard, archives ECG et ECE	https://frederic.gaunard.com/archives_ECE2.html	professeur	frederic.gaunard.com		https://frederic.gaunard.com/archives_ECE1.html	Cours et exercices de mathématiques
+mansuy	Mathieu Mansuy, ECG 2	https://www.mathieu-mansuy.fr/ecg2.html	professeur	mathieu-mansuy.fr			Chapitres et exercices corrigés de mathématiques
+audeval	Tatiana Audeval, ECG 1	https://tatianaaudeval.wordpress.com/	professeur	tatianaaudeval.wordpress.com tatianaaudeval.files.wordpress.com			Devoirs et exercices de mathématiques
+sosmath	SOS Math, ECG 2	https://sosmath.jimdofree.com/ecg-2/	professeur	sosmath.jimdofree.com			Cours et annales corrigées de mathématiques
+bibmath	Bibm@th	https://www.bibmath.net/	professeur	bibmath.net			Cours et exercices de mathématiques
+philolog	PhiloLog, Simone Manon	https://www.philolog.fr/	professeur	philolog.fr			Cours de philosophie
+philocours	Cours de philosophie	https://www.coursdephilosophie.fr/	professeur	coursdephilosophie.fr			Cours en vidéo, prépas commerciales comprises
+humanite	ECG Humanité	https://ecg-humanite.fr/humanite	autre	ecg-humanite.fr			Le thème 2027, fiches en lecture libre
+vdi	La Vie des idées	https://laviedesidees.fr/	autre	laviedesidees.fr			Essais et recensions
+misterprepa	Mister Prépa	https://misterprepa.net/ect/	autre	misterprepa.net		https://misterprepa.net/classe-preparatoire/support-de-cours/culture-generale/	Fiches de management, d'économie-droit et de culture générale
+lfpt	La finance pour tous	https://www.lafinancepourtous.com/	autre	lafinancepourtous.com			
+creation	Bpifrance Création	https://bpifrance-creation.fr/	autre	bpifrance-creation.fr			Fiches de gestion et de droit des entreprises
+ecogestion	Économie-gestion	https://www.economie-gestion.com/	autre	economie-gestion.com			Fiches de management et de gestion
+cle	La Clé des langues, ENS de Lyon	https://cle.ens-lyon.fr/	universite	cle.ens-lyon.fr			Dossiers par langue

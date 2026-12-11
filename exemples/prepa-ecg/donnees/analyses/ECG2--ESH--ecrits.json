@@ -1,0 +1,46 @@
+{
+ "texte": "D'après douze sujets de 2023 à 2026 : huit à la BCE, quatre sessions d'Ecricome (deux sujets au choix). Les moyennes se tiennent entre 9,7 et 11,7, avec un écart-type voisin de 3,6 : la différence se fait sur la définition des termes et l'argumentation, non sur la récitation.",
+ "conseils": [
+  {
+   "titre": "Définir les termes avant de bâtir le plan",
+   "texte": "« Court terme », « dette publique », « fractures sociales » ont plusieurs sens en économie ; le jury attend qu'ils soient distingués.",
+   "epreuves": [
+    "bce-2026-esh-hec",
+    "bce-2026-esh-escp",
+    "bce-2025-esh-hec"
+   ]
+  },
+  {
+   "titre": "Croiser les trois disciplines",
+   "texte": "Une théorie, un fait daté, une donnée ; le sujet sur l'entreprise appelait économie, sociologie et histoire.",
+   "epreuves": [
+    "bce-2025-esh-escp"
+   ]
+  },
+  {
+   "titre": "Ne pas opposer seulement keynésiens et néoclassiques",
+   "texte": "Les sujets transversaux demandent microéconomie, finance, environnement et équité entre générations.",
+   "epreuves": [
+    "bce-2026-esh-hec"
+   ]
+  },
+  {
+   "titre": "Lire les deux sujets d'Ecricome avant de choisir",
+   "texte": "Le plus choisi n'est pas le mieux réussi : 75 % des copies en 2026 pour le sujet 1, jugées souvent superficielles.",
+   "epreuves": [
+    "ecricome-2026-esh",
+    "ecricome-2024-esh"
+   ]
+  }
+ ],
+ "erreurs": [
+  "Problématique qui recopie le sujet.",
+  "Auteurs cités sans leur raisonnement, erreurs de titre ou de date.",
+  "Dette publique réduite à celle de l'État.",
+  "Ratures, fautes d'orthographe, copie difficile à lire."
+ ],
+ "banques": {
+  "BCE": "Un sujet unique, souvent une question ouverte ; ESSEC / HEC plus transversal, ESCP / SKEMA plus proche du programme.",
+  "ECRICOME": "Deux sujets au choix, barème et corrigé publiés chaque automne."
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=5",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpapenc1",
+   "num": "I",
+   "titre": "Droit pénal général",
+   "notions": [
+    {
+     "id": "crfpapenc1n1",
+     "titre": "Loi pénale et infraction",
+     "mots": "légalité application loi temps espace élément matériel moral intentionnel tentative"
+    },
+    {
+     "id": "crfpapenc1n2",
+     "titre": "Responsabilité pénale",
+     "mots": "auteur complice complicité personne morale légitime défense irresponsabilité trouble mental nécessité contrainte"
+    },
+    {
+     "id": "crfpapenc1n3",
+     "titre": "Peines et justice des mineurs",
+     "mots": "peine sanction récidive sursis mineur enfance délinquante code justice pénale mineurs"
+    }
+   ]
+  },
+  {
+   "id": "crfpapenc2",
+   "num": "II",
+   "titre": "Droit pénal spécial",
+   "notions": [
+    {
+     "id": "crfpapenc2n1",
+     "titre": "Infractions contre les personnes",
+     "mots": "homicide meurtre violences viol agression sexuelle harcèlement mise en danger"
+    },
+    {
+     "id": "crfpapenc2n2",
+     "titre": "Infractions contre les biens",
+     "mots": "vol escroquerie abus de confiance recel blanchiment extorsion destruction"
+    },
+    {
+     "id": "crfpapenc2n3",
+     "titre": "Infractions contre la nation, l'État et la paix publique",
+     "mots": "terrorisme corruption trafic influence favoritisme faux association malfaiteurs outrage"
+    }
+   ]
+  },
+  {
+   "id": "crfpapenc3",
+   "num": "III",
+   "titre": "Droit pénal des affaires",
+   "notions": [],
+   "mots": "abus de biens sociaux banqueroute délit initié pratiques commerciales trompeuses"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=6",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpaprcc1",
+   "num": "I",
+   "titre": "Procédure civile",
+   "notions": [
+    {
+     "id": "crfpaprcc1n1",
+     "titre": "Action et compétence",
+     "mots": "action intérêt qualité recevabilité compétence tribunal judiciaire exception fin non-recevoir"
+    },
+    {
+     "id": "crfpaprcc1n2",
+     "titre": "Instance, jugement et voies de recours",
+     "mots": "assignation instance conclusions mise en état jugement appel cassation référé notification délai"
+    }
+   ]
+  },
+  {
+   "id": "crfpaprcc2",
+   "num": "II",
+   "titre": "Modes amiables de résolution des différends",
+   "notions": [],
+   "mots": "médiation conciliation procédure participative transaction audience règlement amiable"
+  },
+  {
+   "id": "crfpaprcc3",
+   "num": "III",
+   "titre": "Arbitrage",
+   "notions": [],
+   "mots": "arbitrage arbitre sentence clause compromissoire tribunal arbitral"
+  },
+  {
+   "id": "crfpaprcc4",
+   "num": "IV",
+   "titre": "Procédures civiles d'exécution",
+   "notions": [],
+   "mots": "saisie attribution vente huissier commissaire de justice titre exécutoire astreinte immobilière"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "chapitres": [
+  {
+   "id": "droitintroc1",
+   "num": "I",
+   "titre": "La règle de droit",
+   "notions": [
+    {
+     "id": "droitintroc1n1",
+     "titre": "Sources du droit",
+     "mots": "loi coutume jurisprudence doctrine hiérarchie normes Code civil constitution règlement"
+    },
+    {
+     "id": "droitintroc1n2",
+     "titre": "Application de la loi dans le temps et dans l'espace",
+     "mots": "loi nouvelle rétroactivité effet immédiat territoire conflit"
+    },
+    {
+     "id": "droitintroc1n3",
+     "titre": "Droits subjectifs",
+     "mots": "droit patrimonial extrapatrimonial prérogative abus"
+    }
+   ]
+  },
+  {
+   "id": "droitintroc2",
+   "num": "II",
+   "titre": "Organisation juridictionnelle",
+   "notions": [],
+   "mots": "juridiction tribunal cour ordre judiciaire administratif magistrat avocat justice"
+  },
+  {
+   "id": "droitintroc3",
+   "num": "III",
+   "titre": "Personnes physiques et personnes morales",
+   "notions": [
+    {
+     "id": "droitintroc3n1",
+     "titre": "Personnalité, nom, domicile",
+     "mots": "personnalité juridique naissance décès absence nom prénom domicile état civil corps humain embryon"
+    },
+    {
+     "id": "droitintroc3n2",
+     "titre": "Incapacités : mineurs et majeurs protégés",
+     "mots": "mineur majeur tutelle curatelle sauvegarde habilitation émancipation incapacité"
+    }
+   ]
+  }
+ ]
+}

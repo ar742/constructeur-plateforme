@@ -1,0 +1,225 @@
+{
+ "titre": "Chronologie du monde contemporain",
+ "groupe": "Géopolitique",
+ "ordre": 2,
+ "description": "repères de 1913 à 2024 et organisations",
+ "sections": [
+  {
+   "type": "frise",
+   "titre": "Repères",
+   "evenements": [
+    {
+     "date": "1919",
+     "titre": "Traité de Versailles",
+     "texte": "Société des Nations, redécoupage de l'Europe.",
+     "theme": "Guerres et paix"
+    },
+    {
+     "date": "1929",
+     "titre": "Krach de Wall Street",
+     "texte": "Début d'une crise mondiale ; protectionnisme et dévaluations.",
+     "theme": "Économie"
+    },
+    {
+     "date": "1944",
+     "titre": "Accords de Bretton Woods",
+     "texte": "Dollar convertible en or, création du FMI et de la Banque mondiale.",
+     "theme": "Économie"
+    },
+    {
+     "date": "1945",
+     "titre": "Charte des Nations unies",
+     "texte": "Cinq membres permanents au Conseil de sécurité.",
+     "theme": "Gouvernance"
+    },
+    {
+     "date": "1947",
+     "titre": "Doctrine Truman et plan Marshall",
+     "texte": "Début de la guerre froide ; indépendance de l'Inde et du Pakistan ; GATT.",
+     "theme": "Guerres et paix"
+    },
+    {
+     "date": "1949",
+     "titre": "OTAN ; République populaire de Chine",
+     "theme": "Guerres et paix"
+    },
+    {
+     "date": "1955",
+     "titre": "Conférence de Bandung",
+     "texte": "Vingt-neuf pays d'Asie et d'Afrique.",
+     "theme": "Suds"
+    },
+    {
+     "date": "1957",
+     "titre": "Traités de Rome",
+     "texte": "Communauté économique européenne.",
+     "theme": "Europe"
+    },
+    {
+     "date": "1960",
+     "titre": "Dix-sept indépendances en Afrique",
+     "theme": "Suds"
+    },
+    {
+     "date": "1962",
+     "titre": "Crise de Cuba",
+     "theme": "Guerres et paix"
+    },
+    {
+     "date": "1971",
+     "titre": "Fin de la convertibilité du dollar en or",
+     "texte": "Vers les changes flottants (1973).",
+     "theme": "Économie"
+    },
+    {
+     "date": "1973",
+     "titre": "Premier choc pétrolier",
+     "theme": "Économie"
+    },
+    {
+     "date": "1978",
+     "titre": "Réformes de Deng Xiaoping",
+     "theme": "Suds"
+    },
+    {
+     "date": "1982",
+     "titre": "Convention de Montego Bay ; crise de la dette au Mexique",
+     "texte": "Droit de la mer : zone économique exclusive de 200 milles.",
+     "theme": "Gouvernance"
+    },
+    {
+     "date": "1989",
+     "titre": "Chute du mur de Berlin",
+     "theme": "Guerres et paix"
+    },
+    {
+     "date": "1991",
+     "titre": "Fin de l'URSS",
+     "theme": "Guerres et paix"
+    },
+    {
+     "date": "1992",
+     "titre": "Traité de Maastricht ; sommet de la Terre à Rio",
+     "theme": "Europe"
+    },
+    {
+     "date": "1995",
+     "titre": "Organisation mondiale du commerce",
+     "theme": "Gouvernance"
+    },
+    {
+     "date": "1997",
+     "titre": "Crise asiatique ; protocole de Kyoto",
+     "theme": "Économie"
+    },
+    {
+     "date": "1999",
+     "titre": "Création de l'euro",
+     "theme": "Europe"
+    },
+    {
+     "date": "2001",
+     "titre": "Attentats du 11 septembre ; la Chine à l'OMC",
+     "theme": "Guerres et paix"
+    },
+    {
+     "date": "2004",
+     "titre": "Élargissement de l'Union à dix pays",
+     "theme": "Europe"
+    },
+    {
+     "date": "2008",
+     "titre": "Faillite de Lehman Brothers",
+     "texte": "Crise financière mondiale ; le G20 réunit les chefs d'État.",
+     "theme": "Économie"
+    },
+    {
+     "date": "2009",
+     "titre": "Premier sommet des BRIC",
+     "theme": "Suds"
+    },
+    {
+     "date": "2011",
+     "titre": "Printemps arabes",
+     "theme": "Suds"
+    },
+    {
+     "date": "2013",
+     "titre": "Nouvelles routes de la soie",
+     "theme": "Suds"
+    },
+    {
+     "date": "2014",
+     "titre": "Annexion de la Crimée",
+     "theme": "Guerres et paix"
+    },
+    {
+     "date": "2015",
+     "titre": "Accord de Paris sur le climat",
+     "theme": "Gouvernance"
+    },
+    {
+     "date": "2016",
+     "titre": "Référendum sur le Brexit",
+     "theme": "Europe"
+    },
+    {
+     "date": "2020",
+     "titre": "Pandémie de Covid-19",
+     "theme": "Économie"
+    },
+    {
+     "date": "2022",
+     "titre": "Invasion de l'Ukraine par la Russie",
+     "theme": "Guerres et paix"
+    },
+    {
+     "date": "2024",
+     "titre": "Élargissement des BRICS",
+     "texte": "Égypte, Émirats arabes unis, Éthiopie, Iran.",
+     "theme": "Suds"
+    }
+   ]
+  },
+  {
+   "type": "association",
+   "titre": "Organisations",
+   "consigne": "Associer chaque organisation à son année de création.",
+   "taille": 6,
+   "paires": [
+    [
+     "OTAN",
+     "1949"
+    ],
+    [
+     "ASEAN",
+     "1967"
+    ],
+    [
+     "Mercosur",
+     "1991"
+    ],
+    [
+     "OMC",
+     "1995"
+    ],
+    [
+     "Organisation de coopération de Shanghai",
+     "2001"
+    ],
+    [
+     "Union africaine",
+     "2002"
+    ],
+    [
+     "ONU",
+     "1945"
+    ],
+    [
+     "FMI",
+     "1944"
+    ]
+   ]
+  }
+ ]
+}

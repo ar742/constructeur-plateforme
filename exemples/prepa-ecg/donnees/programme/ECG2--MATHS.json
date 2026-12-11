@@ -1,0 +1,204 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/0/spe776_annexe_1373640.pdf#page=88",
+  "titre": "Programme officiel ECG (BO spécial n° 1 du 11 février 2021) — mathématiques"
+ },
+ "chapitres": [
+  {
+   "id": "m201",
+   "num": "1",
+   "titre": "Réduction des endomorphismes et des matrices",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m201n1",
+     "titre": "Valeurs propres, vecteurs propres"
+    },
+    {
+     "id": "m201n2",
+     "titre": "Diagonalisation"
+    }
+   ],
+   "mots": "valeur propre vecteur propre sous-espace propre diagonalisable polynôme annulateur spectre réduction diagonalisation"
+  },
+  {
+   "id": "m202",
+   "num": "2",
+   "titre": "Fonctions de plusieurs variables",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m202n1",
+     "titre": "Dérivées partielles, gradient"
+    },
+    {
+     "id": "m202n2",
+     "titre": "Extremums, hessienne"
+    }
+   ],
+   "mots": "deux variables gradient hessienne point critique extremum ligne de niveau classe c2 ouvert fermé"
+  },
+  {
+   "id": "m203",
+   "num": "3",
+   "titre": "Variables aléatoires à densité",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m203n1",
+     "titre": "Densité et fonction de répartition"
+    },
+    {
+     "id": "m203n2",
+     "titre": "Lois usuelles à densité"
+    }
+   ],
+   "mots": "densité fonction de répartition normale exponentielle uniforme gamma transfert loi continue"
+  },
+  {
+   "id": "m204",
+   "num": "4",
+   "titre": "Convergences et approximations",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m204n1",
+     "titre": "Markov, Bienaymé-Tchebychev"
+    },
+    {
+     "id": "m204n2",
+     "titre": "Théorème limite central"
+    }
+   ],
+   "mots": "convergence en loi en probabilité théorème central limite loi faible slutsky approximation"
+  },
+  {
+   "id": "m205",
+   "num": "5",
+   "titre": "Estimation",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m205n1",
+     "titre": "Estimation ponctuelle"
+    },
+    {
+     "id": "m205n2",
+     "titre": "Intervalles de confiance"
+    }
+   ],
+   "mots": "estimateur biais risque quadratique intervalle de confiance échantillon maximum de vraisemblance"
+  },
+  {
+   "id": "m206",
+   "num": "6",
+   "titre": "Informatique de 2e année : Python et SQL",
+   "partie": "Les deux options",
+   "notions": [
+    {
+     "id": "m206n1",
+     "titre": "Bases de données (SQL)"
+    },
+    {
+     "id": "m206n2",
+     "titre": "Simulation et estimation en Python"
+    }
+   ],
+   "mots": "sql select requête base de données table python simulation méthode de monte-carlo"
+  },
+  {
+   "id": "m207",
+   "num": "7",
+   "titre": "Compléments d'algèbre linéaire",
+   "partie": "Mathématiques approfondies",
+   "notions": [
+    {
+     "id": "m207n1",
+     "titre": "Sommes directes, changement de base"
+    },
+    {
+     "id": "m207n2",
+     "titre": "Trace"
+    }
+   ],
+   "mots": "somme directe supplémentaire changement de base matrices semblables trace"
+  },
+  {
+   "id": "m208",
+   "num": "8",
+   "titre": "Produit scalaire et espaces euclidiens",
+   "partie": "Mathématiques approfondies",
+   "notions": [
+    {
+     "id": "m208n1",
+     "titre": "Produit scalaire, orthogonalité"
+    },
+    {
+     "id": "m208n2",
+     "titre": "Endomorphismes symétriques, projection orthogonale"
+    }
+   ],
+   "mots": "euclidien produit scalaire norme orthonormale gram schmidt symétrique projection orthogonale moindres carrés bilinéaire"
+  },
+  {
+   "id": "m209",
+   "num": "9",
+   "titre": "Vecteurs aléatoires",
+   "partie": "Mathématiques approfondies",
+   "notions": [
+    {
+     "id": "m209n1",
+     "titre": "Indépendance, covariance"
+    },
+    {
+     "id": "m209n2",
+     "titre": "Sommes de variables aléatoires"
+    }
+   ],
+   "mots": "n-uplet vecteur aléatoire covariance corrélation produit de convolution somme de variables indépendantes maximum minimum"
+  },
+  {
+   "id": "m210",
+   "num": "10",
+   "titre": "Chaînes de Markov",
+   "partie": "Mathématiques appliquées",
+   "notions": [
+    {
+     "id": "m210n1",
+     "titre": "Graphes probabilistes"
+    },
+    {
+     "id": "m210n2",
+     "titre": "État stable"
+    }
+   ],
+   "mots": "chaîne de markov matrice de transition état stable graphe probabiliste"
+  },
+  {
+   "id": "m211",
+   "num": "11",
+   "titre": "Systèmes différentiels",
+   "partie": "Mathématiques appliquées",
+   "notions": [
+    {
+     "id": "m211n1",
+     "titre": "Systèmes linéaires à coefficients constants"
+    }
+   ],
+   "mots": "système différentiel trajectoire équilibre stabilité"
+  },
+  {
+   "id": "m212",
+   "num": "12",
+   "titre": "Statistiques à deux variables",
+   "partie": "Mathématiques appliquées",
+   "notions": [
+    {
+     "id": "m212n1",
+     "titre": "Ajustement affine, corrélation"
+    }
+   ],
+   "mots": "statistique bivariée nuage de points régression droite de régression covariance empirique corrélation"
+  }
+ ]
+}

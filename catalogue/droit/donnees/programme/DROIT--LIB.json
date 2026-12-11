@@ -1,0 +1,51 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=6",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpalibc1",
+   "num": "I",
+   "titre": "Culture juridique générale",
+   "notions": [],
+   "mots": "institutions justice actualité juridique Constitution grand oral"
+  },
+  {
+   "id": "crfpalibc2",
+   "num": "II",
+   "titre": "Origine et sources des libertés et droits fondamentaux",
+   "notions": [],
+   "mots": "Déclaration 1789 Préambule 1946 Convention européenne droits homme Charte sources histoire"
+  },
+  {
+   "id": "crfpalibc3",
+   "num": "III",
+   "titre": "Régime juridique des libertés et droits fondamentaux",
+   "notions": [],
+   "mots": "garantie limitation proportionnalité état urgence juge contrôle constitutionnalité conventionnalité"
+  },
+  {
+   "id": "crfpalibc4",
+   "num": "IV",
+   "titre": "Principales libertés et principaux droits fondamentaux",
+   "notions": [
+    {
+     "id": "crfpalibc4n1",
+     "titre": "Dignité, vie privée, égalité",
+     "mots": "dignité vie privée données personnelles bioéthique égalité discrimination laïcité"
+    },
+    {
+     "id": "crfpalibc4n2",
+     "titre": "Libertés d'expression, de religion, de réunion",
+     "mots": "expression presse religion laïcité réunion association manifestation communication"
+    },
+    {
+     "id": "crfpalibc4n3",
+     "titre": "Droit au procès équitable et sûreté",
+     "mots": "procès équitable droits défense sûreté liberté individuelle présomption innocence"
+    }
+   ]
+  }
+ ]
+}

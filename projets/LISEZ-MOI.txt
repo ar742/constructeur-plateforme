@@ -1,0 +1,1 @@
+Les sites construits se rangent ici, un dossier par site. Ce dossier n’est pas envoyé sur GitHub.

@@ -1,0 +1,157 @@
+secteurs	nom	url	type	importance	nature	hotes
+36	Conseil constitutionnel	https://www.conseil-constitutionnel.fr/	autre	88	Institution : décisions, études
+36	Cour de cassation	https://www.courdecassation.fr/	autre	86	Institution : arrêts, rapports
+36	Conseil d'État	https://www.conseil-etat.fr/	autre	86	Institution : arrêts, études
+36	Conseil national des barreaux	https://cnb.avocat.fr/	officiel	90	Concours d'avocat : annales
+36	École nationale de la magistrature	https://www.enm.justice.fr/	officiel	89	Concours de magistrat : annales, rapports
+36	Notariat (INFN)	https://www.infn.fr/	autre	72	Formation des notaires
+36	Cour européenne des droits de l'homme	https://www.echr.coe.int/	autre	66	Institution : fiches thématiques
+36	Défenseur des droits	https://www.defenseurdesdroits.fr/	autre	55	Institution : rapports
+36	CNIL	https://www.cnil.fr/	autre	55	Institution : données personnelles
+36	Université numérique juridique (UNJF)	https://univ-droit.fr/	universite	84	Cours des universités de droit
+36	IEJ de la Sorbonne	https://iej.univ-paris1.fr/	officiel	82	Préparation au barreau : annales
+36	IEJ d'Assas	https://iej.u-paris2.fr/	universite	80	Préparation au barreau
+36	Dalloz Actualité	https://www.dalloz-actualite.fr/	autre	60	Éditeur : actualité
+36	Le Club des juristes	https://www.leclubdesjuristes.com/	autre	60	Revue, analyses
+36	Pamplemousse Magazine	https://www.pamplemousse-magazine.co/annales-droit	autre	81	Annales des facultés de droit	21ac2a58-022c-4e36-9f79-ab561019f0a6.usrfiles.com
+36	Capavocat	https://www.capavocat.fr/	autre	58	Préparation privée
+36	Pré-Barreau	https://www.pre-barreau.com/	autre	58	Préparation privée
+36	ISP	https://www.prepa-isp.fr/	autre	56	Préparation privée
+36	Village de la justice	https://www.village-justice.com/	autre	56	Portail : articles
+36 37 40	Vie publique	https://www.vie-publique.fr/	autre	78	État : fiches, dossiers
+37	Sciences Po	https://www.sciencespo.fr/	universite	90	Institut d'études politiques
+37	Institut français des relations internationales	https://www.ifri.org/	autre	72	Centre de recherche
+37 28	IRIS	https://www.iris-france.org/	autre	72	Centre de recherche
+37	Fondation Jean-Jaurès	https://www.jean-jaures.org/	autre	55	Fondation
+37 28	Le Dessous des cartes, Arte	https://www.arte.tv/	video	55	Vidéos
+37	Assemblée nationale	https://www.assemblee-nationale.fr/	autre	66	Institution : fiches
+37	Sénat	https://www.senat.fr/	autre	66	Institution : rapports
+38 33	SES-ENS	https://ses.ens-lyon.fr/	universite	92	ENS de Lyon : dossiers, cours
+38 33	Melchior	https://www.melchior.fr/	autre	80	Ressources en économie
+38	Banque de France	https://www.banque-france.fr/	autre	78	Institution : ABC de l'économie
+38 33	Insee	https://www.insee.fr/	autre	78	Institution : études, chiffres
+38	Citéco	https://www.citeco.fr/	autre	70	Cité de l'économie
+38	OFCE	https://www.ofce.sciences-po.fr/	autre	74	Centre de recherche
+38	CEPII	https://www.cepii.fr/	autre	72	Centre de recherche
+38 37	La finance pour tous	https://www.lafinancepourtous.com/	autre	66	Association : fiches
+39	AUNEGe	https://aunege.fr/	universite	82	Université numérique d'économie et de gestion
+39	HEC Paris	https://www.hec.edu/	universite	80	Grande école
+39	Économie-gestion, Éduscol	https://eduscol.education.fr/	autre	66	Ministère
+39	Cours de gestion (Cterrier)	https://cterrier.com/	professeur	60	Cours d'un enseignant
+01	Exo7	https://exo7.emath.fr/	professeur	90	Cours et exercices de maths
+01	Bibm@th	https://www.bibmath.net/	professeur	86	Cours et exercices de maths
+01	CultureMath	https://culturemath.ens.fr/	universite	74	ENS : dossiers
+02	CultureSciences-Physique	https://culturesciencesphysique.ens-lyon.fr/	universite	90	ENS de Lyon : articles, cours
+03	CultureSciences-Chimie	https://culturesciences.chimie.ens.fr/	universite	90	ENS : articles, cours
+02 03 01 43	Unisciel	https://www.unisciel.fr/	universite	80	Université numérique des sciences
+14	Interstices	https://interstices.info/	autre	80	Inria : articles
+14	Zeste de savoir	https://zestedesavoir.com/	autre	60	Cours en ligne
+14	Développez.com	https://www.developpez.com/	autre	60	Cours et tutoriels
+15 11 12 16	Éduscol, sciences de l'ingénieur	https://sti.eduscol.education.fr/	universite	86	Ministère et ENS : dossiers
+15 11 12 16	CultureSciences de l'ingénieur	https://eduscol.education.fr/sti/si-ens-paris-saclay/	universite	84	ENS Paris-Saclay : ressources
+11 12 15 16 14	UNIT	https://unit.eu/	universite	70	Université numérique de l'ingénieur
+06	Planet-Vie	https://planet-vie.ens.fr/	universite	92	ENS : articles, cours
+05	Planet-Terre	https://planet-terre.ens-lyon.fr/	universite	92	ENS de Lyon : articles, cours
+06	BiologieEnFlash	https://www.biologieenflash.net/	professeur	60	Animations
+05 06 29	UVED	https://www.uved.fr/	universite	70	Université numérique de l'environnement
+05	BRGM	https://www.brgm.fr/	autre	66	Institution
+05	Météo-France	https://meteofrance.com/	autre	60	Institution
+07 08 09	UNESS	https://www.uness.fr/	universite	90	Université numérique de santé
+07 09	Haute Autorité de santé	https://www.has-sante.fr/	autre	88	Institution : recommandations
+07	Inserm	https://www.inserm.fr/	autre	80	Institution : dossiers
+07	Académie de médecine	https://www.academie-medecine.fr/	autre	66	Institution
+07	Anatomie, université de Lyon	https://anatomie3d.univ-lyon1.fr/	universite	60	Anatomie en 3D
+09	ANSM	https://ansm.sante.fr/	autre	70	Institution : médicaments
+07 09	Infirmiers.com	https://www.infirmiers.com/	autre	50	Portail
+10	Éduscol, EPS	https://eduscol.education.fr/	autre	74	Ministère
+10	INSEP	https://www.insep.fr/	universite	80	Institut du sport
+17 19 23	Lexique, TLFi (CNRTL)	https://www.cnrtl.fr/	autre	60	CNRS : dictionnaires
+19 20	Fabula	https://www.fabula.org/	autre	86	Recherche en littérature
+19 20 27 21	BnF Essentiels	https://essentiels.bnf.fr/	autre	84	BnF : dossiers littéraires, arts
+19	Comédie-Française	https://www.comedie-francaise.fr/	autre	56	Institution : dossiers
+19	Site Magister	https://www.site-magister.com/	professeur	66	Cours de lettres
+18	Arrête ton char	https://www.arretetonchar.fr/	autre	74	Langues anciennes
+18 19 27 30	Odysseum	https://odysseum.eduscol.education.fr/	autre	84	Éduscol : Antiquité
+23	Cervantes virtual	https://www.cervantesvirtual.com/	autre	50	Bibliothèque espagnole
+26	Philopsis	https://philopsis.fr/	autre	84	Cours de philosophie
+26	L'Encyclopédie philosophique	https://encyclo-philo.fr/	autre	80	Articles
+26	Les Philosophes, cours de terminale	https://www.les-philosophes.fr/	autre	56	Cours
+26	La Philo en petits morceaux	https://philo52.com/	professeur	60	Cours
+27	L'Histoire par l'image	https://histoire-image.org/	autre	78	Ministère de la Culture
+27	Clio-Texte	https://clio-texte.clionautes.org/	autre	74	Textes d'histoire
+27 28	Les Clionautes	https://clionautes.org/	autre	76	Association de professeurs
+27	Musée de l'Armée	https://www.musee-armee.fr/	autre	54	Institution
+27 30	Archives nationales	https://www.archives-nationales.culture.gouv.fr/	autre	60	Institution
+30	Inrap	https://www.inrap.fr/	autre	84	Archéologie : dossiers
+28 29	Géoconfluences	https://geoconfluences.ens-lyon.fr/	universite	94	ENS de Lyon : dossiers
+28	IGN	https://www.ign.fr/	autre	60	Institution : cartes
+28 29	Hypergéo	https://hypergeo.eu/	autre	64	Encyclopédie
+29	Cerema	https://www.cerema.fr/	autre	66	Institution
+31	Institut européen en sciences des religions	https://irel.ephe.psl.eu/	universite	74	EPHE : dossiers
+32	Cerveau et Psycho	https://www.cerveauetpsycho.fr/	autre	54	Revue
+32	Psychologie, Société française	https://www.sfpsy.org/	autre	60	Société savante
+33 38	Observatoire des inégalités	https://www.inegalites.fr/	autre	66	Association : données
+34	Éduscol	https://eduscol.education.fr/	autre	90	Ministère
+34	Réseau Canopé	https://www.reseau-canope.fr/	autre	78	Ministère
+34	Cahiers pédagogiques	https://www.cahiers-pedagogiques.com/	autre	70	Revue
+34	Institut français de l'éducation	https://ife.ens-lyon.fr/	universite	76	ENS de Lyon
+35	Clemi	https://www.clemi.fr/	autre	76	Éducation aux médias
+35	INA, Revue des médias	https://larevuedesmedias.ina.fr/	autre	76	Revue
+35	Enssib	https://www.enssib.fr/	universite	74	Bibliothèques : cours, mémoires
+21	Histoire des arts	https://histoiredesarts.culture.gouv.fr/	autre	88	Ministère de la Culture
+21	Panorama de l'art	https://panoramadelart.com/	autre	84	RMN : notices
+21	Musée d'Orsay	https://www.musee-orsay.fr/	autre	82	Musée : dossiers
+21	Centre Pompidou	https://www.centrepompidou.fr/	autre	82	Musée : dossiers pédagogiques
+21	Louvre	https://www.louvre.fr/	autre	80	Musée
+21	Philharmonie de Paris	https://pad.philharmoniedeparis.fr/	autre	82	Musique : dossiers
+21	Institut national d'histoire de l'art	https://www.inha.fr/	universite	80	Recherche
+21	École du Louvre	https://www.ecoledulouvre.fr/	universite	78	Grande école
+21	CNC	https://www.cnc.fr/	autre	68	Cinéma : dossiers
+21	Théâtre contemporain	https://www.theatre-contemporain.net/	autre	60	Théâtre : dossiers
+21	Cité de l'architecture	https://www.citedelarchitecture.fr/	autre	62	Musée
+17 18 19 20 21 23 24 26 27 28 29 30 31 32 33 34	UOH	https://uoh.fr/	universite	72	Université numérique des humanités
+17 18 19 20 21 23 26 27 28 30 32 33 34 35	OpenEdition Books	https://books.openedition.org/	autre	60	Livres universitaires
+17 19 20 26 27 28 30 31 32 33 34 37 38	Persée	https://www.persee.fr/	autre	58	Revues numérisées
+01	Images des mathématiques	https://images.math.cnrs.fr/	autre	66	CNRS : articles
+23 24	La Clé des langues	https://cle.ens-lyon.fr/	universite	90	ENS de Lyon : dossiers
+36 37 19 23 26 27 32 33 34 38 39	Institut catholique de Paris	https://www.icp.fr/	universite	48	Université privée
+36 37 19 23 26 27 32 33 34 38 39	Université catholique de Lille	https://www.univ-catholille.fr/	universite	47	Université privée
+36 37 19 23 26 27 32 33 34 38 39	Université catholique de Lyon	https://www.ucly.fr/	universite	45	Université privée
+36 37 19 23 26 27 32 33 34 38 39	Université catholique de l'Ouest	https://www.uco.fr/	universite	43	Université privée
+36	Faculté libre de droit (FACO)	https://facoparis.com/	universite	38	Université privée
+36 37 19 23 26 27 32 33 34 38 39	Institut catholique de Toulouse	https://www.ict-toulouse.fr/	universite	42	Université privée
+26	PhiloLog, Simone Manon	https://www.philolog.fr/	professeur	86	Cours de philosophie
+26	Philosophie, académie de Versailles	https://philosophie.ac-versailles.fr/	autre	76	Cours et ressources d'académie
+26	Philosophie, académie de Toulouse	https://pedagogie.ac-toulouse.fr/philosophie/	autre	74	Cours et ressources d'académie
+26	Cours de philosophie	https://www.coursdephilosophie.fr/	professeur	70	Cours en vidéo, prépas
+26	DicoPhilo	https://dicophilo.fr/	autre	66	Dictionnaire de philosophie
+26	La-Philosophie	https://la-philosophie.com/	autre	62	Cours et résumés
+26	Implications philosophiques	https://www.implications-philosophiques.org/	autre	76	Revue : articles, dossiers
+26	Philosophie, Science et Société	https://philosciences.com/	autre	72	Revue en ligne
+26	Klēsis	https://www.revue-klesis.org/	autre	62	Revue de philosophie
+26	Mezetulle	https://www.mezetulle.fr/	autre	60	Revue en ligne d'une philosophe
+26	Actu Philosophia	https://www.actu-philosophia.com/	autre	56	Revue : recensions, entretiens
+26	PhiloCité	https://www.philocite.eu/	autre	55	Portail : philosophie hors de l'école
+26	France Culture : Avec philosophie	https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie	autre	74	Portail : émissions de radio
+26 27 33 37 38	La Vie des idées	https://laviedesidees.fr/	autre	82	Revue : essais, recensions
+26 27 33 37	Les Classiques des sciences sociales	https://classiques.uqam.ca/	autre	64	Textes classiques
+19 21 26 27 33 37	Nonfiction	https://www.nonfiction.fr/	autre	58	Revue : recensions
+18 19 20 21 26 27 28 33	Savoirs, École normale supérieure	https://savoirs.ens.fr/	autre	74	Institution : conférences en ligne
+18 19 20 21 26 27 30 31 33 37	Collège de France	https://www.college-de-france.fr/fr	autre	78	Institution : leçons en ligne
+19 21 26 27	Canal Académies	https://www.canalacademies.com/	autre	62	Institution : émissions de l'Institut de France
+26 27 28 33 37 38	The Conversation	https://theconversation.com/fr	autre	56	Revue : articles d'universitaires
+19 20 26	En attendant Nadeau	https://www.en-attendant-nadeau.fr/	autre	60	Revue littéraire
+19	Études littéraires	https://www.etudes-litteraires.com/	autre	64	Cours et fiches
+19	WebLettres	https://www.weblettres.net/	autre	62	Portail de professeurs
+27 37	EHNE, Sorbonne Université	https://ehne.fr/fr	autre	86	Encyclopédie universitaire
+27	Herodote	https://www.herodote.net/	autre	56	Revue : récits d'histoire
+27	Musée de l'histoire de l'immigration	https://www.histoire-immigration.fr/	autre	60	Musée : dossiers
+27	Mémorial de la Shoah	https://www.memorialdelashoah.org/	autre	60	Musée : dossiers
+27 33 37	Politika	https://www.politika.io/fr	autre	58	Revue : sciences sociales
+28 37	Diploweb	https://www.diploweb.com/	autre	72	Revue de géopolitique
+37 38	Telos	https://www.telos-eu.com/fr/	autre	54	Revue : articles d'universitaires
+21	Upopi	https://upopi.ciclic.fr/	autre	70	Cours de cinéma
+21	Ciné-club de Caen	https://www.cineclubdecaen.com/	autre	58	Cours d'histoire du cinéma
+21	Cinémathèque française	https://www.cinematheque.fr/	autre	68	Institution : cinéma
+21	Numeridanse	https://numeridanse.com/	video	62	Vidéos de danse
+21	Musicologie.org	https://www.musicologie.org/	autre	56	Revue, dictionnaire de musique

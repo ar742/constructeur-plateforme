@@ -1,0 +1,39 @@
+{
+ "chapitres": [
+  {
+   "id": "droitdipuc1",
+   "num": "I",
+   "titre": "Sources du droit international",
+   "notions": [],
+   "mots": "traité coutume jus cogens convention Vienne ratification réserve principes"
+  },
+  {
+   "id": "droitdipuc2",
+   "num": "II",
+   "titre": "Sujets : États et organisations internationales",
+   "notions": [],
+   "mots": "État reconnaissance ONU organisation internationale souveraineté succession peuple"
+  },
+  {
+   "id": "droitdipuc3",
+   "num": "III",
+   "titre": "Responsabilité et règlement des différends",
+   "notions": [],
+   "mots": "responsabilité Cour internationale justice arbitrage immunité protection diplomatique"
+  },
+  {
+   "id": "droitdipuc4",
+   "num": "IV",
+   "titre": "Espaces : mer, air, espace",
+   "notions": [],
+   "mots": "mer territoriale plateau continental zone économique exclusive Montego Bay espace aérien Antarctique"
+  },
+  {
+   "id": "droitdipuc5",
+   "num": "V",
+   "titre": "Paix, conflits armés et justice pénale internationale",
+   "notions": [],
+   "mots": "recours à la force légitime défense Conseil de sécurité humanitaire Genève Cour pénale internationale crime génocide"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "constructeur",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-3", "-X", "utf8", "moteur/plateforme.py", "formulaire", "--sans-navigateur"],
+      "port": 8790
+    }
+  ]
+}

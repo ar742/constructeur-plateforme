@@ -1,0 +1,22 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=5",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpaintc1",
+   "num": "I",
+   "titre": "Droit international privé",
+   "notions": [],
+   "mots": "conflit de lois juridictions exequatur compétence internationale nationalité règlement Rome Bruxelles ordre public renvoi"
+  },
+  {
+   "id": "crfpaintc2",
+   "num": "II",
+   "titre": "Droit du commerce international",
+   "notions": [],
+   "mots": "vente internationale Convention de Vienne incoterms arbitrage lex mercatoria investissement"
+  }
+ ]
+}

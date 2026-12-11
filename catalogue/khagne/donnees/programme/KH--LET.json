@@ -1,0 +1,64 @@
+{
+ "officiel": {
+  "url": "https://bulletin-officiel-dsfr.education.gouv.fr/sites/default/files/2026-09/ensup768_mep_ok.pdf#page=1",
+  "titre": "Programme des concours de l'École normale supérieure, session 2027 (BO n° 37 du 1er octobre 2026)"
+ },
+ "chapitres": [
+  {
+   "id": "khletc1",
+   "num": "1",
+   "titre": "L'écriture de l'histoire",
+   "partie": "Axe 1 — Genres et mouvements",
+   "notions": [],
+   "mots": "roman historique historien récit mémoire témoignage fiction Histoire genre historiographie mémoires"
+  },
+  {
+   "id": "khletc2",
+   "num": "2",
+   "titre": "Littérature et morale",
+   "partie": "Axe 2 — Questions",
+   "notions": [],
+   "mots": "morale moralistes éthique vertu vice immoralité procès censure fable leçon"
+  },
+  {
+   "id": "khletc3",
+   "num": "3",
+   "titre": "Littérature et politique",
+   "partie": "Axe 2 — Questions",
+   "notions": [],
+   "mots": "politique engagement écrivain engagé pouvoir révolution pamphlet Sartre utopie"
+  },
+  {
+   "id": "khletc4",
+   "num": "4",
+   "titre": "Tristan L'Hermite, La Mort de Sénèque",
+   "partie": "Œuvres",
+   "notions": [],
+   "mots": "tragédie Sénèque Néron stoïcisme baroque théâtre XVIIe"
+  },
+  {
+   "id": "khletc5",
+   "num": "5",
+   "titre": "Madame de La Fayette, La Princesse de Clèves",
+   "partie": "Œuvres",
+   "notions": [],
+   "mots": "roman aveu cour galanterie nouvelle XVIIe La Fayette Nemours"
+  },
+  {
+   "id": "khletc6",
+   "num": "6",
+   "titre": "Émile Zola, Le Ventre de Paris",
+   "partie": "Œuvres",
+   "notions": [],
+   "mots": "Zola Halles naturalisme Rougon-Macquart Florent Second Empire"
+  },
+  {
+   "id": "khletc7",
+   "num": "7",
+   "titre": "Georges Perec, W ou le souvenir d'enfance",
+   "partie": "Œuvres",
+   "notions": [],
+   "mots": "Perec autobiographie enfance mémoire Oulipo judéité W"
+  }
+ ]
+}

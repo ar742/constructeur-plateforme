@@ -1,0 +1,40 @@
+{
+ "chapitres": [
+  {
+   "id": "droitmethc1",
+   "num": "I",
+   "titre": "Méthode des épreuves",
+   "notions": [
+    {
+     "id": "droitmethc1n1",
+     "titre": "Cas pratique et consultation",
+     "mots": "cas pratique consultation syllogisme méthode qualification majeure mineure"
+    },
+    {
+     "id": "droitmethc1n2",
+     "titre": "Commentaire d'arrêt et dissertation",
+     "mots": "commentaire arrêt fiche dissertation plan problématique méthodologie introduction"
+    },
+    {
+     "id": "droitmethc1n3",
+     "titre": "Note de synthèse",
+     "mots": "note synthèse dossier documents plan méthode"
+    }
+   ]
+  },
+  {
+   "id": "droitmethc2",
+   "num": "II",
+   "titre": "Grand oral et culture générale",
+   "notions": [],
+   "mots": "grand oral exposé discussion culture générale jury"
+  },
+  {
+   "id": "droitmethc3",
+   "num": "III",
+   "titre": "Études, métiers et concours du droit",
+   "notions": [],
+   "mots": "métier carrière études avocat magistrat notaire licence master concours"
+  }
+ ]
+}

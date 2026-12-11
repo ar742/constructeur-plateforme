@@ -1,0 +1,95 @@
+{
+ "nom": "Khâgne — lettres et sciences humaines",
+ "textes": {
+  "accueil_titre": "Concours littéraires des Écoles normales supérieures"
+ },
+ "filieres": [
+  {
+   "id": "KH",
+   "nom": "Khâgne, concours A/L et BEL",
+   "court": "Khâgne"
+  }
+ ],
+ "filiere_annales": "KH",
+ "domaines": [
+  {
+   "id": "LET",
+   "icone": "plume",
+   "nom": "Composition française",
+   "court": "Lettres",
+   "reconnaitre": "française littéraire"
+  },
+  {
+   "id": "PHI",
+   "icone": "tete",
+   "nom": "Philosophie",
+   "court": "Philosophie",
+   "reconnaitre": "philosophie philosophique"
+  },
+  {
+   "id": "HIS",
+   "icone": "colonne",
+   "nom": "Histoire",
+   "court": "Histoire"
+  },
+  {
+   "id": "GEO",
+   "icone": "globe",
+   "nom": "Géographie",
+   "court": "Géographie"
+  },
+  {
+   "id": "LCA",
+   "icone": "livre",
+   "nom": "Langues et cultures anciennes",
+   "court": "Langues anciennes",
+   "reconnaitre": "latin grec antique"
+  }
+ ],
+ "banques": [
+  {
+   "id": "LYON",
+   "nom": "ENS de Lyon",
+   "couleur": "rouge",
+   "site": "https://www.ens-lyon.fr/",
+   "officiel": true
+  },
+  {
+   "id": "ULM",
+   "nom": "ENS-PSL (Ulm)",
+   "couleur": "bleu",
+   "site": "https://www.ens.psl.eu/",
+   "officiel": true
+  }
+ ],
+ "types_ressources": [
+  {
+   "id": "cours",
+   "nom": "Cours",
+   "couleur": "accent"
+  },
+  {
+   "id": "fiches",
+   "nom": "Fiches",
+   "couleur": "green"
+  },
+  {
+   "id": "exos",
+   "nom": "Exercices et dissertations",
+   "court": "Exercices",
+   "couleur": "petrole"
+  },
+  {
+   "id": "articles",
+   "nom": "Articles et textes",
+   "court": "Articles",
+   "couleur": "gold"
+  },
+  {
+   "id": "videos",
+   "nom": "Vidéos",
+   "couleur": "violet"
+  }
+ ],
+ "polices": "google"
+}

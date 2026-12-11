@@ -1,0 +1,60 @@
+titre: Marchés, croissance, société
+groupe: Programme de 1re année
+Q: En concurrence parfaite, le producteur qui maximise son profit choisit la quantité telle que :
++ le prix est égal au coût marginal
+- le prix est égal au coût moyen
+- la recette totale est maximale
+- le coût marginal est minimal
+C: Tant que le prix dépasse le coût marginal, produire une unité de plus accroît le profit ; l'égalité du prix et du coût moyen ne vaut qu'à long terme, quand le profit s'annule.
+N: e121 e122
+Q: Une taxe frappe un bien dont la demande réagit peu au prix. Elle est supportée :
++ surtout par les acheteurs
+- surtout par les vendeurs
+- à parts égales, toujours
+- par celui que la loi désigne
+C: La charge pèse sur le côté du marché le moins élastique, quel que soit celui qui verse la taxe à l'État.
+N: e122
+Q: Le marché des voitures d'occasion étudié par Akerlof illustre :
++ l'antisélection
+- l'aléa moral
+- un bien public
+- une externalité négative
+C: L'acheteur ne connaît pas la qualité avant l'achat : il offre un prix moyen qui chasse les bons véhicules. L'aléa moral, lui, apparaît après la signature du contrat.
+N: e123
+Q: Dans le modèle de Solow sans progrès technique, la production par tête à long terme :
++ devient constante
+- croît au rythme de l'épargne
+- croît au rythme de la population
+- diminue
+C: Le capital par tête se stabilise à cause de sa productivité marginale décroissante ; un taux d'épargne plus élevé relève le niveau, non le rythme de croissance.
+N: e211
+Q: La monnaie est créée, pour l'essentiel :
++ par les banques commerciales, quand elles accordent des crédits
+- par la banque centrale, quand elle imprime des billets
+- par l'État, quand il lève l'impôt
+- par les ménages, quand ils épargnent
+C: Les crédits font les dépôts. La banque centrale encadre cette création par ses taux directeurs.
+N: e112
+E: ecricome-2023-esh
+Q: Selon Durkheim, les sociétés modernes reposent sur une solidarité :
++ organique, née de la complémentarité des fonctions
+- mécanique, née de la ressemblance des individus
+- contractuelle, née du seul marché
+- traditionnelle, née de la coutume
+C: La solidarité mécanique caractérise les sociétés peu différenciées ; la division du travail fait naître la solidarité organique.
+N: e131
+Q: La fluidité sociale mesure :
++ l'inégalité relative des chances, une fois neutralisée l'évolution des structures
+- la part des personnes qui changent d'emploi
+- la mobilité observée entre pères et fils
+- la vitesse de la croissance des revenus
+C: La mobilité observée peut augmenter parce que les emplois de cadres se multiplient, sans que les chances relatives changent.
+N: e222
+Q: Coase explique l'existence de l'entreprise par :
++ les coûts de transaction du marché
+- la recherche du pouvoir de monopole
+- les économies d'échelle
+- la séparation de la propriété et de la gestion
+C: Passer par le marché coûte : chercher, négocier, contrôler. L'entreprise remplace ces échanges par l'autorité tant que cela coûte moins.
+N: e231
+E: bce-2025-esh-escp

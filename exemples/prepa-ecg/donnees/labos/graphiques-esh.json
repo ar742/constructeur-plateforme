@@ -1,0 +1,239 @@
+{
+ "titre": "Trois graphiques d'économie",
+ "groupe": "Économie",
+ "ordre": 1,
+ "description": "marché et taxe, IS-LM, dette publique",
+ "sections": [
+  {
+   "type": "courbes",
+   "titre": "Offre, demande et taxe",
+   "consigne": "Faire varier la taxe : qui la supporte ? Que devient la recette ?",
+   "x": {
+    "nom": "Quantité échangée (unités par mois)",
+    "min": 0,
+    "max": 110
+   },
+   "y": {
+    "nom": "Prix (euros par unité)",
+    "min": 0,
+    "max": 100
+   },
+   "parametres": [
+    {
+     "id": "a",
+     "nom": "Prix maximal des acheteurs",
+     "min": 60,
+     "max": 100,
+     "pas": 5,
+     "valeur": 80,
+     "unite": "€"
+    },
+    {
+     "id": "t",
+     "nom": "Taxe par unité",
+     "min": 0,
+     "max": 40,
+     "pas": 2,
+     "valeur": 10,
+     "unite": "€"
+    }
+   ],
+   "courbes": [
+    {
+     "nom": "Demande",
+     "formule": "a-0.6*x",
+     "couleur": "accent"
+    },
+    {
+     "nom": "Offre",
+     "formule": "10+0.4*x",
+     "couleur": "green",
+     "pointille": true
+    },
+    {
+     "nom": "Offre taxée",
+     "formule": "10+0.4*x+t",
+     "couleur": "green"
+    }
+   ],
+   "points": [
+    {
+     "x": "a-10-t",
+     "y": "a-0.6*(a-10-t)",
+     "nom": "Équilibre"
+    }
+   ],
+   "lecture": [
+    {
+     "nom": "Quantité échangée",
+     "formule": "a-10-t"
+    },
+    {
+     "nom": "Prix payé par l'acheteur",
+     "formule": "a-0.6*(a-10-t)",
+     "unite": "€"
+    },
+    {
+     "nom": "Prix reçu par le vendeur",
+     "formule": "a-0.6*(a-10-t)-t",
+     "unite": "€"
+    },
+    {
+     "nom": "Recette de la taxe",
+     "formule": "t*(a-10-t)",
+     "unite": "€"
+    },
+    {
+     "nom": "Perte de surplus collectif",
+     "formule": "t*t/2",
+     "unite": "€"
+    }
+   ],
+   "hypotheses": "concurrence parfaite, offre et demande linéaires, taxe versée par le vendeur."
+  },
+  {
+   "type": "courbes",
+   "titre": "Le modèle IS-LM",
+   "consigne": "Relance budgétaire, puis relance monétaire : comparer l'effet sur le revenu et sur le taux d'intérêt.",
+   "x": {
+    "nom": "Revenu national Y (milliards d'euros)",
+    "min": 600,
+    "max": 1800
+   },
+   "y": {
+    "nom": "Taux d'intérêt i (%)",
+    "min": 0,
+    "max": 12
+   },
+   "parametres": [
+    {
+     "id": "g",
+     "nom": "Dépenses publiques G",
+     "min": 120,
+     "max": 300,
+     "pas": 10,
+     "valeur": 200,
+     "unite": "Md€"
+    },
+    {
+     "id": "m",
+     "nom": "Offre de monnaie M/P",
+     "min": 400,
+     "max": 600,
+     "pas": 10,
+     "valeur": 500,
+     "unite": "Md€"
+    }
+   ],
+   "courbes": [
+    {
+     "nom": "IS",
+     "formule": "(200+g-0.25*x)/20",
+     "couleur": "accent"
+    },
+    {
+     "nom": "LM",
+     "formule": "(0.5*x-m)/40",
+     "couleur": "bq-petrole"
+    }
+   ],
+   "points": [
+    {
+     "x": "400+2*g+m",
+     "y": "(200+g-0.5*m)/40",
+     "nom": "Équilibre"
+    }
+   ],
+   "lecture": [
+    {
+     "nom": "Revenu d'équilibre",
+     "formule": "400+2*g+m",
+     "unite": "Md€"
+    },
+    {
+     "nom": "Taux d'intérêt",
+     "formule": "(200+g-0.5*m)/40",
+     "unite": "%"
+    },
+    {
+     "nom": "Effet de 10 Md€ de dépenses en plus : 20 Md€ de revenu, contre 40 à taux d'intérêt constant (éviction de moitié)"
+    }
+   ],
+   "hypotheses": "prix fixes, économie fermée, propension à consommer 0,75, investissement décroissant avec le taux d'intérêt."
+  },
+  {
+   "type": "courbes",
+   "titre": "La dynamique de la dette publique",
+   "consigne": "Placer le taux d'intérêt au-dessus, puis au-dessous de la croissance.",
+   "x": {
+    "nom": "Années",
+    "min": 0,
+    "max": 30
+   },
+   "y": {
+    "nom": "Dette publique (% du PIB)",
+    "min": 0,
+    "max": 250
+   },
+   "parametres": [
+    {
+     "id": "d0",
+     "nom": "Dette initiale",
+     "min": 20,
+     "max": 150,
+     "pas": 5,
+     "valeur": 110,
+     "unite": "% du PIB"
+    },
+    {
+     "id": "r",
+     "nom": "Taux d'intérêt apparent",
+     "min": 0,
+     "max": 6,
+     "pas": 0.5,
+     "valeur": 3,
+     "unite": "%"
+    },
+    {
+     "id": "g",
+     "nom": "Croissance nominale",
+     "min": 0,
+     "max": 6,
+     "pas": 0.5,
+     "valeur": 2,
+     "unite": "%"
+    },
+    {
+     "id": "s",
+     "nom": "Solde primaire",
+     "min": -5,
+     "max": 5,
+     "pas": 0.5,
+     "valeur": -2,
+     "unite": "% du PIB"
+    }
+   ],
+   "courbes": [
+    {
+     "nom": "Dette",
+     "formule": "pow((1+r/100)/(1+g/100),x)*d0-s*(abs(r-g)<0.000001?x:(pow((1+r/100)/(1+g/100),x)-1)/((1+r/100)/(1+g/100)-1))",
+     "couleur": "bq-rouge"
+    },
+    {
+     "nom": "Dette initiale",
+     "formule": "d0",
+     "couleur": "muted",
+     "pointille": true
+    }
+   ],
+   "lecture": [
+    {
+     "nom": "Solde primaire qui stabilise la dette",
+     "formule": "(r-g)/(100+g)*d0",
+     "unite": "% du PIB"
+    }
+   ],
+   "hypotheses": "taux d'intérêt, croissance et solde primaire constants ; d(t+1) = d(t)·(1+r)/(1+g) − s."
+  }
+ ]
+}

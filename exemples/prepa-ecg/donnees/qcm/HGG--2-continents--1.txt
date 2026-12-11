@@ -1,0 +1,61 @@
+titre: Continents et puissances
+groupe: Programme de 2e année
+Q: L'élargissement de l'Union européenne de 2004 a concerné :
++ dix pays
+- deux pays
+- six pays
+- douze pays
+C: Huit pays d'Europe centrale et orientale, Chypre et Malte ; la Bulgarie et la Roumanie entrent en 2007.
+N: h311
+Q: L'accord qui a remplacé l'ALENA en 2020 lie :
++ les États-Unis, le Mexique et le Canada
+- les États-Unis et le Canada seulement
+- les pays du Mercosur
+- l'ensemble du continent américain
+C: C'est l'ACEUM (USMCA en anglais).
+N: h411
+E: ecricome-2026-hgg
+Q: Lequel de ces pays n'a pas rejoint les BRICS en 2024 ?
++ le Mexique
+- l'Égypte
+- l'Éthiopie
+- l'Iran
+C: L'élargissement a porté sur l'Égypte, les Émirats arabes unis, l'Éthiopie et l'Iran.
+N: h413 h322
+Q: L'ASEAN a été fondée :
++ en 1967, par cinq pays d'Asie du Sud-Est
+- en 1955, à Bandung
+- en 1989, autour du Japon
+- en 2001, par la Chine et la Russie
+C: Indonésie, Malaisie, Philippines, Singapour, Thaïlande. L'organisation de 2001 est celle de Shanghai.
+N: h421
+Q: La zone de libre-échange continentale africaine (ZLECAf) :
++ est entrée en vigueur en 2019
+- réunit les seuls pays francophones
+- dispose d'une monnaie unique
+- a été créée par la Banque mondiale
+C: Les échanges ont commencé en 2021 ; son secrétariat est à Accra.
+N: h322
+E: ecricome-2024-hgg
+Q: Le détroit de Bab el-Mandeb relie :
++ la mer Rouge et le golfe d'Aden
+- le golfe Persique et le golfe d'Oman
+- la Méditerranée et la mer Rouge
+- l'océan Indien et la mer de Chine
+C: Les autres réponses désignent Ormuz, le canal de Suez et Malacca.
+N: h323
+Q: La doctrine Monroe (1823) :
++ refuse toute intervention européenne en Amérique
+- fonde l'Organisation des États américains
+- justifie l'entrée en guerre de 1917
+- prône le libre-échange avec l'Asie
+C: Le corollaire Roosevelt (1904) en fait ensuite une justification de l'intervention des États-Unis eux-mêmes.
+N: h411
+Q: Le Quad réunit :
++ les États-Unis, le Japon, l'Australie et l'Inde
+- les États-Unis, le Royaume-Uni, la France et l'Australie
+- la Chine, la Russie, l'Inde et l'Iran
+- les quatre dragons asiatiques
+C: L'Inde y participe sans renoncer à l'Organisation de coopération de Shanghai : elle multiplie les partenaires.
+N: h421 h423
+E: ecricome-2023-hgg

@@ -1,0 +1,22 @@
+{
+ "officiel": {
+  "url": "https://bulletin-officiel-dsfr.education.gouv.fr/sites/default/files/2026-09/ensup768_mep_ok.pdf#page=1",
+  "titre": "Programme des concours de l'École normale supérieure, session 2027 (BO n° 37 du 1er octobre 2026)"
+ },
+ "chapitres": [
+  {
+   "id": "khlcac1",
+   "num": "1",
+   "titre": "Langue et culture anciennes : L'ailleurs (2027)",
+   "notions": [],
+   "mots": "ailleurs voyage étranger barbare Ulysse Odyssée géographie ethnographie Hérodote Strabon merveilles exil utopie"
+  },
+  {
+   "id": "khlcac2",
+   "num": "2",
+   "titre": "Langue et culture anciennes : Connaître et transmettre (2028)",
+   "notions": [],
+   "mots": "connaissance transmission école bibliothèque savoir maître disciple éducation encyclopédie Pline"
+  }
+ ]
+}

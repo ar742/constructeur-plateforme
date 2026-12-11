@@ -1,0 +1,55 @@
+{
+ "chapitres": [
+  {
+   "id": "droitcstc1",
+   "num": "I",
+   "titre": "Théorie générale de l'État",
+   "notions": [
+    {
+     "id": "droitcstc1n1",
+     "titre": "État, souveraineté et formes de l'État",
+     "mots": "État fédéral unitaire nation peuple territoire souveraineté décentralisation"
+    },
+    {
+     "id": "droitcstc1n2",
+     "titre": "Constitution et contrôle de constitutionnalité",
+     "mots": "constitution pouvoir constituant révision hiérarchie contrôle de constitutionnalité QPC"
+    },
+    {
+     "id": "droitcstc1n3",
+     "titre": "Séparation des pouvoirs et régimes politiques",
+     "mots": "parlementaire présidentiel démocratie suffrage élection représentation scrutin"
+    }
+   ]
+  },
+  {
+   "id": "droitcstc2",
+   "num": "II",
+   "titre": "Histoire constitutionnelle et régimes étrangers",
+   "notions": [],
+   "mots": "Révolution 1791 1793 1875 IIIe IVe République Royaume-Uni États-Unis Allemagne régime"
+  },
+  {
+   "id": "droitcstc3",
+   "num": "III",
+   "titre": "Ve République",
+   "notions": [
+    {
+     "id": "droitcstc3n1",
+     "titre": "Président de la République et Gouvernement",
+     "mots": "président premier ministre gouvernement dissolution article 16 cohabitation motion censure"
+    },
+    {
+     "id": "droitcstc3n2",
+     "titre": "Parlement et procédure législative",
+     "mots": "Assemblée nationale Sénat loi amendement commission article 49 député sénateur"
+    },
+    {
+     "id": "droitcstc3n3",
+     "titre": "Conseil constitutionnel",
+     "mots": "saisine décision QPC bloc de constitutionnalité membres"
+    }
+   ]
+  }
+ ]
+}

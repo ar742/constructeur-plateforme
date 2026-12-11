@@ -1,0 +1,37 @@
+{
+ "officiel": {
+  "url": "https://www.ut-capitole.fr/medias/fichier/arrete-du-17-octobre-2016-fixant-le-programme-et-les-modalites-de-l-examen-d-acces-au-centre-regional-de-formation-professionnelle-d-avocats_1664877373795-pdf#page=6",
+  "titre": "Arrêté du 17 octobre 2016 modifié, annexe"
+ },
+ "chapitres": [
+  {
+   "id": "crfpaprac1",
+   "num": "I",
+   "titre": "Procédure administrative contentieuse",
+   "notions": [
+    {
+     "id": "crfpaprac1n1",
+     "titre": "Compétence et recours",
+     "mots": "recours excès de pouvoir plein contentieux recevabilité intérêt à agir délai compétence juridiction dualité"
+    },
+    {
+     "id": "crfpaprac1n2",
+     "titre": "Référés",
+     "mots": "référé suspension liberté mesures utiles provision juge urgence"
+    },
+    {
+     "id": "crfpaprac1n3",
+     "titre": "Jugement et voies de recours",
+     "mots": "jugement appel cassation Conseil État instruction injonction exécution chose jugée"
+    }
+   ]
+  },
+  {
+   "id": "crfpaprac2",
+   "num": "II",
+   "titre": "Modes amiables de résolution des différends administratifs",
+   "notions": [],
+   "mots": "médiation transaction recours administratif préalable"
+  }
+ ]
+}

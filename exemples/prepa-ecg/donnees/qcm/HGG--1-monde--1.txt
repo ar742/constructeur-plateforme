@@ -1,0 +1,63 @@
+titre: Le monde depuis 1913
+groupe: Programme de 1re année
+Q: Le système de Bretton Woods (1944) reposait sur :
++ des changes fixes mais ajustables et un dollar convertible en or
+- des changes flottants
+- l'étalon-or pour toutes les monnaies
+- une monnaie mondiale gérée par le FMI
+C: Trente-cinq dollars l'once, pour les banques centrales. La monnaie mondiale (le bancor) était la proposition de Keynes, écartée.
+N: h133
+Q: La conférence de Bandung (1955) réunit :
++ des pays d'Asie et d'Afrique
+- les pays d'Amérique latine
+- les deux Grands et leurs alliés
+- les pays exportateurs de pétrole
+C: Vingt-neuf pays condamnent le colonialisme. Le mouvement des non-alignés naît plus tard, à Belgrade, en 1961.
+N: h113
+E: ecricome-2026-hgg
+Q: L'Organisation mondiale du commerce :
++ succède au GATT en 1995
+- est créée en 1947
+- dépend du Conseil de sécurité de l'ONU
+- réunit les seuls pays du G20
+C: Le GATT de 1947 était un accord ; l'OMC est une organisation, dotée d'un organe de règlement des différends.
+N: h123 h211
+Q: La notion de *soft power* est due à :
++ Joseph Nye
+- Samuel Huntington
+- Halford Mackinder
+- Yves Lacoste
+C: Elle désigne la capacité d'obtenir par l'attrait plutôt que par la contrainte ; Nye la formule en 1990.
+N: h111
+E: bce-2023-hgg-essec
+Q: Dans sa zone économique exclusive, un État côtier dispose :
++ de droits souverains sur les ressources, jusqu'à 200 milles marins
+- de la pleine souveraineté, jusqu'à 12 milles marins
+- du droit d'interdire toute navigation étrangère
+- d'un droit de pêche partagé avec ses voisins
+C: Convention de Montego Bay, 1982. La souveraineté entière ne vaut que dans la mer territoriale (12 milles) ; la navigation reste libre dans la zone.
+N: h213 h233
+Q: L'accord de Paris (2015) vise à contenir le réchauffement :
++ nettement en dessous de 2 °C par rapport à l'ère préindustrielle
+- à son niveau de 1990
+- en dessous de 3 °C en 2100
+- sans objectif chiffré
+C: Avec l'effort de ne pas dépasser 1,5 °C ; chaque État fixe sa propre contribution, sans sanction.
+N: h223
+E: bce-2024-hgg-escp
+Q: Le domaine maritime de la France :
++ est le deuxième du monde, à plus de 90 % outre-mer
+- est le premier du monde
+- se trouve surtout en Méditerranée
+- couvre un million de kilomètres carrés
+C: Près de onze millions de kilomètres carrés, dont la plus grande part dans le Pacifique.
+N: h233
+E: bce-2023-hgg-essec
+Q: À l'ESSEC, les documents joints au sujet de géopolitique :
++ aident à réfléchir, sans commentaire exigé
+- doivent être commentés un par un
+- ne doivent jamais être cités
+- remplacent le cours
+C: L'énoncé de 2026 le précise. À Ecricome, au contraire, des questions notées sur 6 portent sur la carte ou les statistiques.
+N: h122
+E: bce-2026-hgg-essec ecricome-2026-hgg

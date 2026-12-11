@@ -1,0 +1,32 @@
+{
+ "chapitres": [
+  {
+   "id": "droitfinc1",
+   "num": "I",
+   "titre": "Budget de l'État et lois de finances",
+   "notions": [],
+   "mots": "LOLF loi de finances budget annualité universalité crédit programme déficit dette"
+  },
+  {
+   "id": "droitfinc2",
+   "num": "II",
+   "titre": "Comptabilité publique et contrôle",
+   "notions": [],
+   "mots": "comptable ordonnateur Cour des comptes contrôle gestionnaire responsabilité"
+  },
+  {
+   "id": "droitfinc3",
+   "num": "III",
+   "titre": "Finances locales",
+   "notions": [],
+   "mots": "collectivité commune impôt local dotation budget chambre régionale"
+  },
+  {
+   "id": "droitfinc4",
+   "num": "IV",
+   "titre": "Finances sociales et cadre européen",
+   "notions": [],
+   "mots": "LFSS sécurité sociale Maastricht pacte stabilité déficit cotisation"
+  }
+ ]
+}

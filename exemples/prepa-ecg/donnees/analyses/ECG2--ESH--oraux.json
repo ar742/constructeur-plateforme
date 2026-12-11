@@ -1,0 +1,25 @@
+{
+ "texte": "Rapports de l'oral de HEC, 2023 à 2025 : trente minutes de préparation, dix minutes d'exposé, cinq minutes de questions, puis cinq minutes sur une question non préparée. Moyenne de 11,70 en 2025 ; de 84 à 97 sujets publiés chaque année.",
+ "conseils": [
+  {
+   "titre": "Deux parties suffisent",
+   "texte": "L'exposé de dix minutes n'est pas une dissertation de quatre heures.",
+   "epreuves": [
+    "hec-2025-oral-esh"
+   ]
+  },
+  {
+   "titre": "Réfléchir au libellé avant de chercher dans son cours",
+   "texte": "Les exposés assemblés à partir de fiches sont souvent en marge du sujet.",
+   "epreuves": [
+    "hec-2025-oral-esh",
+    "hec-2024-oral-esh"
+   ]
+  }
+ ],
+ "erreurs": [
+  "Dix auteurs cités sans en expliquer un.",
+  "Budget, fiscalité et protection sociale mal connus.",
+  "Ordres de grandeur approximatifs."
+ ]
+}

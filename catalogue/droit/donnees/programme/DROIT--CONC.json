@@ -1,0 +1,45 @@
+{
+ "chapitres": [
+  {
+   "id": "droitconcc1",
+   "num": "I",
+   "titre": "Droit de la concurrence",
+   "notions": [
+    {
+     "id": "droitconcc1n1",
+     "titre": "Ententes et abus de position dominante",
+     "mots": "entente abus position dominante concentration Autorité de la concurrence marché"
+    },
+    {
+     "id": "droitconcc1n2",
+     "titre": "Pratiques restrictives et concurrence déloyale",
+     "mots": "déloyale parasitisme déséquilibre significatif rupture brutale dénigrement"
+    }
+   ]
+  },
+  {
+   "id": "droitconcc2",
+   "num": "II",
+   "titre": "Droit de la consommation",
+   "notions": [
+    {
+     "id": "droitconcc2n1",
+     "titre": "Information et protection du consommateur",
+     "mots": "consommateur professionnel rétractation démarchage pratique commerciale trompeuse"
+    },
+    {
+     "id": "droitconcc2n2",
+     "titre": "Clauses abusives et crédit",
+     "mots": "clause abusive crédit consommation surendettement non-professionnel"
+    }
+   ]
+  },
+  {
+   "id": "droitconcc3",
+   "num": "III",
+   "titre": "Droit de la distribution",
+   "notions": [],
+   "mots": "franchise distributeur concession exclusive sélective agent commercial"
+  }
+ ]
+}

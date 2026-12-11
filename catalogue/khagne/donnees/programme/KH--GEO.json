@@ -1,0 +1,38 @@
+{
+ "officiel": {
+  "url": "https://bulletin-officiel-dsfr.education.gouv.fr/sites/default/files/2026-09/ensup768_mep_ok.pdf#page=3",
+  "titre": "Programme des concours de l'École normale supérieure, session 2027 (BO n° 37 du 1er octobre 2026)"
+ },
+ "chapitres": [
+  {
+   "id": "khgeoc1",
+   "num": "1",
+   "titre": "Les territoires d'Outre-mer français",
+   "notions": [
+    {
+     "id": "khgeoc1n1",
+     "titre": "Milieux, populations et sociétés",
+     "mots": "population démographie migration créole risque cyclone volcan littoral biodiversité"
+    },
+    {
+     "id": "khgeoc1n2",
+     "titre": "Économie, aménagement et inégalités",
+     "mots": "économie chômage tourisme vie chère aménagement inégalités pêche nickel banane"
+    },
+    {
+     "id": "khgeoc1n3",
+     "titre": "Statuts, intégration régionale et géopolitique",
+     "mots": "statut départementalisation indépendance ZEE frontière Caraïbe océan Indien Pacifique"
+    }
+   ],
+   "mots": "outre-mer ultramarin Guadeloupe Martinique Guyane Réunion Mayotte Nouvelle-Calédonie Polynésie DROM COM"
+  },
+  {
+   "id": "khgeoc2",
+   "num": "2",
+   "titre": "La France métropolitaine et les cinq départements-régions d'Outre-mer",
+   "notions": [],
+   "mots": "métropole région aménagement ville rural périurbain commentaire carte topographique territoire"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "nom": "Prépas commerciales — ECG et ECT",
+ "textes": {
+  "accueil_titre": "Concours des écoles de commerce",
+  "p1_chapeau": "Cours, articles et vidéos par notion du programme"
+ },
+ "filieres": [
+  {
+   "id": "ECG1",
+   "nom": "ECG, 1re année",
+   "court": "ECG 1"
+  },
+  {
+   "id": "ECG2",
+   "nom": "ECG, 2e année",
+   "court": "ECG 2",
+   "inclut": [
+    "ECG1"
+   ]
+  },
+  {
+   "id": "ECT",
+   "nom": "ECT (voie technologique)",
+   "court": "ECT"
+  }
+ ],
+ "filiere_annales": "ECG2",
+ "domaines": [
+  {
+   "id": "MATHS",
+   "nom": "Mathématiques et informatique",
+   "moyen": "Mathématiques",
+   "court": "Maths",
+   "icone": "hexagone"
+  },
+  {
+   "id": "ESH",
+   "nom": "Économie, sociologie et histoire",
+   "moyen": "ESH",
+   "court": "ESH",
+   "icone": "courbe",
+   "filieres": [
+    "ECG1",
+    "ECG2"
+   ]
+  },
+  {
+   "id": "HGG",
+   "nom": "Histoire, géographie et géopolitique",
+   "moyen": "Géopolitique",
+   "court": "HGG",
+   "icone": "globe",
+   "filieres": [
+    "ECG1",
+    "ECG2"
+   ]
+  },
+  {
+   "id": "CG",
+   "nom": "Culture générale : lettres et philosophie",
+   "moyen": "Culture générale",
+   "court": "Culture G",
+   "icone": "livre"
+  },
+  {
+   "id": "LV",
+   "nom": "Langues vivantes",
+   "moyen": "Langues",
+   "court": "Langues",
+   "icone": "bulle"
+  },
+  {
+   "id": "ED",
+   "nom": "Économie et droit (ECT)",
+   "moyen": "Économie et droit",
+   "court": "Éco-droit",
+   "icone": "balance",
+   "filieres": [
+    "ECT"
+   ]
+  },
+  {
+   "id": "MSG",
+   "nom": "Management et sciences de gestion (ECT)",
+   "moyen": "Management",
+   "court": "Management",
+   "icone": "arbre",
+   "filieres": [
+    "ECT"
+   ]
+  }
+ ],
+ "banques": [
+  {
+   "id": "BCE",
+   "nom": "BCE",
+   "couleur": "bleu",
+   "site": "https://www.concours-bce.com/",
+   "officiel": true
+  },
+  {
+   "id": "ECRICOME",
+   "nom": "Ecricome",
+   "couleur": "orange",
+   "site": "https://www.ecricome.org/",
+   "officiel": true
+  }
+ ],
+ "types_ressources": [
+  {
+   "id": "cours",
+   "nom": "Cours",
+   "couleur": "accent"
+  },
+  {
+   "id": "fiches",
+   "nom": "Fiches",
+   "couleur": "green"
+  },
+  {
+   "id": "exo",
+   "nom": "Exercices et devoirs",
+   "court": "Exercices",
+   "couleur": "gold"
+  },
+  {
+   "id": "articles",
+   "nom": "Articles et dossiers",
+   "court": "Articles",
+   "couleur": "petrole"
+  },
+  {
+   "id": "videos",
+   "nom": "Vidéos",
+   "couleur": "violet"
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-11-2-2021/30/1/spe788_annexe_1374301.pdf#page=2",
+  "titre": "Programme officiel ECT (BO spécial n° 1 du 11 février 2021) — mathématiques"
+ },
+ "chapitres": [
+  {
+   "id": "m101",
+   "num": "1",
+   "titre": "Raisonnement, ensembles et applications",
+   "notions": [
+    {
+     "id": "m101n1",
+     "titre": "Logique et raisonnement"
+    },
+    {
+     "id": "m101n2",
+     "titre": "Récurrence, sommes et produits"
+    },
+    {
+     "id": "m101n3",
+     "titre": "Ensembles et applications"
+    }
+   ],
+   "mots": "quantificateur implication contraposée absurde réunion intersection injective surjective bijective somme double"
+  },
+  {
+   "id": "m102",
+   "num": "2",
+   "titre": "Matrices et systèmes linéaires",
+   "notions": [
+    {
+     "id": "m102n1",
+     "titre": "Calcul matriciel"
+    },
+    {
+     "id": "m102n2",
+     "titre": "Systèmes linéaires, pivot de Gauss"
+    },
+    {
+     "id": "m102n3",
+     "titre": "Matrices inversibles"
+    }
+   ],
+   "mots": "matrice carrée inverse puissance transposée pivot triangulaire"
+  },
+  {
+   "id": "m103",
+   "num": "3",
+   "titre": "Suites de nombres réels",
+   "notions": [
+    {
+     "id": "m103n1",
+     "titre": "Suites usuelles"
+    },
+    {
+     "id": "m103n2",
+     "titre": "Convergence, théorèmes fondamentaux"
+    },
+    {
+     "id": "m103n3",
+     "titre": "Suites récurrentes"
+    }
+   ],
+   "mots": "arithmétique géométrique arithmético-géométrique monotone bornée limite adjacentes borne supérieure convergence"
+  },
+  {
+   "id": "m104",
+   "num": "4",
+   "titre": "Limites et continuité des fonctions",
+   "notions": [
+    {
+     "id": "m104n1",
+     "titre": "Fonctions usuelles"
+    },
+    {
+     "id": "m104n2",
+     "titre": "Limites"
+    },
+    {
+     "id": "m104n3",
+     "titre": "Continuité, valeurs intermédiaires"
+    }
+   ],
+   "mots": "logarithme exponentielle valeur absolue partie entière bijection asymptote fonction d'une variable réelle étude globale"
+  },
+  {
+   "id": "m105",
+   "num": "5",
+   "titre": "Dérivation et convexité",
+   "notions": [
+    {
+     "id": "m105n1",
+     "titre": "Dérivation"
+    },
+    {
+     "id": "m105n2",
+     "titre": "Accroissements finis"
+    },
+    {
+     "id": "m105n3",
+     "titre": "Fonctions convexes, extremums"
+    }
+   ],
+   "mots": "dérivée tangente rolle inégalité concave point d'inflexion variations"
+  },
+  {
+   "id": "m106",
+   "num": "6",
+   "titre": "Intégration sur un segment",
+   "notions": [
+    {
+     "id": "m106n1",
+     "titre": "Intégrale et primitives"
+    },
+    {
+     "id": "m106n2",
+     "titre": "Intégration par parties, changement de variable"
+    }
+   ],
+   "mots": "intégrale primitive aire riemann"
+  },
+  {
+   "id": "m107",
+   "num": "7",
+   "titre": "Séries numériques",
+   "notions": [
+    {
+     "id": "m107n1",
+     "titre": "Convergence des séries"
+    },
+    {
+     "id": "m107n2",
+     "titre": "Séries usuelles"
+    }
+   ],
+   "mots": "série géométrique exponentielle riemann somme partielle convergence absolue télescopage"
+  },
+  {
+   "id": "m110",
+   "num": "10",
+   "titre": "Probabilités et dénombrement",
+   "notions": [
+    {
+     "id": "m110n1",
+     "titre": "Dénombrement, coefficients binomiaux"
+    },
+    {
+     "id": "m110n2",
+     "titre": "Événements et probabilités"
+    },
+    {
+     "id": "m110n3",
+     "titre": "Probabilités conditionnelles, indépendance"
+    }
+   ],
+   "mots": "événement probabilité conditionnelle bayes indépendance dénombrement binôme combinaison arrangement espace probabilisé tribu"
+  },
+  {
+   "id": "m111",
+   "num": "11",
+   "titre": "Variables aléatoires discrètes",
+   "notions": [
+    {
+     "id": "m111n1",
+     "titre": "Loi, espérance, variance"
+    },
+    {
+     "id": "m111n2",
+     "titre": "Lois usuelles"
+    }
+   ],
+   "mots": "variable aléatoire espérance variance bernoulli binomiale géométrique poisson uniforme fonction de répartition"
+  },
+  {
+   "id": "m112",
+   "num": "12",
+   "titre": "Informatique : Python",
+   "notions": [
+    {
+     "id": "m112n1",
+     "titre": "Programmation en Python"
+    },
+    {
+     "id": "m112n2",
+     "titre": "Simulation de phénomènes aléatoires"
+    }
+   ],
+   "mots": "python algorithme numpy scilab boucle fonction simulation liste programme script"
+  },
+  {
+   "id": "m119",
+   "num": "19",
+   "titre": "Statistiques à une variable",
+   "notions": [
+    {
+     "id": "m119n1",
+     "titre": "Indicateurs de position et de dispersion"
+    }
+   ],
+   "mots": "statistique univariée moyenne médiane quartile écart-type histogramme"
+  },
+  {
+   "id": "m201",
+   "num": "1",
+   "titre": "Réduction des endomorphismes et des matrices",
+   "notions": [
+    {
+     "id": "m201n1",
+     "titre": "Valeurs propres, vecteurs propres"
+    },
+    {
+     "id": "m201n2",
+     "titre": "Diagonalisation"
+    }
+   ],
+   "mots": "valeur propre vecteur propre sous-espace propre diagonalisable polynôme annulateur spectre réduction diagonalisation"
+  },
+  {
+   "id": "m203",
+   "num": "3",
+   "titre": "Variables aléatoires à densité",
+   "notions": [
+    {
+     "id": "m203n1",
+     "titre": "Densité et fonction de répartition"
+    },
+    {
+     "id": "m203n2",
+     "titre": "Lois usuelles à densité"
+    }
+   ],
+   "mots": "densité fonction de répartition normale exponentielle uniforme gamma transfert loi continue"
+  },
+  {
+   "id": "m204",
+   "num": "4",
+   "titre": "Convergences et approximations",
+   "notions": [
+    {
+     "id": "m204n1",
+     "titre": "Markov, Bienaymé-Tchebychev"
+    },
+    {
+     "id": "m204n2",
+     "titre": "Théorème limite central"
+    }
+   ],
+   "mots": "convergence en loi en probabilité théorème central limite loi faible slutsky approximation"
+  },
+  {
+   "id": "m205",
+   "num": "5",
+   "titre": "Estimation",
+   "notions": [
+    {
+     "id": "m205n1",
+     "titre": "Estimation ponctuelle"
+    },
+    {
+     "id": "m205n2",
+     "titre": "Intervalles de confiance"
+    }
+   ],
+   "mots": "estimateur biais risque quadratique intervalle de confiance échantillon maximum de vraisemblance"
+  },
+  {
+   "id": "m212",
+   "num": "12",
+   "titre": "Statistiques à deux variables",
+   "notions": [
+    {
+     "id": "m212n1",
+     "titre": "Ajustement affine, corrélation"
+    }
+   ],
+   "mots": "statistique bivariée nuage de points régression droite de régression covariance empirique corrélation"
+  }
+ ]
+}

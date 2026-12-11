@@ -1,0 +1,71 @@
+{
+ "officiel": {
+  "url": "https://bulletin-officiel-dsfr.education.gouv.fr/sites/default/files/2026-09/ensup768_mep_ok.pdf#page=1",
+  "titre": "Programme des concours de l'École normale supérieure, session 2027 (BO n° 37 du 1er octobre 2026)"
+ },
+ "chapitres": [
+  {
+   "id": "khphic1",
+   "num": "1",
+   "titre": "La politique, le droit",
+   "partie": "Programme de l'écrit",
+   "notions": [
+    {
+     "id": "khphic1n1",
+     "titre": "L'État et la souveraineté",
+     "mots": "État souveraineté pouvoir autorité contrat social Hobbes Rousseau Léviathan obéissance violence"
+    },
+    {
+     "id": "khphic1n2",
+     "titre": "Le droit et la justice",
+     "mots": "droit justice loi naturel positif égalité équité Rawls Kelsen châtiment"
+    },
+    {
+     "id": "khphic1n3",
+     "titre": "La démocratie et la citoyenneté",
+     "mots": "démocratie citoyen république peuple liberté représentation Tocqueville Arendt opinion"
+    }
+   ]
+  },
+  {
+   "id": "khphic2",
+   "num": "2",
+   "titre": "La métaphysique",
+   "partie": "Programme de l'oral",
+   "notions": [],
+   "mots": "être substance Dieu cause temps existence monde âme essence ontologie Aristote Descartes Leibniz"
+  },
+  {
+   "id": "khphic3",
+   "num": "3",
+   "titre": "La science",
+   "partie": "Programme de l'oral",
+   "notions": [],
+   "mots": "science connaissance vérité théorie expérience méthode épistémologie Bachelard Popper démonstration"
+  },
+  {
+   "id": "khphic4",
+   "num": "4",
+   "titre": "La morale",
+   "partie": "Programme de l'oral",
+   "notions": [],
+   "mots": "morale devoir bonheur vertu volonté liberté Kant bien mal responsabilité éthique"
+  },
+  {
+   "id": "khphic5",
+   "num": "5",
+   "titre": "Les sciences humaines : homme, langage, société",
+   "partie": "Programme de l'oral",
+   "notions": [],
+   "mots": "langage homme société anthropologie inconscient psychologie sociologie histoire culture Lévi-Strauss"
+  },
+  {
+   "id": "khphic6",
+   "num": "6",
+   "titre": "L'art, la technique",
+   "partie": "Programme de l'oral",
+   "notions": [],
+   "mots": "art technique beau esthétique oeuvre travail machine artiste jugement goût"
+  }
+ ]
+}
