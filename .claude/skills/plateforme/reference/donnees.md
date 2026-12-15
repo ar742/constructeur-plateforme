@@ -7,7 +7,7 @@ Tout est dans `projets/<nom>/donnees/`, y compris les sous-dossiers `programme/`
 ```json
 {
  "nom": "Prépa ECG", "adresse": "", "editeur": "", "annee": "2026-2027", "polices": "google",
- "textes": {"accueil_titre": "…", "accueil_texte": "…", "p1_titre": "…", "p2_titre": "…", "filiere": "Filière", "domaine": "Domaine", "banque": "Banque"},
+ "textes": {"accueil_titre": "…", "accueil_texte": "…", "p1_titre": "…", "p2_titre": "…", "filiere": "Filière", "domaine": "Domaine", "banque": "Banque", "vue_ecrits": "Écrits", "sujets_de": "de concours"},
  "filiere_annales": "ECG2",
  "filieres": [{"id": "ECG1", "nom": "ECG, 1re année", "court": "ECG 1"}, {"id": "ECG2", "nom": "ECG, 2e année", "court": "ECG 2", "inclut": ["ECG1"]}],
  "domaines": [{"id": "ESH", "nom": "Économie, sociologie et histoire", "court": "ESH", "icone": "courbe"}],
@@ -17,9 +17,9 @@ Tout est dans `projets/<nom>/donnees/`, y compris les sous-dossiers `programme/`
 ```
 
 - `filieres` : les parcours ou années (« L1 », « CRFPA », « Agrégation externe »). `inclut` : la 2e année revoit la 1re. Une seule filière : le menu disparaît. `filiere_annales` : celle qu'affichent d'abord les annales.
-- `domaines` : les matières. `filieres` (facultatif) : les seules filières où la matière est enseignée, `["ECT"]`. `icone` : balance, courbe, globe, livre, colonne, bulle, plume, cloche, atome, hexagone, arbre, croix, tete, etoile (absente : livre).
+- `domaines` : les matières. `filieres` (facultatif) : les seules filières où la matière est enseignée, `["ECT"]`. `icone` : balance, courbe, globe, livre, colonne, bulle, plume, cloche, atome, hexagone, arbre, croix, tete, etoile, et pour les métiers toque, outil, ciseaux, fleur, ancre, maison, voiture, panier, eclair, goutte, route, flocon (absente : livre). Au-delà de huit matières dans une filière, le menu passe en grille.
 - `couleur` d'une banque : vert, bleu, rouge, violet, orange, rose, olive, petrole, brun, ardoise, encre, gris. Types de ressources : accent, green, bleu, petrole, violet, gold, rouge.
-- Mots adaptés au domaine : « Concours », « Barreau », « Parcours »… par `textes`.
+- Mots adaptés au domaine par `textes` : `filiere`, `domaine`, `banque` (« Parcours », « Métier », « Origine »…), `vue_ecrits` (« Épreuves » au lieu d'« Écrits »), `sujets_de` (« d'examen » au lieu de « de concours »), `concordances` (comment les épreuves ont été rattachées aux chapitres ; par défaut, le moteur l'écrit selon que le rattachement est automatique ou non).
 - `polices` : `google` ou `systeme` (rien n'est chargé ailleurs).
 
 ## `programme/<filiere>--<domaine>.json`
@@ -42,6 +42,10 @@ Champ facultatif `"mots"` d'un chapitre : mots clés qui aident le tri sans Clau
 | `concordances.tsv` | chapitre, epreuve, theme | chapitre ou notion ; `theme` : trois à six mots |
 | `calendrier.tsv` | banque, evenement, debut, fin, url, note | dates AAAA-MM-JJ, officielles seulement |
 | `ecartes.tsv` | url, raison | adresses qui ne doivent jamais revenir |
+
+## Un exemple ou un catalogue
+
+`exemples/<id>/catalogue.json` (ou `catalogue/<id>/`) le rend reconnaissable par l'état des lieux : `nom`, `note`, `reconnaitre` (mots qui le désignent, séparés par une espace, tirets dans les expressions), et `communs` (facultatif : `id` des matières communes à toutes les spécialités). Avec `communs`, nommer une spécialité (« CAP boulanger ») ne garde qu'elle et les matières communes, avec leurs liens, épreuves, QCM et calendrier.
 
 ## Textes et outils
 

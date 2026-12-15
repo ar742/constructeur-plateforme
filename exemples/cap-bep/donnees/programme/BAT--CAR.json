@@ -1,0 +1,82 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_Carreleur_Mosaiste.html",
+  "titre": "Référentiel du CAP Carreleur mosaïste"
+ },
+ "chapitres": [
+  {
+   "id": "car1",
+   "num": "EP1",
+   "titre": "Étude et préparation d'une intervention",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "car11",
+     "titre": "Lire les documents techniques",
+     "mots": "plan, descriptif, coupe, DTU"
+    },
+    {
+     "id": "car12",
+     "titre": "Choisir matériaux et matériels",
+     "mots": "colle, classement UPEC, carreau"
+    },
+    {
+     "id": "car13",
+     "titre": "Quantifier et répartir",
+     "mots": "calepinage, métré, chute, joint"
+    },
+    {
+     "id": "car14",
+     "titre": "Organiser son intervention",
+     "mots": "mode opératoire, déchet, sécurité"
+    }
+   ]
+  },
+  {
+   "id": "car2",
+   "num": "EP2",
+   "titre": "Réalisation et contrôle d'un ouvrage courant",
+   "partie": "Coefficient 8",
+   "notions": [
+    {
+     "id": "car21",
+     "titre": "Préparer les supports",
+     "mots": "ragréage, primaire, étanchéité"
+    },
+    {
+     "id": "car22",
+     "titre": "Réaliser une chape",
+     "mots": "mortier, niveau, règle"
+    },
+    {
+     "id": "car23",
+     "titre": "Poser sols et murs",
+     "mots": "double encollage, coupe, joint"
+    },
+    {
+     "id": "car24",
+     "titre": "Contrôler et nettoyer",
+     "mots": "planéité, alignement, tolérance"
+    }
+   ]
+  },
+  {
+   "id": "car3",
+   "num": "EP3",
+   "titre": "Réalisation de travaux spécifiques",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "car31",
+     "titre": "Mosaïque",
+     "mots": "tesselle, décor, frise"
+    },
+    {
+     "id": "car32",
+     "titre": "Escaliers, douches, détails",
+     "mots": "siphon, nez de marche, plinthe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "titre": "Les mots des métiers",
+ "groupe": "Vocabulaire professionnel",
+ "ordre": 4,
+ "domaine": "FRA",
+ "description": "cuisine, bâtiment, automobile, coiffure, commerce",
+ "sections": [
+  {
+   "type": "association",
+   "titre": "Cuisine et alimentation",
+   "taille": 6,
+   "paires": [
+    [
+     "Blanchir",
+     "Passer un aliment à l'eau bouillante, peu de temps"
+    ],
+    [
+     "Réduire",
+     "Faire évaporer pour concentrer"
+    ],
+    [
+     "Monter au beurre",
+     "Lier une sauce en incorporant du beurre hors du feu"
+    ],
+    [
+     "Émincer",
+     "Couper en tranches fines"
+    ],
+    [
+     "Foncer",
+     "Garnir un moule de pâte"
+    ],
+    [
+     "Pétrir",
+     "Travailler la farine et l'eau pour former une pâte"
+    ],
+    [
+     "Pointage",
+     "Première fermentation de la pâte"
+    ],
+    [
+     "Façonner",
+     "Donner sa forme au pâton"
+    ],
+    [
+     "Parer une viande",
+     "Retirer nerfs et gras inutiles"
+    ],
+    [
+     "Habiller un poisson",
+     "Ébarber, écailler, vider, laver"
+    ]
+   ]
+  },
+  {
+   "type": "association",
+   "titre": "Bâtiment, métal, automobile",
+   "taille": 6,
+   "paires": [
+    [
+     "Chaînage",
+     "Ceinture de béton armé qui relie les murs"
+    ],
+    [
+     "Linteau",
+     "Poutre au-dessus d'une ouverture"
+    ],
+    [
+     "Faîtage",
+     "Ligne haute où se rejoignent deux versants"
+    ],
+    [
+     "Solin",
+     "Raccord étanche entre toiture et mur"
+    ],
+    [
+     "Calepinage",
+     "Plan de répartition des carreaux"
+    ],
+    [
+     "Tenon et mortaise",
+     "Assemblage de bois par emboîtement"
+    ],
+    [
+     "Cintrer",
+     "Courber un tube ou un profilé"
+    ],
+    [
+     "Apprêt",
+     "Couche posée avant la peinture de finition"
+    ],
+    [
+     "Étrier",
+     "Pièce qui pousse les plaquettes sur le disque"
+    ],
+    [
+     "Courroie de distribution",
+     "Synchronise vilebrequin et arbre à cames"
+    ]
+   ]
+  },
+  {
+   "type": "association",
+   "titre": "Services et commerce",
+   "taille": 6,
+   "paires": [
+    [
+     "Démarque inconnue",
+     "Écart de stock dû au vol ou aux erreurs"
+    ],
+    [
+     "Facing",
+     "Surface de rayon occupée par un produit"
+    ],
+    [
+     "Réassort",
+     "Remettre en rayon les articles vendus"
+    ],
+    [
+     "Bon de livraison",
+     "Document qui accompagne la marchandise reçue"
+    ],
+    [
+     "Cuticule",
+     "Petite peau à la base de l'ongle"
+    ],
+    [
+     "Diagnostic capillaire",
+     "Examen du cheveu et du cuir chevelu"
+    ],
+    [
+     "Bionettoyage",
+     "Nettoyage, rinçage et désinfection"
+    ],
+    [
+     "Motricité libre",
+     "Laisser l'enfant découvrir seul ses mouvements"
+    ],
+    [
+     "Transmission",
+     "Information donnée aux parents ou à l'équipe"
+    ],
+    [
+     "Piquage",
+     "Disposition des fleurs dans une mousse ou un support"
+    ]
+   ]
+  }
+ ]
+}

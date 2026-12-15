@@ -1,0 +1,128 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SP5-MEN-11-4-2019/09/9/spe624_annexe_1105099.pdf",
+  "titre": "Programme de français, CAP (2019)"
+ },
+ "chapitres": [
+  {
+   "id": "fra1",
+   "num": "1",
+   "titre": "Se dire, s'affirmer, s'émanciper",
+   "partie": "Perspectives d'étude",
+   "notions": [
+    {
+     "id": "fra11",
+     "titre": "Se raconter",
+     "mots": "autobiographie, récit de soi, journal"
+    },
+    {
+     "id": "fra12",
+     "titre": "Se présenter à l'oral et à l'écrit",
+     "mots": "portrait, point de vue, expression de soi"
+    },
+    {
+     "id": "fra13",
+     "titre": "Trouver sa place parmi les autres",
+     "mots": "identité, famille, adolescence, émancipation"
+    }
+   ]
+  },
+  {
+   "id": "fra2",
+   "num": "2",
+   "titre": "S'informer, informer, communiquer",
+   "partie": "Perspectives d'étude",
+   "notions": [
+    {
+     "id": "fra21",
+     "titre": "Lire la presse et l'information en ligne",
+     "mots": "article, source, média, vérification"
+    },
+    {
+     "id": "fra22",
+     "titre": "Distinguer information, opinion et publicité",
+     "mots": "argument, fait, rumeur"
+    },
+    {
+     "id": "fra23",
+     "titre": "Transmettre une information",
+     "mots": "compte rendu, message, exposé"
+    }
+   ]
+  },
+  {
+   "id": "fra3",
+   "num": "3",
+   "titre": "Rêver, imaginer, créer",
+   "partie": "Perspectives d'étude",
+   "notions": [
+    {
+     "id": "fra31",
+     "titre": "Lire des récits d'imagination",
+     "mots": "roman, conte, fantastique, science-fiction"
+    },
+    {
+     "id": "fra32",
+     "titre": "Poésie, chanson et théâtre",
+     "mots": "image, rythme, mise en scène"
+    },
+    {
+     "id": "fra33",
+     "titre": "Inventer et écrire",
+     "mots": "suite de texte, description, dialogue"
+    }
+   ]
+  },
+  {
+   "id": "fra4",
+   "num": "4",
+   "titre": "Dire, écrire, lire le métier",
+   "partie": "Perspectives d'étude",
+   "notions": [
+    {
+     "id": "fra41",
+     "titre": "Raconter le travail",
+     "mots": "témoignage, monde professionnel, roman du travail"
+    },
+    {
+     "id": "fra42",
+     "titre": "Les mots du métier",
+     "mots": "vocabulaire professionnel, consigne, notice"
+    },
+    {
+     "id": "fra43",
+     "titre": "Présenter son chef-d'œuvre",
+     "mots": "oral, démarche, réalisation"
+    }
+   ]
+  },
+  {
+   "id": "fra5",
+   "num": "5",
+   "titre": "L'épreuve écrite de français",
+   "partie": "Compétences évaluées",
+   "notions": [
+    {
+     "id": "fra51",
+     "titre": "Comprendre un texte littéraire",
+     "mots": "lecture, personnage, narrateur, intention"
+    },
+    {
+     "id": "fra52",
+     "titre": "Étude de la langue",
+     "mots": "grammaire, orthographe, conjugaison, vocabulaire"
+    },
+    {
+     "id": "fra53",
+     "titre": "Rédiger",
+     "mots": "expression écrite, brouillon, paragraphe, quinze lignes"
+    },
+    {
+     "id": "fra54",
+     "titre": "Lire à voix haute et parler",
+     "mots": "oral, entretien"
+    }
+   ]
+  }
+ ]
+}

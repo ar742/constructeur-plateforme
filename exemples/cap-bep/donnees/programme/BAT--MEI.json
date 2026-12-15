@@ -1,0 +1,79 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_MI.html",
+  "titre": "Référentiel du CAP Menuisier installateur"
+ },
+ "chapitres": [
+  {
+   "id": "mei1",
+   "num": "EP1",
+   "titre": "Préparation de la mise en œuvre sur chantier",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "mei11",
+     "titre": "Décoder les données de l'ouvrage",
+     "mots": "plan, coupe, descriptif"
+    },
+    {
+     "id": "mei12",
+     "titre": "Analyser les contraintes du chantier",
+     "mots": "support, relevé, tolérance"
+    },
+    {
+     "id": "mei13",
+     "titre": "Proposer des solutions de pose",
+     "mots": "fixation, calfeutrement, cloison"
+    },
+    {
+     "id": "mei14",
+     "titre": "Établir les quantitatifs",
+     "mots": "quantité, parquet, lambris, isolant"
+    },
+    {
+     "id": "mei15",
+     "titre": "Compléter un mode opératoire",
+     "mots": "phase, outillage, sécurité"
+    }
+   ]
+  },
+  {
+   "id": "mei2",
+   "num": "EP2",
+   "titre": "Mise en œuvre d'ouvrages sur chantier",
+   "partie": "Coefficient 12",
+   "notions": [
+    {
+     "id": "mei21",
+     "titre": "Organiser et sécuriser son espace",
+     "mots": "échafaudage, manutention, EPI"
+    },
+    {
+     "id": "mei22",
+     "titre": "Vérifier les supports, déposer",
+     "mots": "aplomb, réservation, dépose"
+    },
+    {
+     "id": "mei23",
+     "titre": "Poser menuiseries extérieures et fermetures",
+     "mots": "fenêtre, porte, volet, étanchéité"
+    },
+    {
+     "id": "mei24",
+     "titre": "Poser aménagements intérieurs",
+     "mots": "cloison, cuisine, placard, escalier"
+    },
+    {
+     "id": "mei25",
+     "titre": "Poser parquets, lambris, terrasses",
+     "mots": "parquet flottant, lambourde, plafond"
+    },
+    {
+     "id": "mei26",
+     "titre": "Maintenance des ouvrages",
+     "mots": "réglage, remplacement, quincaillerie"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_primeur.html",
+  "titre": "Référentiel du CAP Primeur"
+ },
+ "chapitres": [
+  {
+   "id": "pri1",
+   "num": "EP1",
+   "titre": "Approvisionnement, stockage et préparation des fruits et légumes",
+   "partie": "Coefficient 7",
+   "notions": [
+    {
+     "id": "pri11",
+     "titre": "Choisir et réceptionner",
+     "mots": "marché de gros, calibre, catégorie, origine"
+    },
+    {
+     "id": "pri12",
+     "titre": "Stocker et conserver",
+     "mots": "chambre froide, maturité, hygrométrie"
+    },
+    {
+     "id": "pri13",
+     "titre": "Connaître les fruits et légumes",
+     "mots": "famille, variété, saison"
+    },
+    {
+     "id": "pri14",
+     "titre": "Préparer l'étal",
+     "mots": "facing, implantation, étiquetage"
+    }
+   ]
+  },
+  {
+   "id": "pri2",
+   "num": "EP2",
+   "titre": "Mise en valeur et vente des fruits et légumes",
+   "partie": "Coefficient 6",
+   "notions": [
+    {
+     "id": "pri21",
+     "titre": "Accueillir et conseiller",
+     "mots": "client, recette, saison"
+    },
+    {
+     "id": "pri22",
+     "titre": "Transformer les produits",
+     "mots": "jus, salade de fruits, soupe, corbeille"
+    },
+    {
+     "id": "pri23",
+     "titre": "Calculer un prix, encaisser",
+     "mots": "prix de vente, marge, perte"
+    },
+    {
+     "id": "pri24",
+     "titre": "Suivre la qualité",
+     "mots": "hygiène, démarque, tri"
+    }
+   ]
+  }
+ ]
+}

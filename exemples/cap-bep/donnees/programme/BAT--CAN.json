@@ -1,0 +1,72 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_crctp.html",
+  "titre": "Référentiel du CAP Constructeur de réseaux de canalisations de travaux publics"
+ },
+ "chapitres": [
+  {
+   "id": "can1",
+   "num": "EP1",
+   "titre": "Étude et préparation d'une intervention",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "can11",
+     "titre": "Lire plans et profils de réseaux",
+     "mots": "plan de masse, fil d'eau, regard"
+    },
+    {
+     "id": "can12",
+     "titre": "Quantifier matériaux et temps",
+     "mots": "tranchée, déblai, lit de pose"
+    },
+    {
+     "id": "can13",
+     "titre": "Organiser et signaler le chantier",
+     "mots": "blindage, DICT, signalisation"
+    }
+   ]
+  },
+  {
+   "id": "can2",
+   "num": "EP2",
+   "titre": "Réalisation et contrôle d'un ouvrage courant",
+   "partie": "Coefficient 9",
+   "notions": [
+    {
+     "id": "can21",
+     "titre": "Ouvrir et blinder une tranchée",
+     "mots": "blindage, talus, grillage avertisseur"
+    },
+    {
+     "id": "can22",
+     "titre": "Poser l'assainissement",
+     "mots": "pente, tuyau, regard, emboîture"
+    },
+    {
+     "id": "can23",
+     "titre": "Poser l'adduction d'eau",
+     "mots": "fonte, PEHD, robinet-vanne, essai"
+    }
+   ]
+  },
+  {
+   "id": "can3",
+   "num": "EP3",
+   "titre": "Réalisation de travaux spécifiques",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "can31",
+     "titre": "Branchements",
+     "mots": "collier, compteur, boîte de branchement"
+    },
+    {
+     "id": "can32",
+     "titre": "Remblayer et remettre en état",
+     "mots": "compactage, réfection"
+    }
+   ]
+  }
+ ]
+}

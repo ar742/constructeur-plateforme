@@ -1,0 +1,135 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SP5-MEN-11-4-2019/40/6/spe641_annexe_1105406.pdf",
+  "titre": "Programme de PSE, CAP (2019)"
+ },
+ "chapitres": [
+  {
+   "id": "pse1",
+   "num": "1",
+   "titre": "L'individu responsable de son capital santé",
+   "partie": "Module A",
+   "notions": [
+    {
+     "id": "pse11",
+     "titre": "Le système de santé",
+     "mots": "médecin, assurance maladie, mutuelle, dépistage"
+    },
+    {
+     "id": "pse12",
+     "titre": "Le sommeil",
+     "mots": "rythme, vigilance, cycle"
+    },
+    {
+     "id": "pse13",
+     "titre": "L'activité physique",
+     "mots": "sédentarité, sport, dopage"
+    },
+    {
+     "id": "pse14",
+     "titre": "Les addictions",
+     "mots": "alcool, tabac, cannabis, écran"
+    },
+    {
+     "id": "pse15",
+     "titre": "Sexualité, contraception, infections",
+     "mots": "contraception, préservatif, IST, consentement"
+    },
+    {
+     "id": "pse16",
+     "titre": "L'alimentation",
+     "mots": "ration, équilibre, nutriment, apport énergétique"
+    }
+   ]
+  },
+  {
+   "id": "pse2",
+   "num": "2",
+   "titre": "L'individu responsable dans son environnement",
+   "partie": "Module B",
+   "notions": [
+    {
+     "id": "pse21",
+     "titre": "L'eau et le développement durable",
+     "mots": "eau potable, station d'épuration, économie"
+    },
+    {
+     "id": "pse22",
+     "titre": "Les risques majeurs",
+     "mots": "inondation, séisme, confinement, évacuation"
+    },
+    {
+     "id": "pse23",
+     "titre": "L'énergie",
+     "mots": "énergie renouvelable, consommation, gaz à effet de serre"
+    },
+    {
+     "id": "pse24",
+     "titre": "Le bruit",
+     "mots": "audition, décibel, nuisance"
+    }
+   ]
+  },
+  {
+   "id": "pse3",
+   "num": "3",
+   "titre": "L'individu dans son milieu professionnel",
+   "partie": "Module C",
+   "notions": [
+    {
+     "id": "pse31",
+     "titre": "Contrats et insertion",
+     "mots": "contrat de travail, CV, CDD, apprentissage"
+    },
+    {
+     "id": "pse32",
+     "titre": "Enjeux de la santé et de la sécurité au travail",
+     "mots": "accident du travail, maladie professionnelle, document unique"
+    },
+    {
+     "id": "pse33",
+     "titre": "Analyser un risque",
+     "mots": "danger, situation dangereuse, dommage, mesure de prévention"
+    },
+    {
+     "id": "pse34",
+     "titre": "L'activité physique au travail",
+     "mots": "TMS, gestes et postures, charge, manutention"
+    },
+    {
+     "id": "pse35",
+     "titre": "Acteurs et suivi médical",
+     "mots": "médecin du travail, CSE, inspection, vaccination"
+    },
+    {
+     "id": "pse36",
+     "titre": "Agir en cas d'urgence",
+     "mots": "secourisme, SST, alerte, 112"
+    }
+   ]
+  },
+  {
+   "id": "pse4",
+   "num": "4",
+   "titre": "L'individu consommateur averti",
+   "partie": "Module D",
+   "notions": [
+    {
+     "id": "pse41",
+     "titre": "Les assurances",
+     "mots": "contrat, garantie, sinistre, responsabilité civile"
+    },
+    {
+     "id": "pse42",
+     "titre": "Le budget",
+     "mots": "crédit, revenu, dépense, surendettement"
+    },
+    {
+     "id": "pse43",
+     "titre": "Les achats",
+     "mots": "étiquetage, rétractation, garantie, publicité"
+    }
+   ]
+  }
+ ]
+}

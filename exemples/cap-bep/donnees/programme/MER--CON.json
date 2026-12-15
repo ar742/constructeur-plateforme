@@ -1,0 +1,64 @@
+{
+ "officiel": {
+  "url": "https://formations.mer.gouv.fr/annales-cap-98",
+  "titre": "Page officielle du CAP maritime de conchyliculture"
+ },
+ "chapitres": [
+  {
+   "id": "con1",
+   "num": "UP2",
+   "titre": "Biologie et écologie",
+   "partie": "Épreuve UP2",
+   "notions": [
+    {
+     "id": "con11",
+     "titre": "Biologie des coquillages",
+     "mots": "huître, moule, anatomie, nutrition"
+    },
+    {
+     "id": "con12",
+     "titre": "Reproduction et croissance",
+     "mots": "captage, naissain, gamète"
+    },
+    {
+     "id": "con13",
+     "titre": "Le milieu littoral",
+     "mots": "estran, plancton, salinité, marée"
+    },
+    {
+     "id": "con14",
+     "titre": "Parasites, prédateurs, qualité de l'eau",
+     "mots": "classement de zone, contamination"
+    }
+   ]
+  },
+  {
+   "id": "con2",
+   "num": "UP3",
+   "titre": "Processus de production et réglementation",
+   "partie": "Épreuve UP3",
+   "notions": [
+    {
+     "id": "con21",
+     "titre": "Cycles et techniques d'élevage",
+     "mots": "demi-élevage, poche, bouchot, parc"
+    },
+    {
+     "id": "con22",
+     "titre": "Purifier, conditionner, expédier",
+     "mots": "purification, calibrage, étiquette sanitaire"
+    },
+    {
+     "id": "con23",
+     "titre": "Matériels et sécurité",
+     "mots": "chaland, tracteur, travail à pied"
+    },
+    {
+     "id": "con24",
+     "titre": "Réglementation et entreprise",
+     "mots": "concession, traçabilité, coût"
+    }
+   ]
+  }
+ ]
+}

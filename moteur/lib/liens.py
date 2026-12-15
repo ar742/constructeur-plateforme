@@ -178,7 +178,7 @@ def juger(url):
         m = re.search(rb"<title[^>]*>(.*?)</title>", corps, re.I | re.S)
         titre = " ".join(html.unescape(m.group(1).decode("utf-8", "replace")).split())[:120] if m else ""
         r["titre"] = titre
-        if re.search(r"\b404\b|introuvable|not found|page non trouv", titre, re.I):
+        if re.search(r"\b404\b|not found|(page|document|fichier|contenu|article|ressource)s? (est |demandée? |n.est )*(introuvable|non trouv)|^\W*introuvable", titre, re.I):
             r["verdict"] = "casse"
         elif pdf:
             r["verdict"] = "page"

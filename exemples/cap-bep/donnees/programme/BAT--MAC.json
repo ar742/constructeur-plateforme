@@ -1,0 +1,97 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_MACON.html",
+  "titre": "Référentiel du CAP Maçon"
+ },
+ "chapitres": [
+  {
+   "id": "mac1",
+   "num": "EP1",
+   "titre": "Étude et préparation d'une intervention",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "mac11",
+     "titre": "Lire les documents techniques",
+     "mots": "plan, coupe, descriptif, cotation"
+    },
+    {
+     "id": "mac12",
+     "titre": "Choisir matériels et outillages",
+     "mots": "étai, bétonnière, échafaudage"
+    },
+    {
+     "id": "mac13",
+     "titre": "Quantifier matériaux et temps",
+     "mots": "métré, dosage, béton, parpaing"
+    },
+    {
+     "id": "mac14",
+     "titre": "Représenter une partie d'ouvrage",
+     "mots": "croquis, dessin, calepinage"
+    },
+    {
+     "id": "mac15",
+     "titre": "Prévenir les risques et protéger l'environnement",
+     "mots": "PPSPS, déchet, EPI"
+    }
+   ]
+  },
+  {
+   "id": "mac2",
+   "num": "EP2",
+   "titre": "Réalisation et contrôle d'un ouvrage courant",
+   "partie": "Coefficient 9",
+   "notions": [
+    {
+     "id": "mac21",
+     "titre": "Organiser son poste et implanter",
+     "mots": "implantation, niveau laser, chaise"
+    },
+    {
+     "id": "mac22",
+     "titre": "Maçonner des éléments",
+     "mots": "bloc, brique, mortier, joint"
+    },
+    {
+     "id": "mac23",
+     "titre": "Coffrer, ferrailler, bétonner",
+     "mots": "coffrage, armature, vibration"
+    },
+    {
+     "id": "mac24",
+     "titre": "Travailler en hauteur",
+     "mots": "échafaudage, R408"
+    },
+    {
+     "id": "mac25",
+     "titre": "Contrôler l'ouvrage",
+     "mots": "aplomb, équerrage, tolérance"
+    }
+   ]
+  },
+  {
+   "id": "mac3",
+   "num": "EP3",
+   "titre": "Réalisation de travaux spécifiques",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "mac31",
+     "titre": "Enduits",
+     "mots": "gobetis, taloche, finition"
+    },
+    {
+     "id": "mac32",
+     "titre": "Dallages, carrelages de petites surfaces",
+     "mots": "chape, dalle, pente"
+    },
+    {
+     "id": "mac33",
+     "titre": "Réseaux et menues maçonneries",
+     "mots": "regard, canalisation, seuil"
+    }
+   ]
+  }
+ ]
+}

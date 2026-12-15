@@ -1,0 +1,72 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SP5-MEN-11-4-2019/68/8/spe615_annexe_1104688.pdf",
+  "titre": "Programme d'arts appliqués et cultures artistiques, CAP (2019)"
+ },
+ "chapitres": [
+  {
+   "id": "art1",
+   "num": "1",
+   "titre": "Design et culture appliqués au métier",
+   "partie": "Pôle 1",
+   "notions": [
+    {
+     "id": "art11",
+     "titre": "Design d'objet",
+     "mots": "fonction, matériau, forme, mobilier"
+    },
+    {
+     "id": "art12",
+     "titre": "Design graphique",
+     "mots": "logo, affiche, typographie, couleur, emballage"
+    },
+    {
+     "id": "art13",
+     "titre": "Design d'espace",
+     "mots": "vitrine, aménagement, architecture, signalétique"
+    }
+   ]
+  },
+  {
+   "id": "art2",
+   "num": "2",
+   "titre": "Ouverture artistique, culturelle et civique",
+   "partie": "Pôle 2",
+   "notions": [
+    {
+     "id": "art21",
+     "titre": "Repères en histoire des arts",
+     "mots": "œuvre, mouvement, artiste"
+    },
+    {
+     "id": "art22",
+     "titre": "Patrimoine et métiers d'art",
+     "mots": "savoir-faire, tradition, artisanat"
+    }
+   ]
+  },
+  {
+   "id": "art3",
+   "num": "3",
+   "titre": "Répondre à une demande de design",
+   "partie": "Méthode",
+   "notions": [
+    {
+     "id": "art31",
+     "titre": "Analyser une demande et des références",
+     "mots": "cahier des charges, référence, contrainte"
+    },
+    {
+     "id": "art32",
+     "titre": "Rechercher et représenter",
+     "mots": "croquis, recherche, dessin, couleur"
+    },
+    {
+     "id": "art33",
+     "titre": "Justifier ses choix",
+     "mots": "argumentation, légende, présentation"
+    }
+   ]
+  }
+ ]
+}

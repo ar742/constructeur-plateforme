@@ -1,0 +1,54 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_MAROQUINERIE.html",
+  "titre": "Référentiel du CAP Maroquinerie"
+ },
+ "chapitres": [
+  {
+   "id": "mrq1",
+   "num": "EP1",
+   "titre": "Préparation d'un produit",
+   "partie": "Coefficient 8",
+   "notions": [
+    {
+     "id": "mrq11",
+     "titre": "Analyser un produit",
+     "mots": "dossier technique, dessin, gabarit"
+    },
+    {
+     "id": "mrq12",
+     "titre": "Connaître les cuirs et les matières",
+     "mots": "tannage, peausserie, défaut"
+    },
+    {
+     "id": "mrq13",
+     "titre": "Préparer la coupe",
+     "mots": "placement, découpe, parage"
+    }
+   ]
+  },
+  {
+   "id": "mrq2",
+   "num": "EP2",
+   "titre": "Fabrication du produit",
+   "partie": "Coefficient 12",
+   "notions": [
+    {
+     "id": "mrq21",
+     "titre": "Parer, encoller, rembordage",
+     "mots": "refente, colle, rembord"
+    },
+    {
+     "id": "mrq22",
+     "titre": "Piquer et monter",
+     "mots": "couture sellier, piqûre, doublure"
+    },
+    {
+     "id": "mrq23",
+     "titre": "Finir et contrôler",
+     "mots": "teinture de tranche, filetage, bouclerie"
+    }
+   ]
+  }
+ ]
+}

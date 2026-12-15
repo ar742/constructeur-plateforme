@@ -1,38 +1,43 @@
-code	nom	mots
-36	Sciences juridiques	droit juridi avocat crfpa magistrat notari notaire huissier greffier justice jurist commissaire-de-justice capacite-en-droit
-37	Sciences politiques	politique sciences-po sciencespo iep geopolitique relations-internationales institutions
-38	Sciences économiques	econom ses esh macroeconom microeconom finance banque
-39	Sciences de gestion	gestion management commerce compta marketing dcg dscg ecole-de-commerce entreprise ressources-humaines ecg ect ecs prepa-commerc prepas-commerc cpge-eco audit logistique tourisme hotel
-40	Administration économique et sociale	aes administration-economique fonction-publique ira attache administration
-01	Mathématiques	math algebre analyse-reelle geometrie probabilit statisti mpsi mp2i cpge-scientifique capes-de-math
-02	Physique	physique thermodynam electromagnet optique quantique pcsi cosmolog astrophys cpge-scientifique
-03	Chimie	chimie chimi pcsi
-43	Physique et chimie	physique-chimie physique-et-chimie
-14	Informatique	informatique programmation numerique algorithm developpe cybersecur donnees data reseau nsi
-15	Électronique, génie électrique	electronique electrotechnique genie-electrique automatique robotique
-11	Mécanique, génie mécanique	mecanique genie-mecanique sciences-de-l-ingenieur ptsi
-12	Génie civil	genie-civil btp construction batiment architecture
-16	Technologie et sciences industrielles	industri technologie ingenieur production maintenance
-06	Sciences de la vie	biologie svt bcpst biochimie microbiologie genetique agronom veterinaire ecologie sciences-de-la-vie
-05	Sciences de l'univers	geologie sciences-de-la-terre climat oceanograph meteorolog astronom
-07	Médecine	medecine medical pass las sante infirmier ide ecn edn maieutique sage-femme kine paramedical
-08	Odontologie	odontologie dentaire dentiste
-09	Pharmacie	pharmac
-10	STAPS	staps sport eps education-physique
-17	Sciences du langage, linguistique	linguistique sciences-du-langage orthophon
-18	Langues et littératures anciennes	latin grec lettres-classiques langues-anciennes
-19	Langues et littératures françaises	lettres litterature francais khagne hypokhagne cpge-litteraire
-20	Littérature générale et comparée	litterature-comparee
-21	Arts	art arts arts-plastiques beaux-arts musique musicolog cinema theatre danse design histoire-de-l-art spectacle photograph
-23	Langues et littératures étrangères	langues anglais espagnol allemand italien llce civilisation khagne
-24	Langues étrangères appliquées	lea langues-etrangeres-appliquees traduction interpret
-26	Philosophie, épistémologie	philosoph epistemolog khagne
-27	Histoire	histoire historien histoire-geo patrimoine musee chartes khagne
-28	Géographie	geographie histoire-geo geopolitique khagne cartograph
-29	Aménagement	amenagement urbanisme
-30	Archéologie, ethnologie, préhistoire	archeolog ethnolog anthropolog prehistoire
-31	Sciences religieuses	religi theolog
-32	Psychologie	psycholog cognitive psychanaly
-33	Sociologie, démographie	sociolog demograph ses sciences-sociales travail-social
-34	Sciences de l'éducation	education enseignement professeur-des-ecoles crpe capes meef pedagog
-35	Sciences de l'information et de la communication	communication journalis information bibliothe documentation media
+code	nom	mots	hors
+36	Sciences juridiques	droit juridi avocat crfpa magistrat notari notaire huissier greffier justice jurist commissaire-de-justice capacite-en-droit	
+37	Sciences politiques	politique sciences-po sciencespo iep geopolitique relations-internationales institutions	
+38	Sciences économiques	econom ses esh macroeconom microeconom finance banque	
+39	Sciences de gestion	gestion management commerce compta marketing dcg dscg ecole-de-commerce entreprise ressources-humaines ecg ect ecs prepa-commerc prepas-commerc cpge-eco audit logistique tourisme hotel	
+40	Administration économique et sociale	aes administration-economique fonction-publique ira attache administration	
+01	Mathématiques	math algebre analyse-reelle geometrie probabilit statisti mpsi mp2i cpge-scientifique capes-de-math	
+02	Physique	physique thermodynam electromagnet optique quantique pcsi cosmolog astrophys cpge-scientifique	
+03	Chimie	chimie chimi pcsi	
+43	Physique et chimie	physique-chimie physique-et-chimie	
+14	Informatique	informatique programmation numerique algorithm developpe cybersecur donnees data reseau nsi	
+15	Électronique, génie électrique	electronique electrotechnique genie-electrique automatique robotique	
+11	Mécanique, génie mécanique	mecanique genie-mecanique sciences-de-l-ingenieur ptsi	
+12	Génie civil	genie-civil btp construction batiment architecture	
+16	Technologie et sciences industrielles	industri technologie ingenieur production maintenance	
+06	Sciences de la vie	biologie svt bcpst biochimie microbiologie genetique agronom veterinaire ecologie sciences-de-la-vie	
+05	Sciences de l'univers	geologie sciences-de-la-terre climat oceanograph meteorolog astronom	
+07	Médecine	medecine medical pass las sante infirmier ide ecn edn maieutique sage-femme kine paramedical	
+08	Odontologie	odontologie dentaire dentiste	
+09	Pharmacie	pharmac	
+10	STAPS	staps sport eps education-physique	
+17	Sciences du langage, linguistique	linguistique sciences-du-langage orthophon	
+18	Langues et littératures anciennes	latin grec lettres-classiques langues-anciennes	
+19	Langues et littératures françaises	lettres litterature francais khagne hypokhagne cpge-litteraire	
+20	Littérature générale et comparée	litterature-comparee	
+21	Arts	art arts arts-plastiques beaux-arts musique musicolog cinema theatre danse design histoire-de-l-art spectacle photograph	
+23	Langues et littératures étrangères	langues anglais espagnol allemand italien llce civilisation khagne	
+24	Langues étrangères appliquées	lea langues-etrangeres-appliquees traduction interpret	
+26	Philosophie, épistémologie	philosoph epistemolog khagne	
+27	Histoire	histoire historien histoire-geo patrimoine musee chartes khagne	
+28	Géographie	geographie histoire-geo geopolitique khagne cartograph	
+29	Aménagement	amenagement urbanisme	
+30	Archéologie, ethnologie, préhistoire	archeolog ethnolog anthropolog prehistoire	
+31	Sciences religieuses	religi theolog	
+32	Psychologie	psycholog cognitive psychanaly	
+33	Sociologie, démographie	sociolog demograph ses sciences-sociales travail-social	
+34	Sciences de l'éducation	education enseignement professeur-des-ecoles crpe capes meef pedagog	
+35	Sciences de l'information et de la communication	communication journalis information bibliothe documentation media	
+CAP	CAP et BEP	cap bep capa certificat-d-aptitude-professionnelle	agregation|\bcapes\b|\bbts\b|\blicence\b|\bmaster\b|voie gt\b|\bprepa\b|\bl[123]\b|\bm?psi\b|terminale (s|es|l|generale)\b|\b(sixieme|cinquieme|quatrieme|troisieme) (?!republique|partie)
+BREVET	Brevet et collège	brevet-des-colleges diplome-national-du-brevet dnb college collegien troisieme 3eme quatrieme cinquieme sixieme	agregation|\bcapes\b|\bcap\b|\bbts\b|\blicence\b|\bmaster\b|terminale|\blycees?\b|\bbac\b|baccalaureat|voie g?t\b|\bprepa\b|\bl[123]\b|\bm?psi\b|\b2nde\b|\b(de|en|classe) (premiere|seconde)(?! (guerre|republique|partie|moitie|fois|main))
+BAC	Baccalauréat général et technologique	bac baccalaureat bac-general bac-techno lycee lyceen terminale stmg sti2d st2s	agregation|\bcapes\b|\bcap\b|\bbts\b|\blicence\b|\bmaster\b|\bl[123]\b|\bm?psi\b|\bcollege\b|\b(dnb|brevet des colleges)\b|\ben (sixieme|cinquieme|quatrieme|troisieme)\b|\b[6543](e|eme) (en pdf|annee)\b
+BACPRO	Baccalauréat et brevet professionnels	bac-pro bac-professionnel bacs-pro baccalaureat-professionnel brevet-professionnel lycee-professionnel lycee-pro	agregation|\bcapes\b|\bbts\b|\blicence\b|\bmaster\b|voie gt\b|\bprepa\b|\bl[123]\b|\bm?psi\b|terminale (s|es|l|generale)\b|\bcollege\b|\bdnb\b
+BTS	BTS et BTSA	bts btsa brevet-de-technicien-superieur	agregation|\bcapes\b|\bcap\b|\bmaster\b|\bm?psi\b|\bcollege\b|\bdnb\b|brevet des colleges|\ben (sixieme|cinquieme|quatrieme|troisieme|seconde|premiere)\b|terminale

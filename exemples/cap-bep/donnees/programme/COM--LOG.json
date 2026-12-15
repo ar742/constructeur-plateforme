@@ -1,0 +1,82 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_OOL.html",
+  "titre": "Référentiel du CAP Opérateur logistique"
+ },
+ "chapitres": [
+  {
+   "id": "log1",
+   "num": "EP1",
+   "titre": "Prise en charge des flux entrants et sortants",
+   "partie": "Coefficient 6",
+   "notions": [
+    {
+     "id": "log11",
+     "titre": "Réceptionner les marchandises",
+     "mots": "quai, déchargement, réserve, lettre de voiture"
+    },
+    {
+     "id": "log12",
+     "titre": "Mettre en stock",
+     "mots": "adressage, palettier, emplacement"
+    },
+    {
+     "id": "log13",
+     "titre": "Préparer les commandes",
+     "mots": "prélèvement, picking, bordereau"
+    },
+    {
+     "id": "log14",
+     "titre": "Emballer et expédier",
+     "mots": "colisage, filmage, étiquette"
+    }
+   ]
+  },
+  {
+   "id": "log2",
+   "num": "EP2",
+   "titre": "Conduite de chariots en sécurité",
+   "partie": "Coefficient 5",
+   "notions": [
+    {
+     "id": "log21",
+     "titre": "Vérifier et prendre en main un chariot",
+     "mots": "CACES, contrôle, chariot élévateur"
+    },
+    {
+     "id": "log22",
+     "titre": "Circuler et manœuvrer",
+     "mots": "charge, gerbage, abaque"
+    },
+    {
+     "id": "log23",
+     "titre": "Charger et décharger un véhicule",
+     "mots": "quai, remorque, centre de gravité"
+    }
+   ]
+  },
+  {
+   "id": "log3",
+   "num": "EP3",
+   "titre": "Étude de situations professionnelles",
+   "partie": "Coefficient 3",
+   "notions": [
+    {
+     "id": "log31",
+     "titre": "Les acteurs et l'entrepôt",
+     "mots": "flux, plateforme, transporteur"
+    },
+    {
+     "id": "log32",
+     "titre": "Documents et suivi des stocks",
+     "mots": "inventaire, stock, code-barres"
+    },
+    {
+     "id": "log33",
+     "titre": "Santé et sécurité en entrepôt",
+     "mots": "gestes et postures, matières dangereuses"
+    }
+   ]
+  }
+ ]
+}

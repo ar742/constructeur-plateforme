@@ -1,0 +1,58 @@
+titre: Repères d'histoire et de géographie
+groupe: Histoire-géographie
+Q: La Déclaration des droits de l'homme et du citoyen date de :
++ 1789
+- 1792
+- 1804
+- 1848
+C: Elle est votée le 26 août 1789, six semaines après la prise de la Bastille.
+N: hge11
+Q: En 1848, la Seconde République :
++ établit le suffrage universel masculin et abolit l'esclavage
+- accorde le droit de vote aux femmes
+- sépare les Églises et l'État
+- rétablit la monarchie
+C: L'esclavage, aboli une première fois en 1794, avait été rétabli en 1802.
+N: hge12
+Q: La loi de séparation des Églises et de l'État date de :
++ 1905
+- 1882
+- 1936
+- 1958
+C: Les lois scolaires de Jules Ferry datent de 1881 et 1882.
+N: hge12
+Q: En France, les femmes obtiennent le droit de vote en :
++ 1944
+- 1918
+- 1936
+- 1968
+C: Ordonnance du 21 avril 1944 ; premier vote en 1945.
+N: hge13
+Q: La Constitution de la Vᵉ République date de :
++ 1958
+- 1946
+- 1962
+- 1981
+C: Depuis 1962, le président de la République est élu au suffrage universel direct.
+N: hge13
+Q: Combien d'États signent le traité de Rome en 1957 ?
++ 6
+- 9
+- 12
+- 27
+C: Allemagne de l'Ouest, Belgique, France, Italie, Luxembourg, Pays-Bas.
+N: hge21
+Q: Le traité de Maastricht, signé en 1992, crée :
++ l'Union européenne et la citoyenneté européenne
+- la Communauté européenne du charbon et de l'acier
+- l'Organisation des Nations unies
+- l'espace Schengen
+C: Il prévoit aussi la monnaie unique ; billets et pièces en euros circulent depuis le 1er janvier 2002.
+N: hge22
+Q: En volume, l'essentiel du commerce mondial passe par :
++ la mer
+- la route
+- le rail
+- l'avion
+C: L'avion transporte peu de tonnes, mais des marchandises chères ou urgentes.
+N: hge32

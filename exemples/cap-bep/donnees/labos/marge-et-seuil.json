@@ -1,0 +1,96 @@
+{
+ "titre": "Coût, marge et seuil de rentabilité",
+ "groupe": "Calculs commerciaux",
+ "ordre": 1,
+ "domaine": "MSC",
+ "description": "à partir de combien de ventes gagne-t-on de l'argent ?",
+ "type": "courbes",
+ "consigne": "Faire varier le prix et les charges : où les deux droites se coupent-elles ?",
+ "x": {
+  "nom": "Quantité vendue (unités par jour)",
+  "min": 0,
+  "max": 200
+ },
+ "y": {
+  "nom": "Montant (euros par jour)",
+  "min": 0,
+  "max": 1000
+ },
+ "parametres": [
+  {
+   "id": "p",
+   "nom": "Prix de vente hors taxe",
+   "min": 2,
+   "max": 8,
+   "pas": 0.5,
+   "valeur": 5,
+   "unite": "€"
+  },
+  {
+   "id": "c",
+   "nom": "Coût d'achat ou de matière par unité",
+   "min": 0.5,
+   "max": 1.5,
+   "pas": 0.1,
+   "valeur": 1.5,
+   "unite": "€"
+  },
+  {
+   "id": "f",
+   "nom": "Charges fixes par jour",
+   "min": 50,
+   "max": 300,
+   "pas": 10,
+   "valeur": 210,
+   "unite": "€"
+  }
+ ],
+ "courbes": [
+  {
+   "nom": "Chiffre d'affaires",
+   "formule": "p*x",
+   "couleur": "green"
+  },
+  {
+   "nom": "Coût total",
+   "formule": "f+c*x",
+   "couleur": "accent"
+  },
+  {
+   "nom": "Charges fixes",
+   "formule": "f",
+   "couleur": "accent",
+   "pointille": true
+  }
+ ],
+ "points": [
+  {
+   "x": "f/(p-c)",
+   "y": "p*f/(p-c)",
+   "nom": "Seuil"
+  }
+ ],
+ "lecture": [
+  {
+   "nom": "Marge par unité",
+   "formule": "p-c",
+   "unite": "€"
+  },
+  {
+   "nom": "Taux de marque",
+   "formule": "100*(p-c)/p",
+   "unite": "%"
+  },
+  {
+   "nom": "Seuil de rentabilité",
+   "formule": "f/(p-c)",
+   "unite": "unités"
+  },
+  {
+   "nom": "Résultat pour 100 unités",
+   "formule": "100*(p-c)-f",
+   "unite": "€"
+  }
+ ],
+ "hypotheses": "prix et coût unitaires constants ; tout ce qui est produit est vendu."
+}

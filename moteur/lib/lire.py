@@ -84,7 +84,7 @@ class _Page(html.parser.HTMLParser):
 
     def __init__(self, base):
         super().__init__()
-        self.base, self.txt, self.liens, self.hors, self.cour, self.fin = base, [], [], 0, None, 0
+        self.base, self.txt, self.liens, self.hors, self.cour, self.fin, self.avant, self.ligne, self.case = base, [], [], 0, None, 0, "", 0, 0
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -103,15 +103,34 @@ class _Page(html.parser.HTMLParser):
                 self.liens.append([urllib.parse.urljoin(self.base, s), "(document intégré)"])
         if tag in self.BLOCS:
             self.txt.append("\n")
+            if tag == "tr":
+                self.ligne, self.case = len(self.txt), 0
+            if tag == "td":
+                self.case = 1
+            elif tag not in ("br", "p") and not self.case:
+                self.avant = ""
 
     def handle_endtag(self, tag):
+        if tag == "table":
+            self.case, self.avant = 0, ""
         if tag in ("script", "style", "noscript", "svg"):
             self.hors = max(0, self.hors - 1)
         elif tag == "a" and self.cour:
             lib = " ".join(self.cour[1].split())
             if VAGUE.match(lib):        # « Télécharger » : ce qui précède dit de quoi il s'agit
-                avant = " ".join("".join(self.txt[self.fin:]).replace(self.cour[1], " ").split())[-110:]
-                lib = (avant + " — " + lib) if avant else lib
+                def texte(debut):
+                    t = "".join(self.txt[debut:])
+                    t, proche = re.sub(r"\$[^$]{0,40}\$", " ", t.replace(self.cour[1], " ") if self.cour[1] else t), ""
+                    for li in reversed(t.split("\n")):      # les lignes les plus proches du lien, pas le paragraphe d'avant
+                        li = " ".join(li.split())
+                        if re.search(r"\w{3}", proche) and len(proche) + len(li) > 80:
+                            break
+                        proche = (li + " " + proche).strip()
+                    t = proche[-110:]
+                    return t if re.search(r"\w{3}", t) and not VAGUE.match(t) else ""
+                # la ligne du tableau d'abord ; icônes d'une même ligne (« sujet », puis « corrigé ») : même texte ; sinon ce qui précède
+                self.avant = avant = texte(max(self.fin, self.ligne)) or self.avant or texte(self.fin)
+                lib = " — ".join(x for x in (avant, lib) if x)
             self.liens.append([propre(self.cour[0]), lib])
             self.fin = len(self.txt)
             self.cour = None

@@ -1,0 +1,64 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_PSR.html",
+  "titre": "Référentiel du CAP Production et service en restaurations"
+ },
+ "chapitres": [
+  {
+   "id": "psr1",
+   "num": "EP1",
+   "titre": "Production alimentaire",
+   "partie": "Coefficient 6",
+   "notions": [
+    {
+     "id": "psr11",
+     "titre": "Réceptionner et stocker les produits",
+     "mots": "livraison, température, étiquette"
+    },
+    {
+     "id": "psr12",
+     "titre": "Préparer et assembler",
+     "mots": "sandwich, salade, dessert, recette"
+    },
+    {
+     "id": "psr13",
+     "titre": "Cuire et remettre en température",
+     "mots": "four, chaîne chaude, chaîne froide"
+    },
+    {
+     "id": "psr14",
+     "titre": "Nettoyer et désinfecter",
+     "mots": "protocole, plan de nettoyage, autocontrôle"
+    }
+   ]
+  },
+  {
+   "id": "psr2",
+   "num": "EP2",
+   "titre": "Service en restauration",
+   "partie": "Coefficient 6",
+   "notions": [
+    {
+     "id": "psr21",
+     "titre": "Mettre en place la distribution et la vente",
+     "mots": "vitrine, ligne de self, affichage"
+    },
+    {
+     "id": "psr22",
+     "titre": "Conseiller et prendre la commande",
+     "mots": "client, vente additionnelle"
+    },
+    {
+     "id": "psr23",
+     "titre": "Encaisser",
+     "mots": "caisse, moyen de paiement"
+    },
+    {
+     "id": "psr24",
+     "titre": "Entretenir les espaces de vente et de consommation",
+     "mots": "propreté, tri, plonge"
+    }
+   ]
+  }
+ ]
+}

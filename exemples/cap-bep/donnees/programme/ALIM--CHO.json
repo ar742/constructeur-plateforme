@@ -1,0 +1,64 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_CC.html",
+  "titre": "Référentiel du CAP Chocolaterie-confiserie"
+ },
+ "chapitres": [
+  {
+   "id": "cho1",
+   "num": "EP1",
+   "titre": "Fabrication des masses de base",
+   "partie": "Coefficient 8",
+   "notions": [
+    {
+     "id": "cho11",
+     "titre": "Réceptionner et stocker",
+     "mots": "cacao, couverture, sucre, hygrométrie"
+    },
+    {
+     "id": "cho12",
+     "titre": "Masses de base",
+     "mots": "praliné, ganache, pâte d'amandes, gianduja"
+    },
+    {
+     "id": "cho13",
+     "titre": "Confiseries",
+     "mots": "caramel, pâte de fruits, nougat, guimauve"
+    },
+    {
+     "id": "cho14",
+     "titre": "Technologie, sciences et gestion appliquées",
+     "mots": "cuisson du sucre, cristallisation, étiquetage"
+    }
+   ]
+  },
+  {
+   "id": "cho2",
+   "num": "EP2",
+   "titre": "Confection et valorisation des produits finis",
+   "partie": "Coefficient 7",
+   "notions": [
+    {
+     "id": "cho21",
+     "titre": "Mettre au point la couverture",
+     "mots": "tempérage, courbe de température"
+    },
+    {
+     "id": "cho22",
+     "titre": "Mouler, enrober, tremper",
+     "mots": "moulage, bonbon, trempage"
+    },
+    {
+     "id": "cho23",
+     "titre": "Réaliser un montage commercial",
+     "mots": "pièce, décor, sujet de Pâques"
+    },
+    {
+     "id": "cho24",
+     "titre": "Conditionner et présenter",
+     "mots": "emballage, vitrine, conservation"
+    }
+   ]
+  }
+ ]
+}

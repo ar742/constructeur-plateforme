@@ -1,0 +1,92 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_ecp.html",
+  "titre": "Référentiel du CAP Esthétique cosmétique parfumerie"
+ },
+ "chapitres": [
+  {
+   "id": "est1",
+   "num": "EP1",
+   "titre": "Techniques esthétiques du visage, des mains et des pieds",
+   "partie": "Coefficient 5",
+   "notions": [
+    {
+     "id": "est11",
+     "titre": "Soins du visage",
+     "mots": "démaquillage, gommage, modelage, masque"
+    },
+    {
+     "id": "est12",
+     "titre": "Maquillage du visage",
+     "mots": "teint, yeux, morphologie"
+    },
+    {
+     "id": "est13",
+     "titre": "Soins des mains et des pieds",
+     "mots": "manucurie, cuticule, modelage"
+    },
+    {
+     "id": "est14",
+     "titre": "Biologie de la peau",
+     "mots": "épiderme, derme, glande, peau grasse"
+    },
+    {
+     "id": "est15",
+     "titre": "Cosmétologie",
+     "mots": "actif, émulsion, composition, conservateur"
+    }
+   ]
+  },
+  {
+   "id": "est2",
+   "num": "EP2",
+   "titre": "Techniques esthétiques liées aux phanères",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "est21",
+     "titre": "Épilation",
+     "mots": "cire, poil, sourcil, repousse"
+    },
+    {
+     "id": "est22",
+     "titre": "Coloration des cils et sourcils",
+     "mots": "teinture, test de tolérance"
+    },
+    {
+     "id": "est23",
+     "titre": "Ongles",
+     "mots": "vernis, ongle, maquillage des ongles"
+    },
+    {
+     "id": "est24",
+     "titre": "Hygiène et sécurité",
+     "mots": "désinfection, stérilisation, contre-indication"
+    }
+   ]
+  },
+  {
+   "id": "est3",
+   "num": "EP3",
+   "titre": "Conduite d'un institut de beauté et de bien-être",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "est31",
+     "titre": "Accueillir et conseiller la clientèle",
+     "mots": "accueil, découverte des besoins"
+    },
+    {
+     "id": "est32",
+     "titre": "Vendre un produit, une prestation",
+     "mots": "argumentation, vente, fidélisation"
+    },
+    {
+     "id": "est33",
+     "titre": "Vie de l'institut",
+     "mots": "stock, planning, vitrine, caisse"
+    }
+   ]
+  }
+ ]
+}

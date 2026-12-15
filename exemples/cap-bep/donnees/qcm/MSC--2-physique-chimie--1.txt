@@ -1,0 +1,58 @@
+titre: Électricité, mécanique, chimie
+groupe: Physique-chimie
+Q: Un radiateur de 2 000 W fonctionne pendant 3 heures. Il consomme :
++ 6 kWh
+- 6 000 kWh
+- 2 kWh
+- 0,67 kWh
+C: 2 kW × 3 h = 6 kWh.
+N: msc082
+Q: Un appareil de 920 W est branché sous 230 V. L'intensité du courant est :
++ 4 A
+- 0,25 A
+- 690 A
+- 1 150 A
+C: P = U × I, donc I = 920 ÷ 230 = 4 A (appareil de chauffage, courant en phase avec la tension).
+N: msc082 msc081
+Q: Pour mesurer une tension, le voltmètre se branche :
++ en dérivation aux bornes de l'appareil
+- en série dans le circuit
+- à la place du générateur
+- sur un seul fil
+C: L'ampèremètre se branche en série, le voltmètre en dérivation.
+N: msc081
+Q: Une tension alternative a une fréquence de 50 Hz. Sa période est :
++ 0,02 s
+- 50 s
+- 0,5 s
+- 2 s
+C: T = 1 ÷ f = 1 ÷ 50 = 0,02 s.
+N: msc081
+Q: Le poids d'un sac de 50 kg, avec g = 10 N/kg, est :
++ 500 N
+- 50 N
+- 5 N
+- 500 kg
+C: P = m × g = 50 × 10. La masse se donne en kilogrammes, le poids en newtons.
+N: msc092
+Q: Un véhicule parcourt 45 km en 30 minutes. Sa vitesse moyenne est :
++ 90 km/h
+- 45 km/h
+- 22,5 km/h
+- 135 km/h
+C: 30 minutes font 0,5 h ; 45 ÷ 0,5 = 90.
+N: msc091
+Q: Une solution dont le pH vaut 2 est :
++ acide
+- basique
+- neutre
+- de l'eau pure
+C: Acide au-dessous de 7, neutre à 7, basique au-dessus.
+N: msc102
+Q: La combustion complète du méthane produit :
++ du dioxyde de carbone et de l'eau
+- du monoxyde de carbone et de l'eau
+- du carbone et du dihydrogène
+- du dioxygène
+C: Quand l'air manque, la combustion est incomplète et dégage du monoxyde de carbone, gaz mortel et sans odeur.
+N: msc104

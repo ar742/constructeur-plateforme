@@ -1,0 +1,64 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/b268.html",
+  "titre": "Référentiel du CAP Métiers de la mode, vêtement flou"
+ },
+ "chapitres": [
+  {
+   "id": "vet1",
+   "num": "EP1",
+   "titre": "Analyse et exploitation de données esthétiques et techniques",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "vet11",
+     "titre": "Analyser un modèle",
+     "mots": "tendance, croquis, figurine, style"
+    },
+    {
+     "id": "vet12",
+     "titre": "Choisir les matières",
+     "mots": "tissu, armure, droit fil, entretien"
+    },
+    {
+     "id": "vet13",
+     "titre": "Décoder un dossier technique",
+     "mots": "patron, nomenclature, coupe, couture"
+    },
+    {
+     "id": "vet14",
+     "titre": "Modifier un patron",
+     "mots": "pince, aisance, gradation"
+    }
+   ]
+  },
+  {
+   "id": "vet2",
+   "num": "EP2",
+   "titre": "Mise en œuvre de la fabrication de tout ou partie d'un vêtement",
+   "partie": "Coefficient 10",
+   "notions": [
+    {
+     "id": "vet21",
+     "titre": "Placer et couper",
+     "mots": "placement, matelas, crantage"
+    },
+    {
+     "id": "vet22",
+     "titre": "Piquer et assembler",
+     "mots": "piqueuse, surjeteuse, point, couture anglaise"
+    },
+    {
+     "id": "vet23",
+     "titre": "Monter les éléments",
+     "mots": "col, poche, fermeture, manche"
+    },
+    {
+     "id": "vet24",
+     "titre": "Repasser et finir",
+     "mots": "ourlet, thermocollant, contrôle"
+    }
+   ]
+  }
+ ]
+}

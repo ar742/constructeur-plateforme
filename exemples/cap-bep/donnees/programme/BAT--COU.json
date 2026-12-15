@@ -1,0 +1,72 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_COUVREUR.html",
+  "titre": "Référentiel du CAP Couvreur"
+ },
+ "chapitres": [
+  {
+   "id": "cou1",
+   "num": "EP1",
+   "titre": "Étude et préparation d'une intervention",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "cou11",
+     "titre": "Lire les documents techniques",
+     "mots": "plan, pente, DTU"
+    },
+    {
+     "id": "cou12",
+     "titre": "Quantifier les besoins",
+     "mots": "pureau, surface, tuile, ardoise"
+    },
+    {
+     "id": "cou13",
+     "titre": "Tracer une partie d'ouvrage",
+     "mots": "épure, développement, zinc"
+    }
+   ]
+  },
+  {
+   "id": "cou2",
+   "num": "EP2",
+   "titre": "Réalisation et contrôle d'un ouvrage courant",
+   "partie": "Coefficient 9",
+   "notions": [
+    {
+     "id": "cou21",
+     "titre": "Travailler en sécurité en hauteur",
+     "mots": "échafaudage, harnais, échelle de toit"
+    },
+    {
+     "id": "cou22",
+     "titre": "Couvrir en ardoises et en tuiles",
+     "mots": "liteau, crochet, égout, faîtage"
+    },
+    {
+     "id": "cou23",
+     "titre": "Façonner et poser les éléments métalliques",
+     "mots": "zinguerie, pliage, soudure, gouttière"
+    }
+   ]
+  },
+  {
+   "id": "cou3",
+   "num": "EP3",
+   "titre": "Réalisation de travaux spécifiques",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "cou31",
+     "titre": "Accessoires et raccords",
+     "mots": "fenêtre de toit, solin, noue"
+    },
+    {
+     "id": "cou32",
+     "titre": "Isolation et étanchéité",
+     "mots": "écran, isolant, ventilation"
+    }
+   ]
+  }
+ ]
+}

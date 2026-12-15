@@ -1,0 +1,100 @@
+{
+ "officiel": {
+  "url": "https://formations.mer.gouv.fr/annales-cap-98",
+  "titre": "Page officielle du CAP maritime"
+ },
+ "chapitres": [
+  {
+   "id": "mar1",
+   "num": "E36",
+   "titre": "Navigation au niveau matelot",
+   "partie": "Épreuve E36",
+   "notions": [
+    {
+     "id": "mar11",
+     "titre": "Cartes et positions",
+     "mots": "carte marine, latitude, route, relèvement"
+    },
+    {
+     "id": "mar12",
+     "titre": "Balisage et règles de barre",
+     "mots": "RIPAM, feu, balise, abordage"
+    },
+    {
+     "id": "mar13",
+     "titre": "Marées et météorologie",
+     "mots": "marée, vent, bulletin météo"
+    }
+   ]
+  },
+  {
+   "id": "mar2",
+   "num": "E39",
+   "titre": "Techniques de pêche avancées",
+   "partie": "Épreuve E391",
+   "notions": [
+    {
+     "id": "mar21",
+     "titre": "Engins et manœuvres",
+     "mots": "chalut, filet, casier, drague"
+    },
+    {
+     "id": "mar22",
+     "titre": "Ressource et espèces",
+     "mots": "espèce, quota, taille, zone"
+    },
+    {
+     "id": "mar23",
+     "titre": "Conserver et valoriser la pêche",
+     "mots": "glace, tri, cale"
+    }
+   ]
+  },
+  {
+   "id": "mar3",
+   "num": "E41",
+   "titre": "Exploitation du navire au niveau matelot",
+   "partie": "Épreuve E41",
+   "notions": [
+    {
+     "id": "mar31",
+     "titre": "Description et stabilité du navire",
+     "mots": "coque, tirant d'eau, stabilité"
+    },
+    {
+     "id": "mar32",
+     "titre": "Matelotage et entretien",
+     "mots": "nœud, cordage, apparaux"
+    },
+    {
+     "id": "mar33",
+     "titre": "Machines et énergie",
+     "mots": "moteur, refroidissement, électricité"
+    }
+   ]
+  },
+  {
+   "id": "mar4",
+   "num": "E50",
+   "titre": "Réglementation des activités maritimes et développement durable",
+   "partie": "Épreuve E50",
+   "notions": [
+    {
+     "id": "mar41",
+     "titre": "Le marin et son statut",
+     "mots": "rôle d'équipage, contrat, ENIM"
+    },
+    {
+     "id": "mar42",
+     "titre": "Réglementation des pêches et de la navigation",
+     "mots": "permis, licence, sécurité"
+    },
+    {
+     "id": "mar43",
+     "titre": "Protéger le milieu marin",
+     "mots": "pollution, déchet, MARPOL"
+    }
+   ]
+  }
+ ]
+}

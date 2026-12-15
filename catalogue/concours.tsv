@@ -62,3 +62,8 @@ secteurs	nom	site	rang	metier	mots	annales	retenir
 12	Écoles d'architecture	https://www.culture.gouv.fr/	2	Architecte	archi		
 32 33 07	Directeur d'hôpital (EHESP)	https://www.ehesp.fr/	3	Cadre de santé publique	ehesp	https://www.cng.sante.fr/candidats/concours/devenir-dh-d3s-ds/annales-rapports-jurys	
 01 02 03 43 14 15 11 12 16	X-ENS	https://banques-ecoles.fr/	1	Ingénieur, chercheur	polytechnique ens x cpge		
+CAP	CAP	https://eduscol.education.gouv.fr/5568/le-certificat-d-aptitude-professionnelle-cap	1	Métier qualifié	cap bep	https://lettres-histoire.ac-versailles.fr/spip.php?article1368
+BREVET	Brevet des collèges	https://www.education.gouv.fr/le-diplome-national-du-brevet-10613	1	Fin du collège	brevet dnb	https://www.apmep.fr/Annales-du-Brevet-des-colleges
+BAC	Baccalauréat	https://eduscol.education.gouv.fr/	1	Accès à l'enseignement supérieur	bac baccalaureat	https://www.sujetdebac.fr/ https://labolycee.org/ https://www.apmep.fr/Annales-Terminale-Generale
+BACPRO	Baccalauréat professionnel	https://eduscol.education.gouv.fr/	1	Technicien	bac-pro bac-professionnel	https://www.maths-sciences.fr/
+BTS	BTS	https://eduscol.education.gouv.fr/	1	Technicien supérieur	bts	https://www.apmep.fr/Annales-BTS

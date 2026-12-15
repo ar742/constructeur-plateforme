@@ -1,0 +1,92 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_electricien.html",
+  "titre": "Référentiel du CAP Électricien"
+ },
+ "chapitres": [
+  {
+   "id": "ele1",
+   "num": "EP1",
+   "titre": "Réalisation d'une installation",
+   "partie": "Coefficient 6",
+   "notions": [
+    {
+     "id": "ele11",
+     "titre": "Analyser les conditions de l'opération",
+     "mots": "dossier, plan, norme NF C 15-100"
+    },
+    {
+     "id": "ele12",
+     "titre": "Lire et tracer un schéma",
+     "mots": "schéma développé, unifilaire, architectural, va-et-vient"
+    },
+    {
+     "id": "ele13",
+     "titre": "Implanter, poser, raccorder",
+     "mots": "goulotte, gaine, tableau, câblage"
+    },
+    {
+     "id": "ele14",
+     "titre": "Organiser l'opération en sécurité",
+     "mots": "matériel, outillage, habilitation"
+    },
+    {
+     "id": "ele15",
+     "titre": "Contrôler son travail",
+     "mots": "continuité, conformité, finition"
+    }
+   ]
+  },
+  {
+   "id": "ele2",
+   "num": "EP2",
+   "titre": "Mise en service d'une installation",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "ele21",
+     "titre": "Régler et paramétrer",
+     "mots": "différentiel, thermostat, réseau communicant"
+    },
+    {
+     "id": "ele22",
+     "titre": "Vérifier les grandeurs",
+     "mots": "tension, isolement, terre, multimètre"
+    },
+    {
+     "id": "ele23",
+     "titre": "Valider le fonctionnement",
+     "mots": "essai, mise sous tension, client"
+    },
+    {
+     "id": "ele24",
+     "titre": "Protéger les personnes et les biens",
+     "mots": "disjoncteur, consignation"
+    }
+   ]
+  },
+  {
+   "id": "ele3",
+   "num": "EP3",
+   "titre": "Maintenance d'une installation",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "ele31",
+     "titre": "Diagnostiquer un dysfonctionnement",
+     "mots": "panne, mesure, hypothèse"
+    },
+    {
+     "id": "ele32",
+     "titre": "Remplacer un matériel",
+     "mots": "consignation, remplacement, déchet"
+    },
+    {
+     "id": "ele33",
+     "titre": "Renseigner et communiquer",
+     "mots": "compte rendu, fiche d'intervention"
+    }
+   ]
+  }
+ ]
+}

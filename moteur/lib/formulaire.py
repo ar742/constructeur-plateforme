@@ -48,18 +48,18 @@ def accueil(msg="", dom="", ban=""):
         voir = '<a class="bt" href="/site/%s/index.html">Voir le site</a>' % urllib.parse.quote(n) if (p.sortie / "index.html").exists() else ""
         suite = '<a class="bt" href="/p/%s/">Questionnaire</a>' % urllib.parse.quote(n)
         proj += '<div class="pr"><span><b>%s</b><br><span class="s">%s</span></span><span class="bts">%s%s</span></div>' % (e(n), "%d étapes faites sur %d" % (fait, len(ETAPES)) if fait else "%d liens, %d documents d'annales" % (len(p.table("ressources")), len(p.table("documents"))), suite, voir)
-    ex = "".join('<a class="bt" href="/exemple/%s">Voir un site d\'exemple</a> <span class="s">(%s)</span>' % (urllib.parse.quote(n), e(Projet(OUTIL / "exemples" / n).site()["nom"])) for n in exemples()[:1])
+    ex = " ".join('<a class="bt" href="/exemple/%s">%s</a>' % (urllib.parse.quote(n), e(Projet(OUTIL / "exemples" / n).site()["nom"])) for n in exemples())
     return gabarit("Constructeur de plateforme", """<h1>Construire un <em>site de ressources et d'annales</em></h1>
 <p class="s">Deux réponses suffisent : l'outil dresse l'état des lieux du domaine, propose matières, concours et sites, cherche et trie. Vos réponses restent sur cet ordinateur.</p>
-<p class="s">Pour les domaines de l'enseignement supérieur : ceux pour lesquels universités, classes préparatoires, écoles ou instituts publient en accès libre cours, exercices, examens ou annales.</p>%s%s
+<p class="s">Toutes les études conviennent — université, classe préparatoire, lycée, CAP, BTS, concours… — dès lors que des annales et des cours ou exercices sont publiés en accès libre.</p>%s%s
 <section><form method="post" action="/nouveau"><input type="hidden" name="jeton" value="%s">
-<label for="d">1. Domaine(s) d'études</label><textarea id="d" name="domaines" required placeholder="Ex. : Économie et géopolitique, prépa ECG">%s</textarea>
-<label for="b">2. Banque(s) ou type(s) de concours</label><textarea id="b" name="banques" placeholder="Ex. : BCE, Ecricome">%s</textarea>
+<label for="d">1. Domaine(s) d'études</label><textarea id="d" name="domaines" required placeholder="Ex. : Licence de droit — Prépa ECG — CAP boulanger">%s</textarea>
+<label for="b">2. Examen(s), banque(s) ou type(s) de concours</label><textarea id="b" name="banques" placeholder="Ex. : CRFPA — BCE, Ecricome — CAP">%s</textarea>
 <label>3. Qui cherche et classe ?</label><div class="md">
 <label><input type="radio" name="mode" value="seul" checked><span><b>Moi-même, sans Claude</b> — gratuit : l'outil cherche et trie seul (une dizaine de minutes), je réponds à quelques questions</span></label>
 <label><input type="radio" name="mode" value="claude"><span><b>Claude</b> — avec un abonnement payant : il cherche, lit, classe et rédige, je relis</span></label></div>
 <button>Commencer</button></form></section>%s""" % (
-        "<p>%s</p>" % ex if ex else "", '<section class="err">%s</section>' % e(msg) if msg else "", JETON, e(dom), e(ban), "<section><h2>Sites déjà commencés</h2>%s</section>" % proj if proj else ""))
+        "<p><span class=\"s\">Sites d'exemple :</span> %s</p>" % ex if ex else "", '<section class="err">%s</section>' % e(msg) if msg else "", JETON, e(dom), e(ban), "<section><h2>Sites déjà commencés</h2>%s</section>" % proj if proj else ""))
 
 
 def cree(p):

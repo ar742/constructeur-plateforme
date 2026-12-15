@@ -1,0 +1,66 @@
+titre: Calculs de tous les jours
+groupe: Mathématiques
+Q: Un article coûte 80 €. Une remise de 15 % est accordée. Le nouveau prix est :
++ 68 €
+- 65 €
+- 12 €
+- 92 €
+C: 15 % de 80 € font 12 € ; 80 − 12 = 68, soit 80 × 0,85.
+T: Retirer 15 %, c'est multiplier par 0,85.
+N: msc013
+Q: Sur un plan à l'échelle 1/50, un mur mesure 7 cm. Sa longueur réelle est :
++ 3,5 m
+- 35 m
+- 0,35 m
+- 1,4 m
+C: 7 × 50 = 350 cm, donc 3,5 m.
+N: msc013
+Q: Un prix hors taxe de 120 € supporte une TVA de 20 %. Le prix toutes taxes comprises est :
++ 144 €
+- 140 €
+- 124 €
+- 96 €
+C: 120 × 1,20 = 144.
+N: msc031 msc013
+Q: La solution de l'équation 3x + 5 = 20 est :
++ x = 5
+- x = 15
+- x = 25/3
+- x = 45
+C: 3x = 20 − 5 = 15, puis x = 15 ÷ 3 = 5.
+N: msc021
+Q: La moyenne des notes 8, 11, 14 et 15 est :
++ 12
+- 12,5
+- 11
+- 14
+C: 48 ÷ 4 = 12. La valeur 12,5 est la médiane : milieu de 11 et 14.
+N: msc051
+Q: Les deux côtés de l'angle droit d'un triangle mesurent 3 m et 4 m. Le troisième côté mesure :
++ 5 m
+- 7 m
+- 3,5 m
+- 25 m
+C: 3² + 4² = 25, dont la racine carrée est 5. Les maçons s'en servent pour tracer un angle droit.
+N: msc043
+Q: Un seau cylindrique a un rayon de 10 cm et une hauteur de 30 cm. Son volume vaut environ :
++ 9,4 L
+- 94 L
+- 3 L
+- 0,94 L
+C: π × 10² × 30 ≈ 9 425 cm³ ; 1 000 cm³ font 1 litre.
+N: msc042
+Q: Un capital de 1 000 € est placé six mois à 3 % par an, à intérêts simples. Les intérêts sont de :
++ 15 €
+- 30 €
+- 18 €
+- 180 €
+C: 1 000 × 0,03 = 30 € pour un an, donc 15 € pour une demi-année.
+N: msc032
+Q: On lance un dé équilibré à six faces. La probabilité d'obtenir un multiple de 3 est :
++ 1/3
+- 1/6
+- 1/2
+- 3
+C: Deux cas favorables (3 et 6) sur six : 2/6 = 1/3. Une probabilité ne dépasse jamais 1.
+N: msc052

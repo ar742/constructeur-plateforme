@@ -11,7 +11,8 @@ Elles viennent d'un site construit en près de 400 livraisons ; chacune répond 
 | Contrôle d'un lien : HEAD, puis GET avant de le déclarer cassé ; « refuse » (403) = à ouvrir soi-même, ce n'est pas un lien mort | moteur |
 | Un même document une seule fois par notion ; une adresse écartée (`ecartes.tsv`) ne revient jamais | moteur |
 | L'officiel prime sur tout miroir : sujet et rapport sur le site de la banque, du ministère ou du jury, sinon rien d'autre qu'un corrigé | toi |
-| Ordre de préférence : officiel, université ou école, professeur, revue, vidéo | toi |
+| Ordre de préférence : officiel (ministère, académies, jurys), université ou école, professeur, revue ou organisme professionnel, vidéo | toi |
+| Sujet blanc, copie d'un sujet : le dire dans `banque` (« Sujet blanc », « copie du sujet »), jamais « officiel » | toi |
 | Jamais un PDF (ni une adresse) portant le **nom complet d'un élève** : copies, travaux d'étudiants, listes d'admis | toi |
 | Jamais le recueil ou le manuel numérisé d'un éditeur ; un site qui demande d'être retiré l'est le jour même | toi |
 | Tri par **contenu** : ouvrir le document, lire le texte, puis le classer. Un titre de page ment souvent | toi |

@@ -1,0 +1,64 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_PPB.html",
+  "titre": "Référentiel du CAP Propreté et prévention des biocontaminations"
+ },
+ "chapitres": [
+  {
+   "id": "pro1",
+   "num": "EP1",
+   "titre": "Techniques de nettoyage et de remise en état",
+   "partie": "Coefficient 9",
+   "notions": [
+    {
+     "id": "pro11",
+     "titre": "Entretien courant",
+     "mots": "dépoussiérage, lavage manuel, sanitaires"
+    },
+    {
+     "id": "pro12",
+     "titre": "Remise en état des sols",
+     "mots": "décapage, spray, monobrosse, autolaveuse"
+    },
+    {
+     "id": "pro13",
+     "titre": "Vitrerie et surfaces",
+     "mots": "vitre, raclette, surface verticale"
+    },
+    {
+     "id": "pro14",
+     "titre": "Produits et matériels",
+     "mots": "détergent, pH, dosage, fiche de données de sécurité"
+    }
+   ]
+  },
+  {
+   "id": "pro2",
+   "num": "EP2",
+   "titre": "Qualité des prestations et maîtrise des risques",
+   "partie": "Coefficient 7",
+   "notions": [
+    {
+     "id": "pro21",
+     "titre": "Bionettoyage",
+     "mots": "désinfection, micro-organisme, zone à risque"
+    },
+    {
+     "id": "pro22",
+     "titre": "Contrôler la qualité",
+     "mots": "autocontrôle, cahier des charges"
+    },
+    {
+     "id": "pro23",
+     "titre": "Organiser son intervention",
+     "mots": "planning, chariot, plan de prévention"
+    },
+    {
+     "id": "pro24",
+     "titre": "Environnement et déchets",
+     "mots": "tri, déchet d'activités de soins, écogeste"
+    }
+   ]
+  }
+ ]
+}

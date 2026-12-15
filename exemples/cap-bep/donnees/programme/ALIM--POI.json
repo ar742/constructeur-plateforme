@@ -1,0 +1,64 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/b224.html",
+  "titre": "Référentiel du CAP Poissonnier écailler"
+ },
+ "chapitres": [
+  {
+   "id": "poi1",
+   "num": "EP1",
+   "titre": "Organisation et préparation",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "poi11",
+     "titre": "Approvisionner",
+     "mots": "criée, espèce, zone de pêche, saison, taille minimale"
+    },
+    {
+     "id": "poi12",
+     "titre": "Contrôler la fraîcheur",
+     "mots": "réception, température, glace, traçabilité"
+    },
+    {
+     "id": "poi13",
+     "titre": "Monter et présenter un étal",
+     "mots": "glaçage, agencement, étiquetage"
+    },
+    {
+     "id": "poi14",
+     "titre": "Sciences et gestion appliquées",
+     "mots": "hygiène, allergène, prix, marge"
+    }
+   ]
+  },
+  {
+   "id": "poi2",
+   "num": "EP2",
+   "titre": "Transformation des produits",
+   "partie": "Coefficient 6",
+   "notions": [
+    {
+     "id": "poi21",
+     "titre": "Habiller et fileter",
+     "mots": "écailler, éviscérer, filet, darne"
+    },
+    {
+     "id": "poi22",
+     "titre": "Coquillages et crustacés",
+     "mots": "huître, plateau de fruits de mer, cuisson"
+    },
+    {
+     "id": "poi23",
+     "titre": "Préparations traiteur de la mer",
+     "mots": "terrine, brochette, marinade"
+    },
+    {
+     "id": "poi24",
+     "titre": "Vendre et conseiller",
+     "mots": "client, recette, emballage"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_crem_from.html",
+  "titre": "Référentiel du CAP Crémier-fromager"
+ },
+ "chapitres": [
+  {
+   "id": "cre1",
+   "num": "EP1",
+   "titre": "Approvisionnement, stockage et mise en valeur des fromages et des produits laitiers",
+   "partie": "Coefficient 7",
+   "notions": [
+    {
+     "id": "cre11",
+     "titre": "Réceptionner et contrôler les produits laitiers",
+     "mots": "livraison, DLC, traçabilité"
+    },
+    {
+     "id": "cre12",
+     "titre": "Connaître les fromages et les laits",
+     "mots": "pâte pressée, pâte persillée, AOP, affinage"
+    },
+    {
+     "id": "cre13",
+     "titre": "Entretenir et affiner",
+     "mots": "cave, humidité, retournement, croûte"
+    },
+    {
+     "id": "cre14",
+     "titre": "Découper et emballer",
+     "mots": "fil, portion, plateau"
+    },
+    {
+     "id": "cre15",
+     "titre": "Sciences appliquées et environnement économique",
+     "mots": "lait, ferment, prix, marge"
+    }
+   ]
+  },
+  {
+   "id": "cre2",
+   "num": "EP2",
+   "titre": "Commercialisation des fromages et des produits laitiers",
+   "partie": "Coefficient 7",
+   "notions": [
+    {
+     "id": "cre21",
+     "titre": "Point de vente",
+     "mots": "mise en place, étiquetage, argumentation"
+    },
+    {
+     "id": "cre22",
+     "titre": "Vendre et conseiller",
+     "mots": "client, accord, dégustation"
+    },
+    {
+     "id": "cre23",
+     "titre": "Poste fromage en restaurant",
+     "mots": "chariot, plateau, service"
+    },
+    {
+     "id": "cre24",
+     "titre": "Spécialités fromagères",
+     "mots": "préparation, fromage garni, raclette"
+    }
+   ]
+  }
+ ]
+}

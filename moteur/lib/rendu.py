@@ -22,13 +22,30 @@ ICONES = {
     "arbre": '<path class="il-k" d="M33 15L21 32l-7 18M21 32l6 18M33 15l12 17-6 18M45 32l7 18"/><circle class="il-p" cx="33" cy="15" r="4"/><circle class="il-p" cx="21" cy="32" r="4"/><circle class="il-p" cx="45" cy="32" r="4"/>',
     "croix": '<path class="il-k" d="M26 13h14v13h13v14H40v13H26V40H13V26h13z"/>',
     "tete": '<path class="il-k" d="M44 53V42c5-4 6-9 6-13 0-9-7-16-17-16s-16 7-16 15l-5 10h6v7c0 3 2 4 5 4h3v4"/><path class="il-k" d="M27 29c0-9 13-9 13 0 0 5-6 5-6 9"/>',
+    "toque": '<path class="il-k" d="M21 36c-9-1-11-14-1-16 2-8 24-8 26 0 10 2 8 15-1 16v15H21zM21 44h24"/>',
+    "outil": '<path class="il-k" d="M14 20h24v10H14zM26 30v22M38 22l10-6v18l-10-6"/>',
+    "ciseaux": '<circle class="il-k" cx="20" cy="47" r="6"/><circle class="il-k" cx="46" cy="47" r="6"/><path class="il-k" d="M23 42L44 13M43 42L22 13"/>',
+    "fleur": '<circle class="il-p" cx="33" cy="25" r="4"/><circle class="il-k" cx="33" cy="16" r="5"/><circle class="il-k" cx="42" cy="22" r="5"/><circle class="il-k" cx="39" cy="33" r="5"/><circle class="il-k" cx="27" cy="33" r="5"/><circle class="il-k" cx="24" cy="22" r="5"/><path class="il-k" d="M33 38v17M33 49c4-6 9-7 13-7"/>',
+    "ancre": '<circle class="il-k" cx="33" cy="17" r="5"/><path class="il-k" d="M33 22v31M24 29h18M14 38c2 10 10 15 19 15s17-5 19-15M14 38l-3 6M14 38l6 4M52 38l3 6M52 38l-6 4"/>',
+    "maison": '<path class="il-k" d="M11 33l22-19 22 19M17 29v24h32V29M28 53V39h10v14"/>',
+    "voiture": '<path class="il-k" d="M11 43V33l6-2 6-11h19l8 11 5 2v10zM19 31h28"/><circle class="il-k" cx="21" cy="44" r="5"/><circle class="il-k" cx="45" cy="44" r="5"/>',
+    "panier": '<path class="il-k" d="M12 27h42l-5 25H17zM22 27l7-13M44 27l-7-13M26 34v11M33 34v11M40 34v11"/>',
+    "eclair": '<polygon class="il-k" points="37,11 18,37 31,37 28,55 48,28 35,28"/>',
+    "goutte": '<path class="il-k" d="M33 12c9 12 15 19 15 27a15 15 0 0 1-30 0c0-8 6-15 15-27zM25 40a8 8 0 0 0 8 8"/>',
+    "route": '<path class="il-k" d="M25 12L12 54M41 12l13 42M33 14v7M33 28v8M33 43v10"/>',
+    "flocon": '<path class="il-k" d="M33 11v44M14 22l38 22M14 44l38-22M28 15l5 5 5-5M28 51l5-5 5 5"/>',
     "etoile": '<polygon class="il-k" points="33,12 39,27 55,28 43,38 47,54 33,45 19,54 23,38 11,28 27,27"/>',
 }
 TEINTES = ["var(--accent)", "var(--bq-petrole)", "var(--gold)", "var(--bq-violet)", "var(--green)", "var(--bq-bleu)", "var(--bq-rose)", "var(--bq-brun)"]
 
 
 def vignettes(domaines):
-    s = ""
+    s, vues = "", {}
+    for d in domaines if len(domaines) > 8 else []:      # beaucoup de matières : huit dessins différents, pris d'un bout à l'autre de la liste
+        vues.setdefault(d.get("icone", ""), d)
+    if len(vues) > 8:
+        L = list(vues.values())
+        domaines = [L[i * (len(L) - 1) // 7] for i in range(8)]
     for i, d in enumerate(domaines[:8]):
         s += ('<svg viewBox="0 0 66 66" focusable="false"><rect width="66" height="66" rx="14" style="fill:%s"/>%s</svg>'
               % (TEINTES[i % len(TEINTES)], ICONES.get(d.get("icone", ""), ICONES["livre"])))

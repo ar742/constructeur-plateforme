@@ -1,0 +1,82 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_CA.html",
+  "titre": "Référentiel du CAP Carrossier automobile"
+ },
+ "chapitres": [
+  {
+   "id": "crs1",
+   "num": "EP1",
+   "titre": "Intervention et réparation sur élément",
+   "partie": "Coefficient 7",
+   "notions": [
+    {
+     "id": "crs11",
+     "titre": "Collecter les informations",
+     "mots": "ordre de réparation, méthode constructeur"
+    },
+    {
+     "id": "crs12",
+     "titre": "Déposer et reposer les éléments amovibles",
+     "mots": "pare-chocs, aile, porte, garnissage"
+    },
+    {
+     "id": "crs13",
+     "titre": "Remettre en forme",
+     "mots": "débosselage, planage, tôle"
+    },
+    {
+     "id": "crs14",
+     "titre": "Réparer les matières plastiques",
+     "mots": "composite, soudure plastique, collage"
+    },
+    {
+     "id": "crs15",
+     "titre": "Contrôler la qualité",
+     "mots": "jeu, affleurement"
+    }
+   ]
+  },
+  {
+   "id": "crs2",
+   "num": "EP2",
+   "titre": "Préparation des fonds et des surfaces",
+   "partie": "Coefficient 3",
+   "notions": [
+    {
+     "id": "crs21",
+     "titre": "Préparer la surface",
+     "mots": "ponçage, mastic, grain"
+    },
+    {
+     "id": "crs22",
+     "titre": "Appliquer les apprêts",
+     "mots": "apprêt, masquage, pistolet"
+    },
+    {
+     "id": "crs23",
+     "titre": "Santé, sécurité, environnement",
+     "mots": "solvant, masque, déchet"
+    }
+   ]
+  },
+  {
+   "id": "crs3",
+   "num": "EP3",
+   "titre": "Intervention sur les inamovibles et les vitrages",
+   "partie": "Coefficient 5",
+   "notions": [
+    {
+     "id": "crs31",
+     "titre": "Remplacer un élément de structure",
+     "mots": "dépointage, soudure par points, marbre"
+    },
+    {
+     "id": "crs32",
+     "titre": "Mettre en conformité un vitrage",
+     "mots": "pare-brise, collage, réparation d'impact"
+    }
+   ]
+  }
+ ]
+}

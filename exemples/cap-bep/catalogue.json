@@ -1,0 +1,13 @@
+{
+ "nom": "CAP et BEP",
+ "note": "44 métiers et les matières générales, annales, outils et QCM",
+ "reconnaitre": "cap bep petite-enfance aepe certificat-d-aptitude-professionnelle",
+ "communs": [
+  "FRA",
+  "HGE",
+  "MSC",
+  "PSE",
+  "ANG",
+  "ART"
+ ]
+}

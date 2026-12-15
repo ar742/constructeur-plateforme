@@ -11,7 +11,7 @@ from .rendu import e, markdown, md_fichier, page, vignettes
 
 NOMS = {"enonce": "Énoncé", "rapport": "Rapport", "methode": "Méthodes", "corrige": "Corrigé", "video": "▶ Vidéo", "info": "Infos", "autre": "Document"}
 ORDRE = list(NOMS)
-TYPES_LIB = {"officiel": ("Concours, jurys et institutions", "Ils publient leurs propres programmes, épreuves et rapports : ce sont les sources de référence."),
+TYPES_LIB = {"officiel": ("Concours, examens et institutions", "Ils publient leurs propres programmes, épreuves et rapports : ce sont les sources de référence."),
              "universite": ("Universités et établissements", "Cours et documents mis en ligne par des universités, des écoles ou des lycées."),
              "professeur": ("Professeurs", "Cours, exercices et corrigés publiés par des enseignants sur leur propre site."),
              "video": ("Vidéos", "Chaînes et vidéos d'enseignement."),
@@ -26,7 +26,7 @@ TEXTES = {
     "p2_surtitre": "Annales des concours", "p2_titre": "<em>Annales</em> des concours", "p2_nom": "Annales des concours",
     "p2_chapeau": "Énoncés officiels, corrigés et rapports de jury, classés par notion du programme ou par année.",
     "avertissement": "<strong>Avant de cliquer.</strong> Ces pages recensent des ressources triées par notion et par épreuve. Ne constituant pas un programme de travail, elles laissent au cours et aux travaux dirigés leur rôle de référence : <em>un index se consulte quand on a une question ; il ne se parcourt pas.</em>",
-    "filiere": "Filière", "domaine": "Domaine", "banque": "Banque",
+    "filiere": "Filière", "domaine": "Domaine", "banque": "Banque", "vue_ecrits": "Écrits", "sujets_de": "de concours",
     "mention": "Ce site n'héberge aucun des documents recensés : il renvoie par des liens vers les sites qui les publient, qui en gardent tous les droits. Ce référencement n'emporte ni partenariat ni approbation de leur part. Un auteur peut demander le retrait d'un lien.",
 }
 UTILISATION = """titre: Bien utiliser ces plateformes
@@ -52,7 +52,7 @@ Les documents viennent d'abord des sites officiels, puis des universités et ét
 
 ## Concordances entre notions et annales
 
-Chaque rattachement d'une épreuve à une notion résulte de la lecture de l'énoncé, jamais d'une simple recherche de mot-clé. Il a été établi à l'aide d'une intelligence artificielle : une erreur reste possible.
+{concordances}
 
 ## Contrôle des liens
 
@@ -69,6 +69,10 @@ class Generateur:
         self.p = projet
         self.site = projet.site()
         self.t = dict(TEXTES, **self.site.get("textes", {}))
+        auto = "sans_notion_auto" in projet.etat()      # rattachements faits par l'outil seul, d'après le vocabulaire : le site le dit
+        self.t.setdefault("concordances", "Concordances établies par un programme, d'après le vocabulaire des énoncés" if auto else "Concordances établies par lecture des énoncés, à l'aide d'une intelligence artificielle")
+        self.ecr = " écrites" if self.t["vue_ecrits"] == "Écrits" else ""
+        self.rap = ", rapports de jury" if any(o["nature"] == "rapport" for o in projet.table("documents")) else ""
         self.progs = projet.programmes(self.site)
         self.fil = {f["id"]: f for f in self.site["filieres"]}
         self.dom = {d["id"]: d for d in self.site["domaines"]}
@@ -141,7 +145,8 @@ class Generateur:
         site = {"filieres": [{k: f[k] for k in ("id", "nom", "court", "inclut") if k in f} for f in s["filieres"]],
                 "domaines": [{k: d[k] for k in ("id", "nom", "moyen", "court") if k in d} for d in s["domaines"]],
                 "banques": [{k: b[k] for k in ("id", "nom", "court", "couleur") if k in b} for b in s["banques"]],
-                "types": s["types_ressources"], "vueNotion": bool(self.conc), "defaut": s.get("filiere_annales", "")}
+                "types": s["types_ressources"], "vueNotion": bool(self.conc), "defaut": s.get("filiere_annales", ""),
+                "ecrits": self.t["vue_ecrits"], "banque": self.t["banque"], "conc": self.t["concordances"]}
         prog = {}
         for (f, d), pr in self.progs.items():
             off = pr.get("officiel") or {}
@@ -191,13 +196,14 @@ class Generateur:
 <div class="field domField" id="domField"><span class="lab" id="dl">%s</span><div class="seg" id="domaine" role="group" aria-labelledby="dl"></div></div>
 <div class="prog-actions"><span class="count-pill" id="countPill"></span>
 <a class="prog-off" id="progOff" target="_blank" rel="noopener" hidden><span class="lg">Programme officiel</span><span class="ct">Programme</span> <span class="po-ext">↗</span></a>
-%s%s<button type="button" class="prog-off" id="btnEcrits" aria-expanded="false" hidden><span class="lg">Analyse des écrits</span><span class="ct">Écrits</span></button>
+%s%s<button type="button" class="prog-off" id="btnEcrits" aria-expanded="false" hidden><span class="lg">Analyse des %s</span><span class="ct">%s</span></button>
 <button type="button" class="prog-off" id="btnOraux" aria-expanded="false" hidden><span class="lg">Synthèse des oraux</span><span class="ct">Oraux</span></button>
 </div></div></div>
 <main class="vive"><div class="legend">%s</div><div id="content"></div><noscript><p>Cette page nécessite JavaScript.</p></noscript></main></div>
 <aside id="volet" hidden aria-label="Analyse des épreuves"></aside>
 %s""" % (e(t["filiere"]), e(t["domaine"]), '<a class="prog-off" id="versAnnales" href="annales.html">Annales</a>\n' if self.eps else "",
           '<a class="prog-off" id="versChapitres" href="chapitres/index.html"><span class="lg">Annales par chapitre</span><span class="ct">Par chapitre</span></a>\n' if self.conc else "",
+          "écrits" if self.ecr else "épreuves", e(t["vue_ecrits"]),
           "".join('<span><span class="dot" style="--c:var(--%s)"></span> %s</span>' % (e(x["couleur"]), e(x["nom"])) for x in s["types_ressources"] if any(o["type"] == x["id"] for o in self.res)),
           self.mention())
         self.poser("notions.html", page(s, "notions.html", "%s — %s" % (t["p1_nom"], s["nom"]), corps, t["p1_chapeau"],
@@ -216,11 +222,11 @@ class Generateur:
 <a class="prog-off" id="versEpreuves" href="epreuves/index.html">Par année</a>
 </div></div></div>
 <div class="filter-row"><div class="field"><label for="banque">%s</label><select id="banque"></select></div>
-<div class="field grow"><label for="recherche">Recherche</label><input id="recherche" type="search" placeholder="notion, banque, épreuve…" autocomplete="off" /></div>
+<div class="field grow"><label for="recherche">Recherche</label><input id="recherche" type="search" placeholder="notion, %s, épreuve…" autocomplete="off" /></div>
 <button type="button" class="filter-btn" id="effacer">Réinitialiser</button></div>
 <main class="vive"><div id="content"></div><noscript><p>Cette page nécessite JavaScript ; les <a href="epreuves/index.html">annales par année</a> s'en passent.</p></noscript></main>
 <aside id="volet" hidden aria-label="Analyse des épreuves"></aside>
-%s""" % (e(t["filiere"]), e(t["domaine"]), e(t["banque"]), self.mention())
+%s""" % (e(t["filiere"]), e(t["domaine"]), e(t["banque"]), e(t["banque"].lower()), self.mention())
         self.poser("annales.html", page(s, "annales.html", "%s — %s" % (t["p2_nom"], s["nom"]), corps, t["p2_chapeau"],
                    self.menu("annales", ret, [("Utilisation", "utilisation.html", "")] + self.infos_menu() + [("Notions", "notions.html", "")]),
                    "", e(t["p2_surtitre"]), t["p2_titre"], e(t["p2_chapeau"]), self.avert(), self.scripts("annales")))
@@ -263,7 +269,7 @@ class Generateur:
         for o in self.conc:
             par.setdefault(self.de_notion.get(o["chapitre"], o["chapitre"]), []).append(o)
         s = self.site
-        total = 0
+        total, de = 0, self.t["sujets_de"]
         index = ""
         for (f, d), pr in self.progs.items():
             li = ""
@@ -286,18 +292,18 @@ class Generateur:
                 lig = "".join('<tr><th scope="row">%s</th><td data-l="Épreuve">%s</td><td data-l="Sujet traité">%s</td><td data-l="Documents">%s</td></tr>' % (
                     e(self.titre_ep(o)), e(o["epreuve"]), e(" ; ".join(dict.fromkeys(x for x in th[o["id"]] if x)) or o["sujet"]), self.boutons(o)) for o in L)
                 ses = dict.fromkeys((o["banque"], ff, o["annee"]) for o in L if o["vue"] == "ecrits" for ff in self.fils_de(o)[:1])
-                desc = "%s (%s) : %d sujet%s de concours portant sur cette notion (%s, %s), avec énoncés, rapports et corrigés." % (
-                    c["titre"], self.dom[d]["nom"], len(L), "s" if len(L) > 1 else "", bqs, per)
+                desc = "%s (%s) : %d sujet%s %s portant sur cette notion (%s, %s), avec énoncés%s et corrigés." % (
+                    c["titre"], self.dom[d]["nom"], len(L), "s" if len(L) > 1 else "", de, bqs, per, self.rap.replace(" de jury", ""))
                 corps = """<main><section class="ens-panel"><h2>Cours, exercices et vidéos sur cette notion</h2><p>Les ressources rattachées à « %s » sont réunies dans <a href="../notions.html?f=%s&amp;d=%s&amp;c=%s">%s</a> (la page s'ouvre sur cette notion).%s</p></section>
-<section class="ens-panel"><h2>Sujets de concours portant sur cette notion</h2><p class="ens-sub">Concordances établies par analyse du contenu des énoncés (voir la <a href="../methodologie.html">méthodologie</a>).</p>
-<table class="ann-table"><thead><tr><th scope="col">Concours</th><th scope="col">Épreuve</th><th scope="col">Sujet traité</th><th scope="col">Documents</th></tr></thead><tbody>%s</tbody></table></section>
+<section class="ens-panel"><h2>Sujets %s portant sur cette notion</h2><p class="ens-sub">%s ; une erreur reste possible (voir la <a href="../methodologie.html">méthodologie</a>).</p>
+<table class="ann-table"><thead><tr><th scope="col">%s</th><th scope="col">Épreuve</th><th scope="col">Sujet traité</th><th scope="col">Documents</th></tr></thead><tbody>%s</tbody></table></section>
 %s</main>
 """ % (e(c["titre"]), e(f), e(d), e(cid), e(self.t["p1_nom"]),
-       (" Le chapitre comprend : " + e(" ; ".join(n["titre"] for n in c["notions"][:12])) + ".") if c.get("notions") else "", lig,
+       (" Le chapitre comprend : " + e(" ; ".join(n["titre"] for n in c["notions"][:12])) + ".") if c.get("notions") else "", e(de), e(self.t["concordances"]), "Concours" if de == "de concours" else e(self.t["banque"]), lig,
        '<section class="ens-panel"><h2>Ces épreuves, année par année</h2><ul class="year-list">%s</ul></section>\n' % "".join(
            '<li><a href="../%s">%s %s</a></li>' % (e(self.a_ses(b, ff, a)), e(self.bq[b]["nom"]), e(a)) for b, ff, a in ses) if ses else "")
                 ch = self.a_chap(cid)
-                self.poser(ch, page(s, ch, "%s — %s — sujets de concours" % (c["titre"], self.dom[d]["nom"]), corps, desc,
+                self.poser(ch, page(s, ch, "%s — %s — sujets %s" % (c["titre"], self.dom[d]["nom"], de), corps, desc,
                            self.menu("chap", ("Plateformes", "index.html#annales-par-chapitre", ""), [("↑ Notions", "notions.html", "Remonter à la plateforme")]),
                            "page", e(("%s · " % self.fil[f]["nom"] if len(self.fil) > 1 else "") + self.dom[d]["nom"]), "<em>%s</em>" % e(c["titre"]), e(desc)))
             if li:
@@ -308,8 +314,8 @@ class Generateur:
         self.nb_chapitres = total
         ch = "chapitres/index.html"
         self.poser(ch, page(s, ch, "Annales par chapitre du programme — %s" % s["nom"],
-                   '<main><div class="intro-notion"><p>Une fiche par chapitre du programme : elle réunit les sujets de concours qui portent sur ce chapitre. Concordances établies par lecture des énoncés (voir la <a href="../methodologie.html">méthodologie</a>). Pour les cours, exercices et vidéos, voir <a href="../notions.html">%s</a>.</p></div>%s</main>\n' % (e(self.t["p1_nom"]), index),
-                   "Sujets de concours classés par chapitre du programme.",
+                   '<main><div class="intro-notion"><p>Une fiche par chapitre du programme : elle réunit les sujets %s qui portent sur ce chapitre. %s ; une erreur reste possible (voir la <a href="../methodologie.html">méthodologie</a>). Pour les cours, exercices et vidéos, voir <a href="../notions.html">%s</a>.</p></div>%s</main>\n' % (e(de), e(self.t["concordances"]), e(self.t["p1_nom"]), index),
+                   "Sujets %s classés par chapitre du programme." % de,
                    self.menu("chap", ("Plateformes", "index.html#annales-par-chapitre", ""), [("↑ Notions", "notions.html", "")]),
                    "page", "Programme officiel", "<em>Annales</em> par chapitre du programme", e("%d fiches de chapitre, %d rattachements d'épreuves." % (total, len(self.conc)))))
 
@@ -354,14 +360,14 @@ class Generateur:
                         '<li><a href="../notions.html?f=%s&amp;d=%s&amp;c=%s">%s</a> <a class="lnk-sec" href="../%s">sujets sur cette notion</a></li>' % (
                             e(self.chap[c]["filiere"]), e(d), e(c), e(self.chap[c]["titre"]), e(self.a_chap(c))) for c in nots[d])) for d in self.ordre_dom if d in nots)
                     suj = any(o["sujet"] for o in L)
-                    corps = """<main><section class="ens-panel"><h2>Épreuves écrites</h2><table class="ann-table"><thead><tr><th scope="col">Épreuve</th><th scope="col">Domaine</th>%s<th scope="col">Documents</th></tr></thead><tbody>%s</tbody></table>
+                    corps = """<main><section class="ens-panel"><h2>Épreuves%s</h2><table class="ann-table"><thead><tr><th scope="col">Épreuve</th><th scope="col">Domaine</th>%s<th scope="col">Documents</th></tr></thead><tbody>%s</tbody></table>
 <p class="ens-sub">Les documents s'ouvrent sur les sites qui les publient.</p></section>
 %s<section class="ens-panel"><h2>Autres sessions</h2><ul class="year-list">%s</ul></section></main>
-""" % ('<th scope="col">Sujet</th>' if suj else "", "".join('<tr><th scope="row"><a href="../annales.html?f=%s&amp;d=%s&amp;e=%s">%s</a></th><td data-l="Domaine">%s</td>%s<td data-l="Documents">%s</td></tr>' % (
+""" % (self.ecr, '<th scope="col">Sujet</th>' if suj else "", "".join('<tr><th scope="row"><a href="../annales.html?f=%s&amp;d=%s&amp;e=%s">%s</a></th><td data-l="Domaine">%s</td>%s<td data-l="Documents">%s</td></tr>' % (
                         e(f), e((self.doms_de(o) or [""])[0]), e(o["id"]), e(o["epreuve"] or self.bq[b]["nom"]), e(", ".join(self.dom[d].get("moyen") or self.dom[d]["nom"] for d in self.doms_de(o))), '<td data-l="Sujet">%s</td>' % e(o["sujet"]) if suj else "", self.boutons(o)) for o in L),
-                       '<section class="ens-panel"><h2>Notions du programme abordées</h2><p class="ens-sub">Concordances établies par analyse des énoncés (voir la <a href="../methodologie.html">méthodologie</a>).</p>%s</section>\n' % h_not if h_not else "",
+                       '<section class="ens-panel"><h2>Notions du programme abordées</h2><p class="ens-sub">%s (voir la <a href="../methodologie.html">méthodologie</a>).</p>%s</section>\n' % (e(self.t["concordances"]), h_not) if h_not else "",
                        "".join('<li><a href="%s">%s</a></li>' % (e(self.a_ses(b, f, x).split("/")[-1]), e(x)) for x in ans if x != a) or "<li>—</li>")
-                    desc = "Épreuves écrites %s %s : %s. Énoncés, rapports de jury et corrigés." % (nb, a, ", ".join(o["epreuve"] for o in L)[:180])
+                    desc = "Épreuves%s %s %s : %s. Énoncés%s et corrigés." % (self.ecr, nb, a, ", ".join(o["epreuve"] for o in L)[:180], self.rap)
                     self.poser(ch, page(s, ch, "Annales %s %s" % (nb, a), corps, desc, self.menu("ep", ret, [("↑ Annales", "annales.html", "Remonter à la plateforme")]),
                                "page", '<a href="%s">%s</a> · %s' % (e(hub.split("/")[-1]), e(nb), e(a)), "<em>Annales %s %s</em>" % (e(nb), e(a)), e(desc)))
                 # page de banque : épreuve par épreuve
@@ -374,19 +380,19 @@ class Generateur:
                     '<section class="ens-panel" id="a-%s"><h2>%s</h2><table class="ann-table"><thead><tr><th scope="col">Session</th>%s<th scope="col">Documents</th></tr></thead><tbody>%s</tbody></table></section>\n' % (
                         slug(n), e(n), '<th scope="col">Sujet</th>' if any(o["sujet"] for o in fam[n]) else "", "".join('<tr><th scope="row"><a href="%s">%s</a></th>%s<td data-l="Documents">%s</td></tr>' % (
                             e(self.a_ses(b, f, o["annee"]).split("/")[-1]), e(o["annee"]), '<td data-l="Sujet">%s</td>' % e(o["sujet"]) if any(y["sujet"] for y in fam[n]) else "", self.boutons(o)) for o in fam[n])) for n in sorted(fam, key=lambda n: cle[n])) + "</main>\n"
-                desc = "Toutes les épreuves écrites %s (%s), épreuve par épreuve : énoncés, rapports de jury et corrigés." % (nb, per)
+                desc = "Toutes les épreuves%s %s (%s), épreuve par épreuve : énoncés%s et corrigés." % (self.ecr, nb, per, self.rap)
                 self.poser(hub, page(s, hub, "Annales %s (%s)" % (nb, per), corps, desc, self.menu("ep", ret, [("↑ Annales", "annales.html", "")]),
                            "page", e("%s · %s" % (nb, per)), "<em>Annales %s</em>" % e(nb), e(desc)))
             idx += '<section class="ens-panel" id="a-%s">%s%s</section>\n' % (e(f), "<h2>%s</h2>" % e(nf) if nf else "", bloc)
         ch = "epreuves/index.html"
-        self.poser(ch, page(s, ch, "%s par année — %s" % (self.t["p2_nom"], s["nom"]), '<main><div class="intro-notion"><p>Une page par session et une page par banque, épreuve par épreuve. Pour chercher par notion ou consulter les oraux, voir <a href="../annales.html">%s</a>.</p></div>%s</main>\n' % (e(self.t["p2_nom"]), idx),
-                   "Annales par banque, épreuve et année.", self.menu("ep", ret, [("↑ Annales", "annales.html", "")]), "page", "Écrits", "<em>Annales</em> par filière et année" if len(self.fil) > 1 else "<em>Annales</em> par année",
-                   e("%d épreuves écrites, %d sessions." % (len(ecr), self.nb_sessions))))
+        self.poser(ch, page(s, ch, "%s par année — %s" % (self.t["p2_nom"], s["nom"]), '<main><div class="intro-notion"><p>Une page par session et une page par %s, épreuve par épreuve. Pour chercher par notion%s, voir <a href="../annales.html">%s</a>.</p></div>%s</main>\n' % (e(self.t["banque"].lower()), " ou consulter les oraux" if any(o["vue"] == "oraux" for o in self.ep.values()) else "", e(self.t["p2_nom"]), idx),
+                   "Annales par banque, épreuve et année.", self.menu("ep", ret, [("↑ Annales", "annales.html", "")]), "page", e(self.t["vue_ecrits"]), "<em>Annales</em> par %s et année" % e(self.t["filiere"].lower()) if len(self.fil) > 1 else "<em>Annales</em> par année",
+                   e("%d épreuves%s, %d sessions." % (len(ecr), self.ecr, self.nb_sessions))))
 
     # ── informations ──
     def lire_infos(self):
         self.infos = []
-        textes = {"utilisation": UTILISATION, "methodologie": METHODOLOGIE}
+        textes = {"utilisation": UTILISATION, "methodologie": METHODOLOGIE.replace("{concordances}", self.t["concordances"] + ". Une erreur reste possible.")}
         d = self.p.donnees / "infos"
         if d.is_dir():
             for f in sorted(d.glob("*.md")):
@@ -426,7 +432,7 @@ class Generateur:
                 e(b["nom"]), e(o["evenement"]), e(quand), e(b.get("couleur", "gris")), 100 * (o["d"] - deb).days / tot, 100 * ((o["f"] - o["d"]).days + 1) / tot)
             tab += '<tr><th scope="row">%s</th><td data-l="Étape">%s</td><td data-l="Dates">%s</td><td data-l="Source">%s</td></tr>' % (
                 e(b["nom"]), e(o["evenement"]), e(quand), '<a href="%s" target="_blank" rel="noopener">site officiel</a>' % e(o["url"]) if o["url"] else "")
-        return '<div class="cal"><div class="cal-mois">%s</div>%s</div><div class="tw"><table class="ann-table"><thead><tr><th scope="col">Banque</th><th scope="col">Étape</th><th scope="col">Dates</th><th scope="col">Source</th></tr></thead><tbody>%s</tbody></table></div>' % (mois, h, tab)
+        return '<div class="cal"><div class="cal-mois">%s</div>%s</div><div class="tw"><table class="ann-table"><thead><tr><th scope="col">%s</th><th scope="col">Étape</th><th scope="col">Dates</th><th scope="col">Source</th></tr></thead><tbody>%s</tbody></table></div>' % (mois, h, e(self.t["banque"]), tab)
 
     def pages_infos(self):
         for i in self.infos:
@@ -542,8 +548,8 @@ class Generateur:
         corps = """<main><div class="qh"><h1>QCM d’entraînement</h1><span class="pils" id="qD"></span><span class="pils" id="qG"></span><span class="pils" id="qL"></span></div>
 <div class="lb-barre"><span class="pils"><button type="button" class="ok" id="qVal"></button><button type="button" id="qRaz">Effacer</button></span></div>
 <p class="q-st" id="qSt"></p><div class="q-bilan" id="qBil" hidden></div><div class="q-grid" id="qGr"></div>
-<p class="q-st">Questions et corrections établies par une IA d’après les annales, rapports de jury et programmes recensés ; non officielles. Note d’une question : (bonnes cases cochées − mauvaises) / nombre de bonnes réponses, au moins 0.</p></main>
-"""
+<p class="q-st">Questions et corrections établies par une IA d’après les annales{RAP} et les programmes recensés ; non officielles. Note d’une question : (bonnes cases cochées − mauvaises) / nombre de bonnes réponses, au moins 0.</p></main>
+""".replace("{RAP}", self.rap.replace(", ", ", les "))
         self.poser("qcm.html", page(self.site, "qcm.html", "QCM d’entraînement — %s" % self.site["nom"], corps, "QCM d'entraînement corrigés.",
                    self.menu("qcm", ("↑ QCM", "index.html#qcm-entrainement", "")), "qcm",
                    scripts='<script src="donnees/qcm.js?v=%s"></script>\n<script src="js/commun.js?v=%s"></script>\n<script src="js/qcm.js?v=%s"></script>\n' % (v, v, v), pied=False))
@@ -594,9 +600,9 @@ class Generateur:
             carte("annales.html", "annales-des-concours", e(t["p2_nom"]), e(", ".join(n for k, n in (("enonce", "Énoncés"), ("corrige", "corrigés"), ("rapport", "rapports de jury"), ("video", "vidéos")) if k in nat) + "."),
                   e(" · ".join(b["nom"] for b in s["banques"] if any(o["banque"] == b["id"] for o in self.eps))))
         if self.conc:
-            carte("chapitres/index.html", "annales-par-chapitre", 'Annales par chapitre <span class="outil-m">%d fiches</span>' % self.nb_chapitres, "Sujets de concours par notion du programme.")
+            carte("chapitres/index.html", "annales-par-chapitre", 'Annales par chapitre <span class="outil-m">%d fiches</span>' % self.nb_chapitres, "Sujets %s par notion du programme." % self.t["sujets_de"])
         if getattr(self, "nb_sessions", 0):
-            carte("epreuves/index.html", "annales-par-filiere", 'Annales par %sannée <span class="outil-m">%d sessions</span>' % ("filière et " if len(self.fil) > 1 else "", self.nb_sessions), "Sujets, rapports et corrigés des écrits, par année ou épreuve par épreuve.")
+            carte("epreuves/index.html", "annales-par-filiere", 'Annales par %sannée <span class="outil-m">%d sessions</span>' % (e(t["filiere"].lower()) + " et " if len(self.fil) > 1 else "", self.nb_sessions), "Sujets%s et corrigés%s, par année ou épreuve par épreuve." % (self.rap.replace(" de jury", ""), " des écrits" if self.ecr else ""))
         outils = ""
         if self.labos:
             gr = {}
@@ -606,7 +612,7 @@ class Generateur:
                 '<div class="sous-cadre-a"><h3>%s</h3><ul>%s</ul></div>' % (e(g), "".join('<li><a href="%s">%s</a>%s</li>' % (e(self.adresse("labo:" + x["id"], "")), e(x["titre"]), " — " + e(x["description"]) if x.get("description") else "") for x in L)) for g, L in gr.items())
         qcm = ""
         if self.qcm:
-            qcm = '<aside class="cadre cadre-qcm large"><span class="repere-retour" id="qcm-entrainement"></span><h2>QCM d’entraînement</h2><p>Lots de questions sur les méthodes, les notions et les pièges des concours ; correction détaillée et renvois au programme.</p><ul>%s</ul></aside>' % "".join(
+            qcm = '<aside class="cadre cadre-qcm large"><span class="repere-retour" id="qcm-entrainement"></span><h2>QCM d’entraînement</h2><p>Lots de questions sur les méthodes, les notions et les pièges des épreuves ; correction détaillée et renvois au programme.</p><ul>%s</ul></aside>' % "".join(
                 '<li><strong>%s</strong> : %s</li>' % (e(x["nom"]), " · ".join('<a href="qcm.html?d=%s&amp;g=%d">%s</a>' % (e(x["d"]), i, e(g["g"])) for i, g in enumerate(x["g"]))) for x in self.qcm)
         corps = """<main style="max-width:none;padding:0;margin:0"><section class="accueil-cadres">
 %s<aside class="cadre cadre-infos large"><h2>Informations</h2><ul>%s</ul></aside>
@@ -615,7 +621,7 @@ class Generateur:
 %s
 </section></main>
 """ % ('<h2 class="groupe-titre">%s</h2>\n' % e(t["groupe"]) if t["groupe"] else "", li, "" if outils else " large", e(t["plateformes_texte"]), "".join(cartes), outils, qcm)
-        sur = t["accueil_surtitre"] or " · ".join(d[nom_d] for d in s["domaines"])
+        sur = t["accueil_surtitre"] or " · ".join([d[nom_d] for d in s["domaines"]] if len(s["domaines"]) < 13 else [f["nom"] for f in s["filieres"]] if len(s["filieres"]) > 2 else [d[nom_d] for d in s["domaines"][:10]] + ["…"])
         h1 = t["accueil_titre"] + (' <span class="h1-suite">%s</span>' % e(t["accueil_suite"]) if t["accueil_suite"] else "")
         pg = page(s, "index.html", "%s — %s" % (s["nom"], re.sub(r"<[^>]+>", "", t["accueil_titre"])), corps, t["accueil_texte"],
                   self.menu("index", None), "", e(sur), h1, e(t["accueil_texte"]))

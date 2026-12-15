@@ -1,0 +1,72 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_mit.html",
+  "titre": "Référentiel du CAP Monteur en installations thermiques"
+ },
+ "chapitres": [
+  {
+   "id": "the1",
+   "num": "EP1",
+   "titre": "Étude et préparation d'une intervention",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "the11",
+     "titre": "Lire plans et schémas de chauffage",
+     "mots": "schéma de principe, bitube, plan"
+    },
+    {
+     "id": "the12",
+     "titre": "Choisir générateurs et émetteurs",
+     "mots": "chaudière, pompe à chaleur, radiateur"
+    },
+    {
+     "id": "the13",
+     "titre": "Quantifier et organiser",
+     "mots": "nomenclature, métré, mode opératoire"
+    }
+   ]
+  },
+  {
+   "id": "the2",
+   "num": "EP2",
+   "titre": "Réalisation d'un ouvrage courant",
+   "partie": "Coefficient 8",
+   "notions": [
+    {
+     "id": "the21",
+     "titre": "Façonner et assembler les tubes",
+     "mots": "acier, cuivre, cintrage, soudage"
+    },
+    {
+     "id": "the22",
+     "titre": "Poser et raccorder les équipements",
+     "mots": "radiateur, collecteur, circulateur"
+    },
+    {
+     "id": "the23",
+     "titre": "Contrôler et mettre en service",
+     "mots": "remplissage, purge, pression, essai"
+    }
+   ]
+  },
+  {
+   "id": "the3",
+   "num": "EP3",
+   "titre": "Réalisation de travaux spécifiques",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "the31",
+     "titre": "Régulation et raccordement électrique",
+     "mots": "thermostat, vanne trois voies, sonde"
+    },
+    {
+     "id": "the32",
+     "titre": "Entretenir et dépanner",
+     "mots": "entretien, combustion, remplacement"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_MF.html",
+  "titre": "Référentiel du CAP Menuisier fabricant"
+ },
+ "chapitres": [
+  {
+   "id": "mef1",
+   "num": "EP1",
+   "titre": "Préparation de la fabrication",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "mef11",
+     "titre": "Décoder les données d'un ouvrage",
+     "mots": "plan, coupe, nomenclature, cotation"
+    },
+    {
+     "id": "mef12",
+     "titre": "Proposer des solutions techniques",
+     "mots": "assemblage, matériau, quincaillerie"
+    },
+    {
+     "id": "mef13",
+     "titre": "Traduire une solution en dessin",
+     "mots": "croquis, dessin, CAO, perspective"
+    },
+    {
+     "id": "mef14",
+     "titre": "Établir un débit matière",
+     "mots": "feuille de débit, panneau, rendement"
+    },
+    {
+     "id": "mef15",
+     "titre": "Compléter un processus de fabrication",
+     "mots": "gamme, phase, usinage"
+    }
+   ]
+  },
+  {
+   "id": "mef2",
+   "num": "EP2",
+   "titre": "Fabrication d'un ouvrage de menuiserie, agencement ou mobilier",
+   "partie": "Coefficient 12",
+   "notions": [
+    {
+     "id": "mef21",
+     "titre": "Organiser et sécuriser son poste",
+     "mots": "machine, EPI, aspiration"
+    },
+    {
+     "id": "mef22",
+     "titre": "Tracer et préparer les pièces",
+     "mots": "établissement, tracé, dégauchissage"
+    },
+    {
+     "id": "mef23",
+     "titre": "Usiner",
+     "mots": "toupie, scie à format, commande numérique, mortaise"
+    },
+    {
+     "id": "mef24",
+     "titre": "Assembler et finir",
+     "mots": "collage, serrage, ponçage, vernis"
+    },
+    {
+     "id": "mef25",
+     "titre": "Contrôler, conditionner, maintenir",
+     "mots": "qualité, stockage, affûtage"
+    }
+   ]
+  }
+ ]
+}

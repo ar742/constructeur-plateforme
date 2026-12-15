@@ -1,0 +1,44 @@
+{
+ "texte": "D'après les sujets de métropole de 2022 à 2025 : deux heures, dix points de lecture (cinq ou six questions) et dix points d'écriture.",
+ "conseils": [
+  {
+   "titre": "Lire le barème avant de répondre",
+   "texte": "Une question à 1 point attend un élément, une question à 3 points trois exemples tirés du texte ; le nombre d'éléments est souvent écrit dans la consigne.",
+   "epreuves": [
+    "fra-2025-nat",
+    "fra-2024-nat"
+   ]
+  },
+  {
+   "titre": "Comparer le texte et l'image",
+   "texte": "La dernière question de lecture rapproche les deux documents : points communs d'abord, différences ensuite.",
+   "epreuves": [
+    "fra-2025-nat",
+    "fra-2024-nat",
+    "fra-2022-nat"
+   ]
+  },
+  {
+   "titre": "Écrire vingt à trente lignes suivies",
+   "texte": "Récit d'une expérience (2025), rencontre imaginée (2024), dialogue avec un client (2023), choix argumenté (2022) : la forme change, la longueur non.",
+   "epreuves": [
+    "fra-2025-nat",
+    "fra-2024-nat",
+    "fra-2023-nat",
+    "fra-2022-nat"
+   ]
+  },
+  {
+   "titre": "Ne signer nulle part",
+   "texte": "Ni son nom, ni celui de l'établissement dans la rédaction : le sujet le rappelle chaque année.",
+   "epreuves": [
+    "fra-2025-nat"
+   ]
+  }
+ ],
+ "erreurs": [
+  "Recopier un passage sans répondre à la question posée.",
+  "Oublier l'un des deux documents.",
+  "Répondre en un mot quand la consigne demande de justifier."
+ ]
+}

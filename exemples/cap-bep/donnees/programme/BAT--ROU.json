@@ -1,0 +1,72 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_crau.html",
+  "titre": "Référentiel du CAP Constructeur de routes et d'aménagements urbains"
+ },
+ "chapitres": [
+  {
+   "id": "rou1",
+   "num": "EP1",
+   "titre": "Étude et préparation d'une intervention",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "rou11",
+     "titre": "Lire plans et profils",
+     "mots": "vue en plan, profil en long, coupe"
+    },
+    {
+     "id": "rou12",
+     "titre": "Quantifier matériaux et temps",
+     "mots": "métré, tonnage, enrobé, foisonnement"
+    },
+    {
+     "id": "rou13",
+     "titre": "Organiser et signaler le chantier",
+     "mots": "signalisation, réseau, DICT, sécurité"
+    }
+   ]
+  },
+  {
+   "id": "rou2",
+   "num": "EP2",
+   "titre": "Réalisation et contrôle d'un ouvrage courant",
+   "partie": "Coefficient 9",
+   "notions": [
+    {
+     "id": "rou21",
+     "titre": "Implanter et niveler",
+     "mots": "altitude, niveau, lunette, pente"
+    },
+    {
+     "id": "rou22",
+     "titre": "Terrasser et compacter",
+     "mots": "remblai, couche de forme, compacteur"
+    },
+    {
+     "id": "rou23",
+     "titre": "Mettre en œuvre chaussées et revêtements",
+     "mots": "enrobé, pavé, béton désactivé"
+    }
+   ]
+  },
+  {
+   "id": "rou3",
+   "num": "EP3",
+   "titre": "Réalisation de travaux spécifiques",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "rou31",
+     "titre": "Bordures, caniveaux, regards",
+     "mots": "bordure, joint, mortier"
+    },
+    {
+     "id": "rou32",
+     "titre": "Maçonneries et réparations",
+     "mots": "muret, tranchée, réfection"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_fleuriste.html",
+  "titre": "Référentiel du CAP Fleuriste"
+ },
+ "chapitres": [
+  {
+   "id": "fle1",
+   "num": "EP1",
+   "titre": "Préparation et confection d'une production florale",
+   "partie": "Coefficient 6",
+   "notions": [
+    {
+     "id": "fle11",
+     "titre": "Réceptionner et stocker les végétaux",
+     "mots": "livraison, hydratation, chambre froide"
+    },
+    {
+     "id": "fle12",
+     "titre": "Reconnaître les végétaux",
+     "mots": "botanique, nom latin, famille"
+    },
+    {
+     "id": "fle13",
+     "titre": "Bouquets",
+     "mots": "spirale, bouquet rond, liage"
+    },
+    {
+     "id": "fle14",
+     "titre": "Compositions et piquages",
+     "mots": "mousse, support, mariage, deuil"
+    },
+    {
+     "id": "fle15",
+     "titre": "Arts appliqués au métier",
+     "mots": "harmonie, couleur, croquis"
+    }
+   ]
+  },
+  {
+   "id": "fle2",
+   "num": "EP2",
+   "titre": "Vente, conseil et mise en valeur de l'offre",
+   "partie": "Coefficient 5",
+   "notions": [
+    {
+     "id": "fle21",
+     "titre": "Accueillir et conseiller",
+     "mots": "client, occasion, entretien de la plante"
+    },
+    {
+     "id": "fle22",
+     "titre": "Vendre et transmettre une commande",
+     "mots": "devis, livraison, commande à distance"
+    },
+    {
+     "id": "fle23",
+     "titre": "Mettre en valeur l'offre",
+     "mots": "vitrine, étal, étiquetage"
+    },
+    {
+     "id": "fle24",
+     "titre": "L'entreprise et son environnement",
+     "mots": "coefficient, marge, TVA"
+    }
+   ]
+  }
+ ]
+}

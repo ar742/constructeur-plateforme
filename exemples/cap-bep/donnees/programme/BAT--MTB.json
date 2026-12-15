@@ -1,0 +1,77 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_IMTB.html",
+  "titre": "Référentiel du CAP Interventions en maintenance technique des bâtiments"
+ },
+ "chapitres": [
+  {
+   "id": "mtb1",
+   "num": "EP1",
+   "titre": "Étude et préparation d'une intervention",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "mtb11",
+     "titre": "Lire un dossier technique",
+     "mots": "plan, notice, schéma"
+    },
+    {
+     "id": "mtb12",
+     "titre": "Diagnostiquer un dysfonctionnement",
+     "mots": "panne, cause, constat"
+    },
+    {
+     "id": "mtb13",
+     "titre": "Préparer l'intervention",
+     "mots": "matériau, outillage, quantité, sécurité"
+    }
+   ]
+  },
+  {
+   "id": "mtb2",
+   "num": "EP2",
+   "titre": "Réalisation et contrôle d'un ouvrage courant",
+   "partie": "Coefficient 9",
+   "notions": [
+    {
+     "id": "mtb21",
+     "titre": "Agencement, menuiserie, plâtrerie",
+     "mots": "porte, serrure, plaque de plâtre"
+    },
+    {
+     "id": "mtb22",
+     "titre": "Finitions",
+     "mots": "peinture, revêtement, carrelage"
+    },
+    {
+     "id": "mtb23",
+     "titre": "Électricité",
+     "mots": "prise, luminaire, disjoncteur"
+    },
+    {
+     "id": "mtb24",
+     "titre": "Plomberie, chauffage, ventilation",
+     "mots": "robinet, siphon, radiateur"
+    }
+   ]
+  },
+  {
+   "id": "mtb3",
+   "num": "EP3",
+   "titre": "Réalisation de travaux spécifiques",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "mtb31",
+     "titre": "Petits travaux et remplacements",
+     "mots": "réglage, remplacement, entretien"
+    },
+    {
+     "id": "mtb32",
+     "titre": "Rendre compte",
+     "mots": "fiche d'intervention, usager"
+    }
+   ]
+  }
+ ]
+}

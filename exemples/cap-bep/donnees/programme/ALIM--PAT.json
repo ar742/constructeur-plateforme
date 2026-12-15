@@ -1,0 +1,79 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_patis.html",
+  "titre": "Référentiel du CAP Pâtissier"
+ },
+ "chapitres": [
+  {
+   "id": "pat1",
+   "num": "EP1",
+   "titre": "Tour, petits fours secs et moelleux, gâteaux de voyage",
+   "partie": "Coefficient 8",
+   "notions": [
+    {
+     "id": "pat11",
+     "titre": "Réceptionner et stocker les produits",
+     "mots": "livraison, traçabilité, farine, beurre"
+    },
+    {
+     "id": "pat12",
+     "titre": "Organiser son poste et respecter l'hygiène",
+     "mots": "ordonnancement, HACCP, sécurité"
+    },
+    {
+     "id": "pat13",
+     "titre": "Crèmes",
+     "mots": "crème pâtissière, crème d'amandes, crème anglaise"
+    },
+    {
+     "id": "pat14",
+     "titre": "Pâtes",
+     "mots": "pâte feuilletée, pâte à choux, pâte sucrée, viennoiserie"
+    },
+    {
+     "id": "pat15",
+     "titre": "Petits fours, meringues, gâteaux de voyage",
+     "mots": "cake, madeleine, sablé"
+    },
+    {
+     "id": "pat16",
+     "titre": "Évaluer sa production",
+     "mots": "aspect, texture, rentabilité"
+    }
+   ]
+  },
+  {
+   "id": "pat2",
+   "num": "EP2",
+   "titre": "Entremets et petits gâteaux",
+   "partie": "Coefficient 7",
+   "notions": [
+    {
+     "id": "pat21",
+     "titre": "Organiser la production d'entremets",
+     "mots": "fiche technique, planning"
+    },
+    {
+     "id": "pat22",
+     "titre": "Garnitures et fonds",
+     "mots": "biscuit, génoise, mousse, croustillant"
+    },
+    {
+     "id": "pat23",
+     "titre": "Monter, garnir et glacer",
+     "mots": "bavarois, glaçage, congélation"
+    },
+    {
+     "id": "pat24",
+     "titre": "Décorer et valoriser",
+     "mots": "chocolat, écriture, thème, vente"
+    },
+    {
+     "id": "pat25",
+     "titre": "Mesurer le coût des produits",
+     "mots": "coût matière, prix de revient"
+    }
+   ]
+  }
+ ]
+}

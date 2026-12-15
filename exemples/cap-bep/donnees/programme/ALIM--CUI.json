@@ -1,0 +1,84 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_CUISINE.html",
+  "titre": "Référentiel du CAP Cuisine"
+ },
+ "chapitres": [
+  {
+   "id": "cui1",
+   "num": "EP1",
+   "titre": "Organisation de la production de cuisine",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "cui11",
+     "titre": "Réceptionner et stocker les denrées",
+     "mots": "livraison, bon de commande, température, DLC"
+    },
+    {
+     "id": "cui12",
+     "titre": "Collecter les informations et calculer les besoins",
+     "mots": "fiche technique, bon d'économat, mercuriale"
+    },
+    {
+     "id": "cui13",
+     "titre": "Planifier sa production",
+     "mots": "ordonnancement, tâche, marche en avant"
+    },
+    {
+     "id": "cui14",
+     "titre": "Hygiène et sécurité alimentaire",
+     "mots": "HACCP, micro-organisme, toxi-infection, nettoyage"
+    },
+    {
+     "id": "cui15",
+     "titre": "Produits, origines et garnitures",
+     "mots": "légume, viande, poisson, label"
+    },
+    {
+     "id": "cui16",
+     "titre": "L'entreprise et son environnement",
+     "mots": "restaurant, statut, coût matière"
+    }
+   ]
+  },
+  {
+   "id": "cui2",
+   "num": "EP2",
+   "titre": "Préparation et distribution de la production",
+   "partie": "Coefficient 13",
+   "notions": [
+    {
+     "id": "cui21",
+     "titre": "Organiser et entretenir son poste",
+     "mots": "plan de travail, désinfection"
+    },
+    {
+     "id": "cui22",
+     "titre": "Préparations préliminaires",
+     "mots": "habillage, taille, émincer, julienne"
+    },
+    {
+     "id": "cui23",
+     "titre": "Cuire",
+     "mots": "rôtir, sauter, braiser, pocher, griller"
+    },
+    {
+     "id": "cui24",
+     "titre": "Fonds, sauces et appareils",
+     "mots": "fond brun, liaison, émulsion"
+    },
+    {
+     "id": "cui25",
+     "titre": "Pâtes et desserts de cuisine",
+     "mots": "pâte brisée, crème, entremets"
+    },
+    {
+     "id": "cui26",
+     "titre": "Dresser, distribuer, communiquer",
+     "mots": "assiette, envoi, passe"
+    }
+   ]
+  }
+ ]
+}

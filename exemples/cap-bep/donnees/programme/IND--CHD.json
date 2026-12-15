@@ -1,0 +1,59 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_realisations_indus_chaudronnerie_soudage.html",
+  "titre": "Référentiel du CAP Réalisations industrielles en chaudronnerie ou soudage"
+ },
+ "chapitres": [
+  {
+   "id": "chd1",
+   "num": "EP1",
+   "titre": "Analyse et exploitation des données de fabrication",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "chd11",
+     "titre": "Décoder un dossier technique",
+     "mots": "plan, nomenclature, vue, cotation"
+    },
+    {
+     "id": "chd12",
+     "titre": "Préparer la fabrication",
+     "mots": "gamme, débit, développement"
+    },
+    {
+     "id": "chd13",
+     "titre": "Géométrie et traçage",
+     "mots": "tôle, cône, cylindre, intersection"
+    }
+   ]
+  },
+  {
+   "id": "chd2",
+   "num": "EP2",
+   "titre": "Configuration, réalisation et contrôle d'un ouvrage chaudronné",
+   "partie": "Coefficient 12",
+   "notions": [
+    {
+     "id": "chd21",
+     "titre": "Découper et conformer",
+     "mots": "cisaillage, plasma, roulage, pliage"
+    },
+    {
+     "id": "chd22",
+     "titre": "Souder",
+     "mots": "MAG, TIG, arc, qualification"
+    },
+    {
+     "id": "chd23",
+     "titre": "Assembler et contrôler",
+     "mots": "pointage, gabarit, tolérance, ressuage"
+    },
+    {
+     "id": "chd24",
+     "titre": "Sécurité et maintenance de premier niveau",
+     "mots": "fumées, EPI, consignation"
+    }
+   ]
+  }
+ ]
+}

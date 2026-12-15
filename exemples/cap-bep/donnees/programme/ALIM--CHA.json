@@ -1,0 +1,74 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_CT.html",
+  "titre": "Référentiel du CAP Charcuterie-traiteur"
+ },
+ "chapitres": [
+  {
+   "id": "cha1",
+   "num": "EP1",
+   "titre": "Préparation et réalisation de la production",
+   "partie": "Coefficient 11",
+   "notions": [
+    {
+     "id": "cha11",
+     "titre": "Préparer ses activités",
+     "mots": "bon de commande, fiche technique, matière première"
+    },
+    {
+     "id": "cha12",
+     "titre": "Découper et préparer les viandes",
+     "mots": "désossage, hachage, salage"
+    },
+    {
+     "id": "cha13",
+     "titre": "Saucisses, terrines, pâtés, jambons",
+     "mots": "embossage, cuisson, fumage"
+    },
+    {
+     "id": "cha14",
+     "titre": "Préparations traiteur",
+     "mots": "quiche, plat cuisiné, entrée froide, sauce"
+    },
+    {
+     "id": "cha15",
+     "titre": "Remettre en état les locaux",
+     "mots": "nettoyage, désinfection"
+    },
+    {
+     "id": "cha16",
+     "titre": "Présenter sa production",
+     "mots": "plateau, décor, argumentation"
+    }
+   ]
+  },
+  {
+   "id": "cha2",
+   "num": "EP2",
+   "titre": "Organisation et sécurisation de la production",
+   "partie": "Coefficient 7",
+   "notions": [
+    {
+     "id": "cha21",
+     "titre": "Réceptionner et stocker",
+     "mots": "livraison, température, traçabilité, DLC"
+    },
+    {
+     "id": "cha22",
+     "titre": "Hygiène et sciences appliquées",
+     "mots": "HACCP, micro-organisme, conservation, nitrite"
+    },
+    {
+     "id": "cha23",
+     "titre": "Organiser le travail",
+     "mots": "planning, marche en avant, matériel"
+    },
+    {
+     "id": "cha24",
+     "titre": "Résoudre un problème professionnel",
+     "mots": "non-conformité, sécurité, coût"
+    }
+   ]
+  }
+ ]
+}

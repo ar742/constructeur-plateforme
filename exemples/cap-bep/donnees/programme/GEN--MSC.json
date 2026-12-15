@@ -1,0 +1,241 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SP5-MEN-11-4-2019/61/9/spe629_annexe_1104619.pdf",
+  "titre": "Programme de mathématiques, CAP (2019)"
+ },
+ "chapitres": [
+  {
+   "id": "msc01",
+   "num": "1",
+   "titre": "Calculs numériques et proportionnalité",
+   "partie": "Mathématiques",
+   "notions": [
+    {
+     "id": "msc011",
+     "titre": "Nombres, fractions, puissances",
+     "mots": "arrondi, priorité, calcul, unité, conversion"
+    },
+    {
+     "id": "msc012",
+     "titre": "Repérage",
+     "mots": "graphique, coordonnées, axe, abscisse, ordonnée"
+    },
+    {
+     "id": "msc013",
+     "titre": "Proportionnalité, pourcentages, échelles",
+     "mots": "tableau, coefficient, échelle, produit en croix"
+    }
+   ]
+  },
+  {
+   "id": "msc02",
+   "num": "2",
+   "titre": "Équations et fonctions",
+   "partie": "Mathématiques",
+   "notions": [
+    {
+     "id": "msc021",
+     "titre": "Situations du premier degré",
+     "mots": "équation, inconnue, inéquation"
+    },
+    {
+     "id": "msc022",
+     "titre": "Notion de fonction",
+     "mots": "courbe, image, antécédent, fonction linéaire, fonction affine"
+    }
+   ]
+  },
+  {
+   "id": "msc03",
+   "num": "3",
+   "titre": "Calculs commerciaux et financiers (groupement 2)",
+   "partie": "Mathématiques",
+   "notions": [
+    {
+     "id": "msc031",
+     "titre": "Coûts, marges, prix",
+     "mots": "prix de vente, remise, TVA, hors taxe, bénéfice"
+    },
+    {
+     "id": "msc032",
+     "titre": "Intérêts simples et emprunts",
+     "mots": "intérêt, capital, taux, placement"
+    }
+   ]
+  },
+  {
+   "id": "msc04",
+   "num": "4",
+   "titre": "Géométrie (groupement 1)",
+   "partie": "Mathématiques",
+   "notions": [
+    {
+     "id": "msc041",
+     "titre": "Figures planes",
+     "mots": "périmètre, aire, triangle, rectangle, cercle, angle"
+    },
+    {
+     "id": "msc042",
+     "titre": "Solides",
+     "mots": "volume, cylindre, cube, pavé, cône"
+    },
+    {
+     "id": "msc043",
+     "titre": "Pythagore et Thalès",
+     "mots": "hypoténuse, théorème, triangle rectangle"
+    },
+    {
+     "id": "msc044",
+     "titre": "Trigonométrie",
+     "mots": "cosinus, sinus, tangente"
+    }
+   ]
+  },
+  {
+   "id": "msc05",
+   "num": "5",
+   "titre": "Statistique et probabilités",
+   "partie": "Mathématiques",
+   "notions": [
+    {
+     "id": "msc051",
+     "titre": "Séries statistiques",
+     "mots": "moyenne, effectif, fréquence, diagramme, médiane"
+    },
+    {
+     "id": "msc052",
+     "titre": "Probabilités",
+     "mots": "hasard, chance, probabilité, événement"
+    }
+   ]
+  },
+  {
+   "id": "msc06",
+   "num": "6",
+   "titre": "Algorithmique et automatismes",
+   "partie": "Mathématiques",
+   "notions": [
+    {
+     "id": "msc061",
+     "titre": "Algorithmes et programmes",
+     "mots": "algorithme, scratch, tableur, programme"
+    },
+    {
+     "id": "msc062",
+     "titre": "Automatismes",
+     "mots": "calcul mental, conversion, ordre de grandeur"
+    }
+   ]
+  },
+  {
+   "id": "msc07",
+   "num": "7",
+   "titre": "Sécurité au laboratoire et au travail",
+   "partie": "Physique-chimie",
+   "notions": [
+    {
+     "id": "msc071",
+     "titre": "Prévenir les risques chimiques",
+     "mots": "pictogramme, étiquette, dilution"
+    },
+    {
+     "id": "msc072",
+     "titre": "Prévenir les risques électriques",
+     "mots": "tension, disjoncteur, protection, électrocution"
+    }
+   ]
+  },
+  {
+   "id": "msc08",
+   "num": "8",
+   "titre": "Électricité",
+   "partie": "Physique-chimie",
+   "notions": [
+    {
+     "id": "msc081",
+     "titre": "Circuit, tension, intensité",
+     "mots": "volt, ampère, voltmètre, loi d'Ohm, résistance"
+    },
+    {
+     "id": "msc082",
+     "titre": "Puissance et énergie électriques",
+     "mots": "watt, kilowattheure, consommation"
+    }
+   ]
+  },
+  {
+   "id": "msc09",
+   "num": "9",
+   "titre": "Mécanique",
+   "partie": "Physique-chimie",
+   "notions": [
+    {
+     "id": "msc091",
+     "titre": "Mouvement et vitesse",
+     "mots": "vitesse, trajectoire, accélération, distance"
+    },
+    {
+     "id": "msc092",
+     "titre": "Forces et équilibre",
+     "mots": "poids, masse, force, newton, solide"
+    },
+    {
+     "id": "msc093",
+     "titre": "Moment et couple",
+     "mots": "levier, rotation"
+    }
+   ]
+  },
+  {
+   "id": "msc10",
+   "num": "10",
+   "titre": "Chimie",
+   "partie": "Physique-chimie",
+   "notions": [
+    {
+     "id": "msc101",
+     "titre": "Structure de la matière",
+     "mots": "atome, molécule, ion, élément"
+    },
+    {
+     "id": "msc102",
+     "titre": "Acidité et pH",
+     "mots": "acide, basique, papier pH, solution"
+    },
+    {
+     "id": "msc103",
+     "titre": "Analyser et doser",
+     "mots": "concentration, dosage, test de reconnaissance"
+    },
+    {
+     "id": "msc104",
+     "titre": "Combustion et métaux",
+     "mots": "oxydation, corrosion, dioxyde de carbone"
+    }
+   ]
+  },
+  {
+   "id": "msc11",
+   "num": "11",
+   "titre": "Thermique, acoustique et optique",
+   "partie": "Physique-chimie",
+   "notions": [
+    {
+     "id": "msc111",
+     "titre": "Température et chaleur",
+     "mots": "thermomètre, isolation, changement d'état"
+    },
+    {
+     "id": "msc112",
+     "titre": "Sons",
+     "mots": "décibel, fréquence, hertz, niveau sonore"
+    },
+    {
+     "id": "msc113",
+     "titre": "Lumière et couleurs",
+     "mots": "spectre, réflexion, lumière"
+    }
+   ]
+  }
+ ]
+}

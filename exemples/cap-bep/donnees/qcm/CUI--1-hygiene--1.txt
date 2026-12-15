@@ -1,0 +1,51 @@
+titre: Hygiène, températures, calculs
+groupe: Cuisine
+Q: Un plat cuisiné destiné au froid doit passer de 63 °C à 10 °C en moins de :
++ 2 heures
+- 4 heures
+- 6 heures
+- une nuit
+C: Le refroidissement rapide, en cellule, limite la multiplication des bactéries.
+N: cui14 cui13
+Q: Un plat servi chaud se maintient à une température d'au moins :
++ 63 °C
+- 45 °C
+- 50 °C
+- 37 °C
+C: Au-dessous, les bactéries se multiplient.
+N: cui14 cui26
+Q: La viande hachée se conserve à :
++ 2 °C au plus
+- 8 °C au plus
+- 10 °C au plus
+- température ambiante
+C: Hachée, la viande offre une grande surface aux microbes : c'est la denrée la plus fragile de la chambre froide.
+N: cui11
+Q: « À consommer jusqu'au… » annonce :
++ une date limite de consommation
+- une date de durabilité minimale
+- une date de fabrication
+- une date de livraison
+C: Au-delà de la date limite, le produit est jeté ; « à consommer de préférence avant » annonce la date de durabilité minimale.
+N: cui11
+Q: La marche en avant consiste à :
++ éviter que le propre croise le sale
+- servir les clients dans l'ordre d'arrivée
+- préparer les desserts en premier
+- avancer l'heure du service
+C: À défaut de locaux séparés, les opérations se séparent dans le temps, avec un nettoyage entre les deux.
+N: cui14 cui21
+Q: Deux kilogrammes de légumes perdent 15 % à l'épluchage. Il reste :
++ 1,7 kg
+- 1,85 kg
+- 1,5 kg
+- 0,3 kg
+C: 2 × 0,85 = 1,7 kg ; les pertes pèsent 0,3 kg.
+N: cui12
+Q: Cuire « à l'anglaise », c'est cuire :
++ dans une grande quantité d'eau bouillante salée
+- à la vapeur sans eau
+- au four, à découvert
+- dans un bain d'huile
+C: Les légumes verts sont ensuite refroidis aussitôt, pour garder leur couleur.
+N: cui23

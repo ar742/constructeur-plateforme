@@ -1,0 +1,82 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_PAR.html",
+  "titre": "Référentiel du CAP Peintre applicateur de revêtements"
+ },
+ "chapitres": [
+  {
+   "id": "pei1",
+   "num": "EP1",
+   "titre": "Étude et préparation d'une intervention",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "pei11",
+     "titre": "Lire les documents techniques",
+     "mots": "plan, descriptif, élévation"
+    },
+    {
+     "id": "pei12",
+     "titre": "Choisir matériaux et outillages",
+     "mots": "peinture, enduit, papier peint, rendement"
+    },
+    {
+     "id": "pei13",
+     "titre": "Quantifier et chiffrer",
+     "mots": "surface, métré, quantité, temps"
+    },
+    {
+     "id": "pei14",
+     "titre": "Organiser son intervention",
+     "mots": "phase, sécurité, déchet"
+    }
+   ]
+  },
+  {
+   "id": "pei2",
+   "num": "EP2",
+   "titre": "Réalisation et contrôle de travaux courants",
+   "partie": "Coefficient 8",
+   "notions": [
+    {
+     "id": "pei21",
+     "titre": "Préparer les supports",
+     "mots": "ponçage, enduit, rebouchage, impression"
+    },
+    {
+     "id": "pei22",
+     "titre": "Peindre",
+     "mots": "rouleau, laque, finition, réchampissage"
+    },
+    {
+     "id": "pei23",
+     "titre": "Poser revêtements muraux et de sol",
+     "mots": "papier peint, PVC, lé, raccord"
+    },
+    {
+     "id": "pei24",
+     "titre": "Façades et isolation",
+     "mots": "ravalement, isolation thermique par l'extérieur"
+    }
+   ]
+  },
+  {
+   "id": "pei3",
+   "num": "EP3",
+   "titre": "Réalisation de travaux spécifiques",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "pei31",
+     "titre": "Décors et effets",
+     "mots": "pochoir, filet, patine"
+    },
+    {
+     "id": "pei32",
+     "titre": "Mise en peinture par pulvérisation",
+     "mots": "airless, pistolet"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "officiel": {
+  "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe627annexe1105140pdf-85458.pdf",
+  "titre": "Programme de langues vivantes, CAP et bac pro (2019)"
+ },
+ "chapitres": [
+  {
+   "id": "ang1",
+   "num": "1",
+   "titre": "Vie quotidienne, personnelle et citoyenne",
+   "partie": "Contextes d'usage",
+   "notions": [
+    {
+     "id": "ang11",
+     "titre": "Se présenter et échanger",
+     "mots": "greetings, introduce, family"
+    },
+    {
+     "id": "ang12",
+     "titre": "S'informer et acheter",
+     "mots": "shopping, price, timetable, ticket"
+    },
+    {
+     "id": "ang13",
+     "titre": "Loisirs, voyages et cultures",
+     "mots": "travel, holiday, music, sport"
+    }
+   ]
+  },
+  {
+   "id": "ang2",
+   "num": "2",
+   "titre": "Vie professionnelle",
+   "partie": "Contextes d'usage",
+   "notions": [
+    {
+     "id": "ang21",
+     "titre": "Accueillir un client, un fournisseur",
+     "mots": "customer, welcome, telephone"
+    },
+    {
+     "id": "ang22",
+     "titre": "Décrire son métier et son entreprise",
+     "mots": "job, company, training, skills"
+    },
+    {
+     "id": "ang23",
+     "titre": "Consignes, sécurité, modes d'emploi",
+     "mots": "safety, instruction, equipment"
+    }
+   ]
+  },
+  {
+   "id": "ang3",
+   "num": "3",
+   "titre": "L'épreuve : comprendre, écrire, parler",
+   "partie": "Compétences évaluées (niveau A2)",
+   "notions": [
+    {
+     "id": "ang31",
+     "titre": "Comprendre l'oral",
+     "mots": "listening, recording"
+    },
+    {
+     "id": "ang32",
+     "titre": "Comprendre l'écrit",
+     "mots": "reading, text"
+    },
+    {
+     "id": "ang33",
+     "titre": "Écrire un message",
+     "mots": "writing, email, message"
+    },
+    {
+     "id": "ang34",
+     "titre": "Parler en continu et en interaction",
+     "mots": "speaking"
+    }
+   ]
+  }
+ ]
+}

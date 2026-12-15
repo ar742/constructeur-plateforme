@@ -1,0 +1,147 @@
+{
+ "titre": "Sécurité au travail : signaux et vocabulaire",
+ "groupe": "Prévention",
+ "ordre": 3,
+ "domaine": "PSE",
+ "description": "cartes et association",
+ "sections": [
+  {
+   "type": "cartes",
+   "titre": "Cartes",
+   "cartes": [
+    {
+     "theme": "Vocabulaire",
+     "recto": "Danger",
+     "verso": "Ce qui peut causer un dommage : une lame, un produit, une hauteur."
+    },
+    {
+     "theme": "Vocabulaire",
+     "recto": "Situation dangereuse",
+     "verso": "Une personne est exposée au danger."
+    },
+    {
+     "theme": "Vocabulaire",
+     "recto": "Dommage",
+     "verso": "La lésion ou l'atteinte à la santé."
+    },
+    {
+     "theme": "Vocabulaire",
+     "recto": "Accident du travail",
+     "verso": "Survenu par le fait ou à l'occasion du travail ; à déclarer à l'employeur dans la journée ou au plus tard dans les vingt-quatre heures."
+    },
+    {
+     "theme": "Vocabulaire",
+     "recto": "Maladie professionnelle",
+     "verso": "Conséquence d'une exposition plus ou moins longue à un risque du métier."
+    },
+    {
+     "theme": "Vocabulaire",
+     "recto": "Document unique",
+     "verso": "L'employeur y inscrit les risques de chaque unité de travail."
+    },
+    {
+     "theme": "Signalisation",
+     "recto": "Panneau rond, barre rouge oblique",
+     "verso": "Interdiction."
+    },
+    {
+     "theme": "Signalisation",
+     "recto": "Panneau rond bleu",
+     "verso": "Obligation : port du casque, des gants…"
+    },
+    {
+     "theme": "Signalisation",
+     "recto": "Panneau triangulaire jaune bordé de noir",
+     "verso": "Avertissement d'un danger."
+    },
+    {
+     "theme": "Signalisation",
+     "recto": "Panneau rectangulaire ou carré vert",
+     "verso": "Sauvetage et secours : issue, trousse, défibrillateur."
+    },
+    {
+     "theme": "Signalisation",
+     "recto": "Panneau rectangulaire ou carré rouge",
+     "verso": "Matériel contre l'incendie."
+    },
+    {
+     "theme": "Produits chimiques",
+     "recto": "Flamme dans un losange",
+     "verso": "Produit inflammable."
+    },
+    {
+     "theme": "Produits chimiques",
+     "recto": "Tête de mort dans un losange",
+     "verso": "Toxique à faible dose."
+    },
+    {
+     "theme": "Produits chimiques",
+     "recto": "Main et métal rongés",
+     "verso": "Corrosif pour la peau, les yeux ou les métaux."
+    },
+    {
+     "theme": "Produits chimiques",
+     "recto": "Silhouette étoilée au thorax",
+     "verso": "Danger grave pour la santé, à long terme parfois."
+    },
+    {
+     "theme": "Produits chimiques",
+     "recto": "Point d'exclamation",
+     "verso": "Nocif ou irritant."
+    },
+    {
+     "theme": "Produits chimiques",
+     "recto": "Poisson et arbre morts",
+     "verso": "Dangereux pour les milieux aquatiques."
+    }
+   ]
+  },
+  {
+   "type": "association",
+   "titre": "Quel risque, quelle protection ?",
+   "taille": 6,
+   "paires": [
+    [
+     "Meuleuse : projections",
+     "Lunettes ou écran facial"
+    ],
+    [
+     "Marteau-piqueur : bruit",
+     "Protections auditives"
+    ],
+    [
+     "Ponçage : poussières",
+     "Aspiration à la source et masque filtrant"
+    ],
+    [
+     "Décapant : brûlure chimique",
+     "Gants adaptés au produit"
+    ],
+    [
+     "Toiture : chute",
+     "Garde-corps ou filets"
+    ],
+    [
+     "Charge lourde : mal de dos",
+     "Diable, transpalette ou palan"
+    ],
+    [
+     "Manutention : écrasement des pieds",
+     "Chaussures de sécurité"
+    ],
+    [
+     "Armoire électrique : électrisation",
+     "Consignation avant d'intervenir"
+    ],
+    [
+     "Four : brûlure",
+     "Maniques et manches longues"
+    ],
+    [
+     "Trancheur : coupure",
+     "Protecteur de lame et gant anticoupure au nettoyage"
+    ]
+   ]
+  }
+ ]
+}

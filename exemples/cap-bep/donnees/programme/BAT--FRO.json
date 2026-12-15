@@ -1,0 +1,77 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/index7733.html",
+  "titre": "Référentiel du CAP Installateur en froid et conditionnement d'air"
+ },
+ "chapitres": [
+  {
+   "id": "fro1",
+   "num": "EP1",
+   "titre": "Préparation d'une réalisation",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "fro11",
+     "titre": "Lire plans et schémas",
+     "mots": "schéma fluidique, schéma électrique, symbole"
+    },
+    {
+     "id": "fro12",
+     "titre": "Le circuit frigorifique",
+     "mots": "compresseur, condenseur, détendeur, évaporateur"
+    },
+    {
+     "id": "fro13",
+     "titre": "Choisir et quantifier",
+     "mots": "cuivre, diamètre, isolant, nomenclature"
+    }
+   ]
+  },
+  {
+   "id": "fro2",
+   "num": "EP2",
+   "titre": "Réalisation d'une installation",
+   "partie": "Coefficient 6",
+   "notions": [
+    {
+     "id": "fro21",
+     "titre": "Façonner et braser",
+     "mots": "cintrage, dudgeon, brasage, azote"
+    },
+    {
+     "id": "fro22",
+     "titre": "Poser et raccorder les appareils",
+     "mots": "unité intérieure, support, condensats"
+    },
+    {
+     "id": "fro23",
+     "titre": "Câbler une armoire",
+     "mots": "contacteur, relais, pressostat"
+    }
+   ]
+  },
+  {
+   "id": "fro3",
+   "num": "EP3",
+   "titre": "Entretien et mise en service",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "fro31",
+     "titre": "Contrôler l'étanchéité, tirer au vide",
+     "mots": "pression, vide, fuite"
+    },
+    {
+     "id": "fro32",
+     "titre": "Charger et régler",
+     "mots": "fluide frigorigène, surchauffe, manomètre"
+    },
+    {
+     "id": "fro33",
+     "titre": "Entretenir et respecter l'environnement",
+     "mots": "récupération, filtre, fiche"
+    }
+   ]
+  }
+ ]
+}

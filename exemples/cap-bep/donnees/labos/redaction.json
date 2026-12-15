@@ -1,0 +1,56 @@
+{
+ "titre": "La rédaction de l'épreuve de français",
+ "groupe": "Méthode",
+ "ordre": 5,
+ "domaine": "FRA",
+ "description": "sujets tirés au sort, étapes et durées",
+ "type": "methode",
+ "sujets": [
+  {
+   "texte": "Raconter une situation marquée par un esprit de compétition très intense, vécue ou observée.",
+   "source": "Métropole 2025",
+   "lien": "annales.html?f=GEN&d=FRA&e=fra-2025-nat"
+  },
+  {
+   "texte": "Imaginer la rencontre de deux acteurs, dix ans après : l'un a obtenu le rôle, l'autre non.",
+   "source": "Métropole 2024",
+   "lien": "annales.html?f=GEN&d=FRA&e=fra-2024-nat"
+  },
+  {
+   "texte": "Imaginer le dialogue avec un client mécontent d'un travail que l'on juge réussi.",
+   "source": "Métropole 2023",
+   "lien": "annales.html?f=GEN&d=FRA&e=fra-2023-nat"
+  },
+  {
+   "texte": "Comparer un voyage organisé et un voyage libre, puis donner sa préférence.",
+   "source": "Métropole 2022",
+   "lien": "annales.html?f=GEN&d=FRA&e=fra-2022-nat"
+  }
+ ],
+ "etapes": [
+  {
+   "titre": "Lire la consigne",
+   "duree": "5 min",
+   "consigne": "Forme (récit, dialogue, lettre, avis), personnages, longueur.",
+   "aide": "Souligner chaque verbe de la consigne : il faudra répondre à tous."
+  },
+  {
+   "titre": "Trouver ses idées",
+   "duree": "10 min",
+   "consigne": "Qui, où, quand, quoi, et ce qui est ressenti.",
+   "aide": "Trois idées développées valent mieux que huit idées citées."
+  },
+  {
+   "titre": "Écrire",
+   "duree": "30 min",
+   "consigne": "Vingt à trente lignes, deux ou trois paragraphes.",
+   "aide": "Garder le même temps du début à la fin : passé composé et imparfait, ou présent."
+  },
+  {
+   "titre": "Relire",
+   "duree": "10 min",
+   "consigne": "Accords, terminaisons, ponctuation ; aucun nom propre qui trahisse l'anonymat.",
+   "aide": "Relire une fois pour le sens, une fois pour les accords du verbe avec son sujet."
+  }
+ ]
+}

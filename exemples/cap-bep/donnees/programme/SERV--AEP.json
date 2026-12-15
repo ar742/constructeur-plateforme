@@ -1,0 +1,112 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_AEPE.html",
+  "titre": "Référentiel du CAP Accompagnant éducatif petite enfance"
+ },
+ "chapitres": [
+  {
+   "id": "aep1",
+   "num": "EP1",
+   "titre": "Accompagner le développement du jeune enfant",
+   "partie": "Coefficient 7",
+   "notions": [
+    {
+     "id": "aep11",
+     "titre": "Développement du jeune enfant de 0 à 6 ans",
+     "mots": "moteur, langage, affectif, social"
+    },
+    {
+     "id": "aep12",
+     "titre": "Soins du quotidien",
+     "mots": "change, toilette, sommeil, hygiène des mains"
+    },
+    {
+     "id": "aep13",
+     "titre": "Préparer et prendre les repas",
+     "mots": "biberon, diversification, allergie"
+    },
+    {
+     "id": "aep14",
+     "titre": "Activités d'éveil",
+     "mots": "jeu, motricité, comptine, livre"
+    },
+    {
+     "id": "aep15",
+     "titre": "Sécurité affective et physique",
+     "mots": "séparation, doudou, accident domestique, urgence"
+    },
+    {
+     "id": "aep16",
+     "titre": "Communiquer et travailler en équipe",
+     "mots": "famille, transmission, projet d'accueil"
+    }
+   ]
+  },
+  {
+   "id": "aep2",
+   "num": "EP2",
+   "titre": "Exercer son activité en accueil collectif",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "aep21",
+     "titre": "Structures et professionnels",
+     "mots": "école maternelle, EAJE, crèche, ATSEM"
+    },
+    {
+     "id": "aep22",
+     "titre": "Développer les actions éducatives",
+     "mots": "atelier, matériel, enseignant"
+    },
+    {
+     "id": "aep23",
+     "titre": "Protocoles et gestes d'hygiène",
+     "mots": "bionettoyage, désinfection, protocole"
+    },
+    {
+     "id": "aep24",
+     "titre": "Entretenir les locaux et le matériel",
+     "mots": "nettoyage, produit, autocontrôle"
+    },
+    {
+     "id": "aep25",
+     "titre": "Contribuer à la restauration",
+     "mots": "remise en température, goûter, PAI"
+    }
+   ]
+  },
+  {
+   "id": "aep3",
+   "num": "EP3",
+   "titre": "Exercer son activité en accueil individuel",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "aep31",
+     "titre": "Cadre de l'accueil individuel",
+     "mots": "agrément, assistante maternelle, garde à domicile"
+    },
+    {
+     "id": "aep32",
+     "titre": "Projet d'accueil et contrat",
+     "mots": "contrat de travail, parent employeur"
+    },
+    {
+     "id": "aep33",
+     "titre": "Aménager et sécuriser le logement",
+     "mots": "aménagement, risque domestique"
+    },
+    {
+     "id": "aep34",
+     "titre": "Entretenir le logement, le linge, le matériel",
+     "mots": "linge, nettoyage"
+    },
+    {
+     "id": "aep35",
+     "titre": "Élaborer des repas",
+     "mots": "menu, préparation, équilibre alimentaire"
+    }
+   ]
+  }
+ ]
+}

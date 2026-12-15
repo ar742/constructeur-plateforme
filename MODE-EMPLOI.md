@@ -27,15 +27,15 @@ Pour quelqu'un qui n'est pas informaticien. Windows d'abord ; les différences p
 
 | Question | Exemples |
 |---|---|
-| Domaine(s) d'études | « Droit civil et droit pénal, licence 2 et 3 » ; « Lettres et philosophie, khâgne » ; « Prépas commerciales ECG » |
-| Banque(s) ou type(s) de concours | « CRFPA » ; « ENS, Banque d'épreuves littéraires » ; « BCE, Ecricome » ; vide : à compléter ensuite |
+| Domaine(s) d'études | « Droit civil et droit pénal, licence 2 et 3 » ; « Lettres et philosophie, khâgne » ; « Prépas commerciales ECG » ; « CAP boulanger » ; « Brevet des collèges » |
+| Examen(s), banque(s) ou type(s) de concours | « CRFPA » ; « ENS, Banque d'épreuves littéraires » ; « BCE, Ecricome » ; vide : à compléter ensuite |
 | Qui cherche et classe ? | **Moi-même, sans Claude** (gratuit) ou **Claude** (abonnement) ; on peut changer en cours de route |
 
 3. Cliquer sur **Commencer**.
    - **Sans Claude** : l'état des lieux s'ouvre ; suivre le [tableau 4.1](#41-sans-claude).
    - **Avec Claude** : la page donne le nom du dossier et la phrase à taper. Dans l'application **Claude** : onglet **Code** → choisir le dossier de l'outil → taper **`/plateforme`** suivi du nom du site.
 
-> Sans Claude, un nom de discipline suffit (« Droit », « Histoire », « Psychologie »). Avec Claude, **plus la demande est précise, meilleur est le site** : « Droit des obligations, préparation au CRFPA » donne un bon premier site, à élargir ensuite.
+> Sans Claude, un nom de discipline ou de diplôme suffit (« Droit », « Psychologie », « CAP coiffure »). Avec Claude, **plus la demande est précise, meilleur est le site** : « Droit des obligations, préparation au CRFPA » donne un bon premier site, à élargir ensuite.
 
 Avec Claude, celui-ci demande l'autorisation avant chaque nouveau type de commande. Celles qui commencent par `py -3 -X utf8 moteur/plateforme.py` sont celles de l'outil : on peut choisir « toujours autoriser ».
 
@@ -47,7 +47,7 @@ Avec Claude, celui-ci demande l'autorisation avant chaque nouveau type de comman
 
 | Étape | Ce que fait l'outil | Ce que l'on fait |
 |---|---|---|
-| **1. État des lieux** (20 secondes) | reconnaît la discipline ; affiche étudiants, masters, universités (données publiques du ministère) ; propose matières, concours, et jusqu'à 50 sites du plus important au moins important | **décocher** ce qui ne convient pas, ajouter si l'on veut, puis **« Valider, chercher et trier »** |
+| **1. État des lieux** (20 secondes) | reconnaît la discipline ou le diplôme ; affiche, pour l'université, étudiants, masters, établissements (données publiques du ministère) ; propose matières, examens, concours, et jusqu'à 50 sites du plus important au moins important | **décocher** ce qui ne convient pas, ajouter si l'on veut, puis **« Valider, chercher et trier »** |
 | **2. Recherche et tri** (une dizaine de minutes) | lit les sites, insiste où il trouve, quitte ce qui ne donne rien ; range cours et annales dans le bon chapitre, établit leur type (cours, fiche, exercice, article, sujet, corrigé…), contrôle les liens, rattache les sujets aux chapitres | rien ; on peut fermer la page, pas la fenêtre noire. Les premiers documents rangés apprennent à l'outil à mieux ranger les suivants |
 | **3. Questions** | montre les seuls documents qu'il hésite à ranger, la case probable cochée ; laisse les **« Peu sûrs »** hors du site, dans une liste | corriger s'il le faut, **Enregistrer** ; cocher les « Peu sûrs » que l'on veut garder (facultatif) |
 | **4. Export** | contrôle tout et prépare l'archive | corriger ce qui est signalé |
@@ -77,7 +77,8 @@ Quelques repères :
 - **Les grandes universités publient peu de cours en accès libre** : elles restent en tête de liste et sur la page « Études et débouchés », mais les documents viennent surtout des sites de cours et des concours. Donner à l'écran **Sites** l'adresse précise d'une page de cours rapporte plus que l'accueil d'une université.
 - **Donner le programme officiel** (écran **Programmes**) améliore nettement le rangement, surtout hors du catalogue, où chaque matière n'a qu'un chapitre.
 - **La recherche ne propose que ce qu'elle n'a jamais montré** : la relancer plus tard, ou avec plus de pages par site, donne du neuf.
-- **L'outil se limite aux études supérieures**, là où universités, classes préparatoires, écoles ou instituts publient cours, exercices, examens ou annales. Devant un domaine qu'il ne reconnaît pas (un métier, un CAP), il demande de cocher la discipline la plus proche, ou d'en choisir un autre. Si la recherche ne trouve presque rien, il le dit.
+- **Toutes les études conviennent**, de l'université au CAP, si des annales et des sites de cours ou d'exercices sont en accès libre. Devant un domaine qu'il ne reconnaît pas, l'outil demande d'indiquer soi-même matières, examens et sites, ou de cocher le diplôme le plus proche. Si la recherche ne trouve presque rien, il le dit.
+- **Un diplôme à spécialités** (CAP) : nommer le métier. « CAP boulanger » garde la boulangerie et les matières générales ; « CAP » garde les 44 métiers.
 - **Certains sites refusent d'être lus par un programme** : l'écran **Recherche** en garde la liste. Les ouvrir soi-même, copier les adresses des documents utiles, les coller dans la case (un titre peut précéder l'adresse) : l'outil demande ensuite où ranger chacun.
 - **Les annales viennent d'abord des sites officiels** : la copie trouvée ailleurs (prépa, magazine) ne sert que si l'original manque.
 
@@ -164,12 +165,12 @@ Le contrôle seul peut se lancer tous les lundis : la commande `hebdo` affiche l
 
 | Limite | Conséquence |
 |---|---|
-| Sans Claude, l'outil ne trouve pas de sites inconnus | il explore ceux de ses listes (156 sites, 63 concours), les universités de la discipline, et ceux qu'on lui donne |
+| Sans Claude, l'outil ne trouve pas de sites inconnus | il explore ceux de ses listes (205 sites, 68 examens et concours), les universités de la discipline, et ceux qu'on lui donne |
 | Sans Claude, il compare des mots, il ne comprend pas | parmi les documents rangés d'office, quelques-uns sur cent sont mal placés ; il ne juge pas la qualité d'un document |
 | Sans Claude, il ne rédige rien | analyses et QCM sont à écrire soi-même ; un site sans eux reste complet pour les liens et les annales |
 | Claude se trompe parfois | relire : un lien mal classé, une correction de QCM discutable, une date. Vérifier d'abord les QCM et les outils |
 | Les documents appartiennent à leurs auteurs | le site n'en donne que le lien ; retirer sans discuter un lien dont l'auteur ne veut pas |
-| Certains domaines ont peu de documents libres | droit et médecine : beaucoup de contenus payants ; le site sera plus court |
+| Certains domaines ont peu de documents libres | droit et médecine : beaucoup de contenus payants ; métiers du bâtiment, carrosserie, maroquinerie : presque aucun cours en ligne, parfois aucun sujet officiel ; le site sera plus court |
 | Certains sites refusent les robots (la Cour de cassation, ou la BCE après beaucoup de demandes) | l'outil n'insiste pas et en dresse la liste, écran **Recherche** : y choisir ses liens soi-même. Il ne contrôle pas plus de 200 liens d'un même site à la fois : relancer le contrôle pour les suivants |
 | Un catalogue vieillit | le programme de khâgne et le thème de culture générale des prépas commerciales changent chaque année : ceux fournis valent pour la session 2027 |
 | Les sujets anciens sont parfois des images | intitulé à recopier à la main |

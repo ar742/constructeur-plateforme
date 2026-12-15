@@ -1,5 +1,8 @@
 """État des lieux d'un domaine d'études, sans intelligence artificielle : étudiants, formations, établissements, débouchés, sites.
 
+Deux sortes de domaines : les disciplines de l'université (code du ministère, en chiffres) et les diplômes préparés au collège, au lycée
+ou en apprentissage (brevet, CAP, bac, BTS : code en lettres). Les chiffres publics n'existent que pour les premières.
+
 Chiffres : données ouvertes du ministère de l'Enseignement supérieur (data.enseignementsup-recherche.gouv.fr, licence ouverte).
 Seuls les numéros de discipline partent vers ce service. Vocabulaire des matières : Wikipédia (licence CC BY-SA), à qui seul
 le nom des matières est envoyé. Rien d'autre ne sort : ni le nom du projet, ni celui de l'utilisateur.
@@ -37,7 +40,12 @@ def _liste(nom, colonnes):
 
 
 def disciplines():
-    return _liste("disciplines.tsv", ["code", "nom", "mots"])
+    return _liste("disciplines.tsv", ["code", "nom", "mots", "hors"])
+
+
+def chiffres_publics(secteurs):
+    """Les seuls secteurs que le service du ministère connaît : ceux dont le code est un numéro."""
+    return [c for c in secteurs or [] if c.isdigit()]
 
 
 def concours(secteurs):
@@ -64,9 +72,15 @@ def institutions(secteurs):
     return [o for o in _liste("sites.tsv", ["secteurs", "nom", "url", "type", "importance", "nature", "hotes"]) if o["secteurs"] == "*" or set(o["secteurs"].split()) & set(secteurs)]
 
 
+NIVEAU = re.compile(r"(bac|baccalaureat) *\+ *\d*|post-?bac|(apres|niveau) (le |un )?(bac|baccalaureat|bts|cap)(?![a-z])")
+SUPERIEUR = re.compile(r"(?<![a-z])(licence|master|doctorat|l[123]|m[12]|prepas?|cpge|khagne|agregation|capes|caplp|universite|grandes? ecoles?|ecoles? d)(?![a-z])")
+
+
 def reconnaitre(texte):
-    """→ [(code, nom, note)] : les disciplines du ministère qui ressemblent à ce que l'utilisateur a écrit, les plus nettes d'abord"""
-    t = " " + re.sub(r"[^a-z0-9]+", " ", sans_accents(texte)) + " "
+    """→ [(code, nom, note)] : les disciplines et diplômes qui ressemblent à ce que l'utilisateur a écrit, les plus nets d'abord"""
+    t = sans_accents(texte)
+    superieur = bool(SUPERIEUR.search(t))
+    t = " " + re.sub(r"[^a-z0-9]+", " ", NIVEAU.sub(" ", t)) + " "      # « bac +3 », « après le bac » : un niveau, pas un diplôme
     out = []
     for o in disciplines():
         n = 0
@@ -79,6 +93,10 @@ def reconnaitre(texte):
         if n:
             out.append((o["code"], o["nom"], n))
     out.sort(key=lambda x: -x[2])
+    diplomes = [] if superieur else [x for x in out if not x[0].isdigit()]      # « CAP du bâtiment » : le diplôme l'emporte sur la discipline
+    if any(x[0] == "BACPRO" for x in diplomes):      # « bac pro » contient « bac »
+        diplomes = [x for x in diplomes if x[0] != "BAC"]
+    out = diplomes or [x for x in out if x[0].isdigit()] or out
     return [x for x in out if x[2] >= out[0][2] * .5][:6] if out else []
 
 
@@ -214,6 +232,7 @@ def formations(secteurs, session, brut=False):
 
 def vocabulaire(secteurs, session):
     """{mention de master : mots des parcours qu'elle contient} — aide à reconnaître les documents d'une matière sans programme détaillé"""
+    secteurs = chiffres_publics(secteurs)
     if not secteurs or not session:
         return {}
     propre = {x["inm"]: x["nom"] for x in _mentions(secteurs, session)}
@@ -295,8 +314,11 @@ def faire(texte, secteurs=None, suivi=lambda t: None):
         secteurs = [c for c, _, n in rec if n >= rec[0][2] * (.8 if rec[0][2] >= 5 else .5)][:3] if rec else []
     noms = {o["code"]: o["nom"] for o in disciplines()}
     A = {"le": datetime.date.today().isoformat(), "texte": texte, "secteurs": secteurs, "possibles": [c for c, _, _ in rec], "etablissements": [], "formations": [], "erreur": ""}
-    if not secteurs:
+    A["noms"] = {c: noms.get(c, c) for c in secteurs}
+    chiffres = chiffres_publics(secteurs)
+    if not chiffres:      # brevet, CAP, bac, BTS ou domaine libre : pas de chiffres publics, le reste suit
         return A
+    secteurs = chiffres
     suivi("Étudiants et établissements")
     try:
         E, annee, session = etablissements(secteurs)
@@ -311,7 +333,6 @@ def faire(texte, secteurs=None, suivi=lambda t: None):
         A["erreur"] = str(e)
     except (KeyError, ValueError, TypeError) as e:
         A["erreur"] = "Les données publiques ont changé de forme (%s) : l'état des lieux est incomplet." % type(e).__name__
-    A["noms"] = {c: noms.get(c, c) for c in secteurs}
     return A
 
 

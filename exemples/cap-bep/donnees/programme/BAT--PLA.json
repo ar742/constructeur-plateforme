@@ -1,0 +1,74 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_MPI.html",
+  "titre": "Référentiel du CAP Métiers du plâtre et de l'isolation"
+ },
+ "chapitres": [
+  {
+   "id": "pla1",
+   "num": "EP1",
+   "titre": "Étude et préparation d'une intervention",
+   "notions": [
+    {
+     "id": "pla11",
+     "titre": "Lire les documents techniques",
+     "mots": "plan, coupe, descriptif, DTU"
+    },
+    {
+     "id": "pla12",
+     "titre": "Choisir et quantifier",
+     "mots": "plaque, montant, rail, isolant, métré"
+    },
+    {
+     "id": "pla13",
+     "titre": "Organiser son intervention",
+     "mots": "phase, stockage, déchet, sécurité"
+    }
+   ]
+  },
+  {
+   "id": "pla2",
+   "num": "EP2",
+   "titre": "Réalisation d'ouvrages courants",
+   "notions": [
+    {
+     "id": "pla21",
+     "titre": "Cloisons et doublages en plaques",
+     "mots": "ossature, vissage, bande, joint"
+    },
+    {
+     "id": "pla22",
+     "titre": "Plafonds suspendus",
+     "mots": "fourrure, suspente, niveau"
+    },
+    {
+     "id": "pla23",
+     "titre": "Cloisons en carreaux, enduits",
+     "mots": "carreau de plâtre, enduit, taloche"
+    },
+    {
+     "id": "pla24",
+     "titre": "Isolation thermique et acoustique",
+     "mots": "laine, pont thermique, pare-vapeur"
+    }
+   ]
+  },
+  {
+   "id": "pla3",
+   "num": "EP3",
+   "titre": "Réalisation de travaux spécifiques",
+   "notions": [
+    {
+     "id": "pla31",
+     "titre": "Ouvrages décoratifs et courbes",
+     "mots": "moulure, arc, niche"
+    },
+    {
+     "id": "pla32",
+     "titre": "Protection au feu, pièces humides",
+     "mots": "coupe-feu, hydrofuge"
+    }
+   ]
+  }
+ ]
+}

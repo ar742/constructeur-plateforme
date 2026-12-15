@@ -94,13 +94,13 @@ MODELE_INFO = """Objet : Référencement de vos pages sur {site}
 
 Bonjour,
 
-{site} est un site gratuit qui recense, par notion du programme et par épreuve, des ressources utiles aux étudiants en {domaines}.
+{site} est un site gratuit qui recense, par notion du programme et par épreuve, des ressources utiles aux élèves et aux étudiants ({domaines}).
 
 Il renvoie par des liens vers {nb} de vos documents ({hote}), qui restent sur votre site : rien n'est copié ni hébergé, et votre site est cité dans la page « Sources »{adresse}.
 
 Si vous préférez que tout ou partie de ces liens soient retirés, ou si une adresse doit être corrigée, un mot en réponse suffit.
 
-Avec mes remerciements pour ce que vous mettez à la disposition des étudiants,
+Avec mes remerciements pour ce que vous mettez à la disposition des élèves et des étudiants,
 
 [votre nom]
 """
@@ -147,7 +147,7 @@ def courriels(projet):
             continue
         a = "À : %s\n" % (s["contact"] or "[adresse de contact à trouver sur %s]" % s["url"])
         if s["type"] in ("professeur", "universite", "autre"):
-            ecrire(dos / ("information-%s.txt" % s["id"]), a + MODELE_INFO.format(site=site["nom"], domaines=", ".join(d["nom"].lower() for d in site["domaines"]), nb=len(u), hote=hote(s["url"]), adresse=adr))
+            ecrire(dos / ("information-%s.txt" % s["id"]), a + MODELE_INFO.format(site=site["nom"], domaines=", ".join(d["nom"].lower() for d in site["domaines"][:6]) + (", etc." if len(site["domaines"]) > 6 else ""), nb=len(u), hote=hote(s["url"]), adresse=adr))
             nb += 1
         morts = sorted(x for x in u if etat.get(x.split("#")[0], {}).get("verdict") == "casse")
         if morts:

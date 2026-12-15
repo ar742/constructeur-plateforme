@@ -1,0 +1,72 @@
+id	nom	url	type	hotes	contact	veille	remarque
+eduscol	Éduscol	https://eduscol.education.gouv.fr/	officiel	eduscol.education.gouv.fr		https://eduscol.education.gouv.fr/5568/le-certificat-d-aptitude-professionnelle-cap	Programmes et ressources d'accompagnement du CAP
+sti	Éduscol STI	https://sti.eduscol.education.fr/	officiel	sti.eduscol.education.fr		https://sti.eduscol.education.fr/concours_examens	Sujets et corrigés des CAP du bâtiment, de l'industrie et de la mode
+ministere	Ministère de l'Éducation nationale	https://www.education.gouv.fr/	officiel	education.gouv.fr www.education.gouv.fr cache.media.education.gouv.fr			Bulletins officiels, calendrier
+v-hotel	Académie de Versailles, hôtellerie-restauration	https://www.hotellerie-restauration.ac-versailles.fr/	officiel	hotellerie-restauration.ac-versailles.fr		oui	Sujets de cuisine, de service et de pâtisserie
+webtv	WebTV hôtellerie-restauration (Versailles)	https://webtv.hotellerie-restauration.ac-versailles.fr/	officiel	webtv.hotellerie-restauration.ac-versailles.fr			Gestes filmés
+v-alim	Centre national de ressources des métiers de l'alimentation (Versailles)	https://www.metiers-alimentation.ac-versailles.fr/	officiel	metiers-alimentation.ac-versailles.fr		oui	Sujets des métiers de bouche
+v-lettres	Académie de Versailles, lettres-histoire	https://lettres-histoire.ac-versailles.fr/	officiel	lettres-histoire.ac-versailles.fr		https://lettres-histoire.ac-versailles.fr/spip.php?article1368	Sujets de français du CAP depuis 2015
+v-sbssa	Académie de Versailles, santé et biotechnologies	https://sbssa.ac-versailles.fr/	officiel	sbssa.ac-versailles.fr		oui	Sujets de prévention-santé-environnement
+v-arts	Académie de Versailles, arts appliqués	https://arts-appliques.ac-versailles.fr/	officiel	arts-appliques.ac-versailles.fr			Cours et pistes par domaine du design
+clermont	Académie de Clermont-Ferrand, maths-physique-chimie	https://pedagogie.ac-clermont.fr/disciplines/mpc-au-lycee-professionnel/	officiel	pedagogie.ac-clermont.fr		oui	Sujets et corrigés depuis 2015
+orleans	Académie d'Orléans-Tours	https://pedagogie.ac-orleans-tours.fr/	officiel	pedagogie.ac-orleans-tours.fr			Sujet de prévention-santé-environnement de 2021
+bordeaux	Académie de Bordeaux, chaudronnerie	https://ent2d.ac-bordeaux.fr/disciplines/chaudronnerie/	officiel	ent2d.ac-bordeaux.fr			Machines et sécurité
+polynesie	Direction de l'éducation de Polynésie française	https://www.education.pf/	officiel	education.pf www.education.pf drive.education.pf		https://www.education.pf/cap-annales-2025/	Sujets depuis 2025 ; avant, archives à télécharger
+mer	Ministère de la Mer, formations maritimes	https://formations.mer.gouv.fr/	officiel	formations.mer.gouv.fr		https://formations.mer.gouv.fr/annales-cap-98	Annales des CAP maritimes depuis 2022
+cerpeg	Cerpeg	https://j4.cerpeg.fr/	officiel	j4.cerpeg.fr ressources.cerpeg.fr			Centre de ressources national : vente, logistique, fleuristerie
+inrs	INRS	https://www.inrs.fr/	officiel	inrs.fr			Institut national de recherche et de sécurité : risques par métier
+onisep	Onisep	https://www.onisep.fr/	officiel	onisep.fr			Fiches métiers
+cerema	Cerema	https://equipementsdelaroute.cerema.fr/	officiel	equipementsdelaroute.cerema.fr			Signalisation
+georisques	Géorisques	https://www.georisques.gouv.fr/	officiel	georisques.gouv.fr			
+vie-publique	Vie publique	https://www.vie-publique.fr/	officiel	vie-publique.fr			
+assemblee	Assemblée nationale	https://www.assemblee-nationale.fr/	officiel	assemblee-nationale.fr			
+defenseur	Défenseur des droits	https://www.defenseurdesdroits.fr/	officiel	defenseurdesdroits.fr			
+clemi	Clemi	https://www.clemi.fr/	officiel	clemi.fr			Éducation aux médias
+hda	Histoire des arts (ministère de la Culture)	https://histoiredesarts.culture.gouv.fr/	officiel	histoiredesarts.culture.gouv.fr			
+mangerbouger	Manger bouger (Santé publique France)	https://www.mangerbouger.fr/	officiel	mangerbouger.fr			
+drogues	Drogues info service (Santé publique France)	https://www.drogues-info-service.fr/	officiel	drogues-info-service.fr			
+sexualite	Question sexualité (Santé publique France)	https://questionsexualite.fr/	officiel	questionsexualite.fr			
+eaufrance	Eaufrance	https://www.eaufrance.fr/	officiel	eaufrance.fr			
+shom	Shom	https://www.shom.fr/	officiel	shom.fr maree.shom.fr diffusion.shom.fr			Cartes marines et marées
+ifremer	Ifremer, archive Archimer	https://archimer.ifremer.fr/	officiel	archimer.ifremer.fr			Documents anciens, utiles pour la biologie
+meteo	Météo-France	https://meteofrance.com/	officiel	meteofrance.com			
+energieplus	Énergie+ (université de Louvain)	https://energieplus-lesite.be/	universite	energieplus-lesite.be			Chauffage, froid, eau chaude
+phet	PhET (université du Colorado)	https://phet.colorado.edu/fr/	universite	phet.colorado.edu			Simulations en français
+maths-sciences	Maths-sciences	https://www.maths-sciences.fr/	professeur	maths-sciences.fr		https://www.maths-sciences.fr/cap-mathematiques.php	Cours et exercices du lycée professionnel
+apmep	APMEP	https://www.apmep.fr/	professeur	apmep.fr		https://www.apmep.fr/Annales-CAP-BEP	Association des professeurs de mathématiques : sujets de CAP et de BEP
+coopmaths	MathALÉA (Coopmaths)	https://coopmaths.fr/	professeur	coopmaths.fr			Exercices engendrés à la demande
+sitelec	Sitelec	https://sitelec.org/	professeur	sitelec.org			Électrotechnique
+nomad	Nomad Education	https://www.nomadeducation.fr/	autre	nomadeducation.fr			Cours par chapitre, lisibles sans compte
+formav	FormaV : préparations par métier	https://capcarreleur.fr/	autre	cap-mi.fr capcarreleur.fr capcarrossier.fr capcharpentier.fr capchaudronnerie.fr capcouvreur.fr capecp.fr capelectricien.fr capepc.fr caphcr.fr capmacon.fr capmetallier.fr capmf.fr capmis.fr capmit.fr capmv.fr capol.fr cappar.fr cappeintreautomobile.fr capppb.fr cappsr.fr cours-cap-aepe.fr cours-cap-coiffure.fr courscapcuisine.fr courscapfleuriste.fr			Copies de sujets nationaux, corrigés non officiels, sujets blancs ; un site par métier
+cap-aepe	Le site du CAP AEPE	https://www.cap-aepe.fr/	autre	cap-aepe.fr		https://www.cap-aepe.fr/sujets_exams.html	
+fcpe	Formation CAP petite enfance	https://www.formationcappetiteenfance.com/	autre	formationcappetiteenfance.com			
+f1901	1901 Formation	https://1901-formation.fr/	autre	1901-formation.fr			
+neg	Naître et grandir	https://naitreetgrandir.com/fr/	autre	naitreetgrandir.com			Fondation canadienne, développement de l'enfant
+interfel	Les fruits et légumes frais (Interfel)	https://www.lesfruitsetlegumesfrais.com/	autre	lesfruitsetlegumesfrais.com			
+cniel	Les produits laitiers (Cniel)	https://www.produits-laitiers.com/	autre	produits-laitiers.com			
+interbev	La viande (Interbev)	https://www.la-viande.fr/	autre	la-viande.fr			
+chocolat	Syndicat du chocolat	https://www.syndicatduchocolat.fr/	autre	syndicatduchocolat.fr			
+pavillon	Pavillon France	https://www.pavillonfrance.fr/	autre	pavillonfrance.fr			Produits de la pêche française
+cnpmem	Comité national des pêches maritimes	https://www.comite-peches.fr/	autre	comite-peches.fr			
+fep	Le monde de la propreté	https://www.monde-proprete.com/	autre	monde-proprete.com			Fédération de la propreté
+faq-log	FAQ Logistique	https://www.faq-logistique.com/	autre	faq-logistique.com			
+btp-cours	BTP-Cours	https://www.btp-cours.com/	autre	btp-cours.com			
+infociments	Infociments	https://www.infociments.fr/	autre	infociments.fr			Béton et voirie
+fntp	Fédération nationale des travaux publics	https://www.fntp.fr/	autre	fntp.fr			
+aqc	Agence qualité construction	https://qualiteconstruction.com/	autre	qualiteconstruction.com			Fiches pathologie du bâtiment
+proreno	Proréno	https://www.proreno.fr/	autre	proreno.fr			Calepins de chantier
+danfoss	Danfoss, Cooling Champions	https://www.danfoss.com/fr-fr/campaigns/dcs/cooling-champions/	autre	danfoss.com			Fabricant : supports pour élèves frigoristes
+xpair	Xpair	https://www.xpair.com/	autre	xpair.com			Génie climatique
+wikibooks	Wikilivres	https://fr.wikibooks.org/	autre	fr.wikibooks.org			Livres libres
+soudeurs	Soudeurs.com	https://www.soudeurs.com/	autre	soudeurs.com			
+fiches-auto	Fiches-auto	https://www.fiches-auto.fr/	autre	fiches-auto.fr			
+ctc	CTC, comité du cuir	https://www.ctcgroupe.com/	autre	ctcgroupe.com			
+leather	Leather Naturally	https://www.leathernaturally.org/	autre	leathernaturally.org			
+bbc	BBC Learning English	https://www.bbc.co.uk/learningenglish	autre	bbc.co.uk			
+histoire-image	L'Histoire par l'image	https://histoire-image.org/	autre	histoire-image.org			
+lfpt	La finance pour tous	https://www.lafinancepourtous.com/	autre	lafinancepourtous.com			
+insv	Institut national du sommeil et de la vigilance	https://institut-sommeil-vigilance.org/	autre	institut-sommeil-vigilance.org			
+ima	Institut pour les savoir-faire français	https://www.institut-metiersdart.org/	autre	institut-metiersdart.org			Métiers d'art
+mad	Musée des Arts décoratifs	https://madparis.fr/	autre	madparis.fr			
+ecole-metiers	École des métiers Dijon Métropole	https://www.ecoledesmetiers.fr/	autre	ecoledesmetiers.fr			Centre de formation d'apprentis
+g-sbssa	Académie de Grenoble, biotechnologies-santé	https://sbssa-pedagogie.web.ac-grenoble.fr/	officiel	sbssa-pedagogie.web.ac-grenoble.fr			

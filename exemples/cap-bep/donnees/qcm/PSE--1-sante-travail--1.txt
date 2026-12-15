@@ -1,0 +1,72 @@
+titre: Santé, sécurité, secours
+groupe: Vie quotidienne et travail
+Q: Quel numéro permet de joindre les secours dans toute l'Union européenne ?
++ 112
+- 115
+- 119
+- 3919
+C: 15 pour le SAMU, 18 pour les pompiers, 114 par message pour les personnes sourdes ou malentendantes.
+N: pse36
+Q: Devant un accident, le premier geste est de :
++ protéger, pour éviter un autre accident
+- déplacer la victime
+- donner à boire
+- attendre un responsable
+C: Protéger, examiner, alerter ou faire alerter, secourir.
+N: pse36
+Q: Quelle mesure de prévention est la plus efficace ?
++ supprimer le danger
+- porter un équipement individuel
+- poser une affiche
+- rappeler la consigne à l'oral
+C: L'équipement individuel vient après les mesures qui suppriment le danger ou protègent tout le monde.
+N: pse32 pse33
+Q: Une machine bruyante est un danger. Le risque, c'est :
++ la possibilité d'un dommage pour la personne exposée au bruit
+- la machine elle-même
+- le casque antibruit
+- la notice de la machine
+C: Le danger est la source ; le risque naît quand une personne y est exposée.
+N: pse33
+Q: À partir de quel niveau d'exposition sur huit heures le port des protections contre le bruit est-il obligatoire ?
++ 85 dB(A)
+- 40 dB(A)
+- 60 dB(A)
+- 140 dB(A)
+C: L'employeur met des protections à disposition dès 80 dB(A) ; leur port est obligatoire à partir de 85 dB(A).
+N: pse24 pse33
+Q: Le contrat d'apprentissage est signé entre l'apprenti et :
++ l'employeur
+- le lycée
+- le médecin du travail
+- France Travail
+C: C'est un contrat de travail, qui associe l'entreprise et un centre de formation.
+N: pse31
+Q: Qui se prononce sur l'aptitude d'un salarié à son poste ?
++ le médecin du travail
+- le médecin traitant
+- l'employeur
+- le comité social et économique
+C: Le médecin du travail conseille aussi l'employeur ; il reste tenu au secret médical.
+N: pse35
+Q: Dans un budget, laquelle de ces dépenses est fixe ?
++ le loyer
+- les sorties
+- les vêtements
+- les cadeaux
+C: Une dépense fixe revient à date régulière, pour un montant connu à l'avance.
+N: pse42
+Q: Pour un véhicule à moteur, l'assurance obligatoire couvre au moins :
++ les dommages causés aux autres
+- le vol du véhicule
+- le bris de glace
+- les dommages du véhicule assuré
+C: C'est la garantie de responsabilité civile, dite « au tiers ».
+N: pse41
+Q: Le document d'information communal sur les risques majeurs (DICRIM) indique :
++ les risques de la commune et la conduite à tenir
+- les accidents du travail de l'année
+- les travaux de voirie
+- les pharmacies de garde
+C: Il se consulte en mairie ou sur son site ; les sujets de prévention-santé-environnement le citent.
+N: pse22

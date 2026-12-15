@@ -1,0 +1,3 @@
+# Point de départ du site (les deux réponses du formulaire)
+domaines : CAP et BEP, toutes spécialités, matières générales comprises
+banques ou concours : CAP, BEP

@@ -1,0 +1,82 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_METALLIER.html",
+  "titre": "Référentiel du CAP Métallier"
+ },
+ "chapitres": [
+  {
+   "id": "met1",
+   "num": "EP1",
+   "titre": "Étude et préparation d'une intervention",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "met11",
+     "titre": "Lire plans et documents techniques",
+     "mots": "plan, coupe, cotation, profil"
+    },
+    {
+     "id": "met12",
+     "titre": "Choisir matériaux et quincailleries",
+     "mots": "acier, aluminium, tube, assemblage"
+    },
+    {
+     "id": "met13",
+     "titre": "Quantifier et débiter",
+     "mots": "fiche de débit, masse, longueur"
+    },
+    {
+     "id": "met14",
+     "titre": "Tracer et dessiner",
+     "mots": "développé, épure, croquis"
+    }
+   ]
+  },
+  {
+   "id": "met2",
+   "num": "EP2",
+   "titre": "Réalisation et mise en œuvre d'un ouvrage courant",
+   "partie": "Coefficient 9",
+   "notions": [
+    {
+     "id": "met21",
+     "titre": "Débiter, percer, plier",
+     "mots": "scie, perçage, cisaille, presse plieuse"
+    },
+    {
+     "id": "met22",
+     "titre": "Souder et assembler",
+     "mots": "MAG, arc, pointage, assemblage"
+    },
+    {
+     "id": "met23",
+     "titre": "Contrôler et finir",
+     "mots": "équerrage, meulage, protection"
+    },
+    {
+     "id": "met24",
+     "titre": "Poser sur chantier",
+     "mots": "fixation, niveau, levage"
+    }
+   ]
+  },
+  {
+   "id": "met3",
+   "num": "EP3",
+   "titre": "Maintenance des ouvrages et des équipements",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "met31",
+     "titre": "Entretenir et réparer un ouvrage",
+     "mots": "serrure, portail, réglage"
+    },
+    {
+     "id": "met32",
+     "titre": "Entretenir machines et outillages",
+     "mots": "graissage, affûtage, contrôle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_Charpentier_bois.html",
+  "titre": "Référentiel du CAP Charpentier bois"
+ },
+ "chapitres": [
+  {
+   "id": "chb1",
+   "num": "EP1",
+   "titre": "Préparation de la fabrication et de la mise en œuvre sur chantier",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "chb11",
+     "titre": "Lire les plans de charpente",
+     "mots": "ferme, plan, coupe, rampant"
+    },
+    {
+     "id": "chb12",
+     "titre": "Dessiner et tracer",
+     "mots": "épure, trait de charpente, vraie grandeur"
+    },
+    {
+     "id": "chb13",
+     "titre": "Établir les quantitatifs",
+     "mots": "débit, cubage, section"
+    }
+   ]
+  },
+  {
+   "id": "chb2",
+   "num": "EP2",
+   "titre": "Fabrication d'un ouvrage de charpente",
+   "partie": "Coefficient 9",
+   "notions": [
+    {
+     "id": "chb21",
+     "titre": "Tracer et tailler",
+     "mots": "tenon, mortaise, embrèvement"
+    },
+    {
+     "id": "chb22",
+     "titre": "Usiner avec les machines",
+     "mots": "portatif, corroyage, sécurité"
+    },
+    {
+     "id": "chb23",
+     "titre": "Assembler et contrôler",
+     "mots": "mise au levage, équerrage"
+    }
+   ]
+  },
+  {
+   "id": "chb3",
+   "num": "EP3",
+   "titre": "Mise en œuvre d'un ouvrage sur chantier",
+   "partie": "Coefficient 5",
+   "notions": [
+    {
+     "id": "chb31",
+     "titre": "Organiser le chantier et le levage",
+     "mots": "grue, élingage, échafaudage"
+    },
+    {
+     "id": "chb32",
+     "titre": "Poser charpentes et murs à ossature bois",
+     "mots": "ossature, contreventement, panne"
+    },
+    {
+     "id": "chb33",
+     "titre": "Isolation, étanchéité, bardage",
+     "mots": "pare-pluie, pare-vapeur, bardage"
+    }
+   ]
+  }
+ ]
+}

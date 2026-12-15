@@ -1,0 +1,141 @@
+{
+ "officiel": {
+  "url": "https://cache.media.education.gouv.fr/file/SP5-MEN-11-4-2019/40/9/spe626_annexe_1104409.pdf",
+  "titre": "Programme d'histoire-géographie, CAP (2019)"
+ },
+ "chapitres": [
+  {
+   "id": "hge1",
+   "num": "1",
+   "titre": "La France de la Révolution à la Vᵉ République : l'affirmation démocratique",
+   "partie": "Histoire",
+   "notions": [
+    {
+     "id": "hge11",
+     "titre": "La Révolution française",
+     "mots": "1789, citoyen, droits de l'homme, souveraineté"
+    },
+    {
+     "id": "hge12",
+     "titre": "La conquête de la République au XIXᵉ siècle",
+     "mots": "suffrage universel, 1848, IIIᵉ République, laïcité"
+    },
+    {
+     "id": "hge13",
+     "titre": "De la Résistance à la Vᵉ République",
+     "mots": "1944, vote des femmes, protection sociale, 1958"
+    }
+   ]
+  },
+  {
+   "id": "hge2",
+   "num": "2",
+   "titre": "La France et la construction européenne depuis 1950",
+   "partie": "Histoire",
+   "notions": [
+    {
+     "id": "hge21",
+     "titre": "Des Six aux élargissements",
+     "mots": "traité de Rome, CECA, élargissement"
+    },
+    {
+     "id": "hge22",
+     "titre": "Maastricht, l'euro et les citoyens",
+     "mots": "Union européenne, monnaie unique, frontière"
+    }
+   ]
+  },
+  {
+   "id": "hge3",
+   "num": "3",
+   "titre": "Transports et mobilités",
+   "partie": "Géographie",
+   "notions": [
+    {
+     "id": "hge31",
+     "titre": "Les mobilités des personnes",
+     "mots": "déplacement, migration, tourisme"
+    },
+    {
+     "id": "hge32",
+     "titre": "Le transport des marchandises",
+     "mots": "conteneur, réseau, logistique, port"
+    },
+    {
+     "id": "hge33",
+     "titre": "Transports et développement durable",
+     "mots": "accessibilité, pollution, aménagement"
+    }
+   ]
+  },
+  {
+   "id": "hge4",
+   "num": "4",
+   "titre": "Espaces urbains : acteurs et enjeux",
+   "partie": "Géographie",
+   "notions": [
+    {
+     "id": "hge41",
+     "titre": "Vivre en ville",
+     "mots": "urbanisation, métropole, quartier, inégalité"
+    },
+    {
+     "id": "hge42",
+     "titre": "Aménager la ville",
+     "mots": "acteur, projet urbain, ville durable"
+    }
+   ]
+  },
+  {
+   "id": "hge5",
+   "num": "5",
+   "titre": "Droits, libertés et responsabilité",
+   "partie": "Enseignement moral et civique",
+   "notions": [
+    {
+     "id": "hge51",
+     "titre": "L'État de droit garant des libertés",
+     "mots": "laïcité, droits fondamentaux, loi"
+    },
+    {
+     "id": "hge52",
+     "titre": "La liberté de l'information",
+     "mots": "presse, pluralisme, liberté d'expression"
+    },
+    {
+     "id": "hge53",
+     "titre": "Protéger l'environnement et la biodiversité",
+     "mots": "droits environnementaux, transition écologique"
+    },
+    {
+     "id": "hge54",
+     "titre": "La délibération dans les institutions",
+     "mots": "démocratie, parlement, Europe"
+    }
+   ]
+  },
+  {
+   "id": "hge6",
+   "num": "6",
+   "titre": "Cohésion et diversité dans une société démocratique",
+   "partie": "Enseignement moral et civique",
+   "notions": [
+    {
+     "id": "hge61",
+     "titre": "Les valeurs de la République et la cohésion sociale",
+     "mots": "solidarité, égalité, discrimination, racisme"
+    },
+    {
+     "id": "hge62",
+     "titre": "La République et la Nation",
+     "mots": "indivisibilité, décentralisation, nationalité"
+    },
+    {
+     "id": "hge63",
+     "titre": "L'engagement politique des citoyens",
+     "mots": "vote, parti, association"
+    }
+   ]
+  }
+ ]
+}

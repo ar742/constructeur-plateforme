@@ -124,6 +124,7 @@ footer .footer-brand{font-family:'DM Serif Display','Repli Serif',serif;font-siz
 .seg-btn{font-family:inherit;font-size:.86rem;font-weight:500;color:var(--muted);background:transparent;border:1px solid transparent;border-radius:6px;padding:.4rem .8rem;cursor:pointer;transition:all .15s;text-align:center;white-space:nowrap;}
 .seg-btn:hover{color:var(--ink);}
 .seg-btn.on{background:var(--carte);color:var(--accent);border-color:var(--border);box-shadow:0 1px 3px var(--ombre);}
+.domField:has(.dense){flex:1 1 100%;}.seg.dense{display:grid;}.seg.dense .seg-btn{white-space:normal;line-height:1.25;padding:.4rem .5rem;}.seg.dense .lg{display:none;}.seg.dense .moy{display:inline;}   /* plus de huit matières */
 .seg-btn.seg-retour{color:var(--accent);border:1px dashed var(--accent);}
 .seg-btn .ct,.seg-btn .moy,.prog-off .ct,.lnk .ct{display:none;}
 .affField{flex:1 1 0;min-width:0;margin-left:auto;}
@@ -353,6 +354,7 @@ html:not(.pret) .p1 .selector-inner{min-height:90px;}
   .domField,.affField{width:100%;margin-left:0;flex:0 0 100%;}
   .domField .seg,.affField .seg{display:flex;width:100%;gap:.2rem;padding:.2rem;}
   .domField .seg-btn,.affField .seg-btn{flex:1 1 0;min-width:0;padding:.42rem .2rem;font-size:.78rem;}
+  .domField .seg.dense{display:grid;grid-template-columns:1fr 1fr !important;}.domField .seg.dense .seg-btn{font-size:.8rem;}
   .seg-btn .lg,.seg-btn .moy,.prog-off .lg,.lnk .lg{display:none !important;}.seg-btn .ct,.prog-off .ct,.lnk .ct{display:inline;}
   .prog-off{font-size:.66rem;padding:.28rem .5rem;}.count-pill{font-size:.66rem;padding:.22rem .6rem;}
   .filField{order:1;}.count-pill{order:2;margin-left:auto;}.domField{order:3;}.affField{order:4;}.prog-off{order:5;}

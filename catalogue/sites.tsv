@@ -155,3 +155,52 @@ secteurs	nom	url	type	importance	nature	hotes
 21	Cinémathèque française	https://www.cinematheque.fr/	autre	68	Institution : cinéma
 21	Numeridanse	https://numeridanse.com/	video	62	Vidéos de danse
 21	Musicologie.org	https://www.musicologie.org/	autre	56	Revue, dictionnaire de musique
+CAP	Éduscol : le CAP, ses spécialités et leurs textes	https://eduscol.education.gouv.fr/5568/le-certificat-d-aptitude-professionnelle-cap	autre	86	Ministère : textes officiels
+CAP	Centre de ressources Hôtellerie-restauration	https://www.hotellerie-restauration.ac-versailles.fr/	autre	84	Académie : cours et annales
+CAP	Centre de ressources Métiers de l'alimentation	https://www.metiers-alimentation.ac-versailles.fr/	autre	83	Académie : cours et annales
+CAP	Lettres-histoire, académie de Versailles	https://lettres-histoire.ac-versailles.fr/	autre	82	Académie : cours et annales
+CAP	CERPEG, métiers du tertiaire	https://j4.cerpeg.fr/	autre	80	Réseau national : commerce, logistique
+CAP	maths-sciences.fr	https://www.maths-sciences.fr/	professeur	79	Professeur : cours et exercices
+CAP	Éduscol STI, métiers de l'industrie et du bâtiment	https://sti.eduscol.education.fr/	autre	78	Ministère : cours et annales
+CAP	Santé et sciences sociales, académie de Versailles	https://sbssa.ac-versailles.fr/	autre	76	Académie : coiffure, petite enfance, santé
+CAP	Mathématiques et physique-chimie, académie de Versailles	https://mathsciences.ac-versailles.fr/	autre	72	Académie : cours
+CAP	Direction de l'éducation de Polynésie	https://www.education.pf/	autre	68	Académie : annales
+BREVET	maths et tiques	https://www.maths-et-tiques.fr/	professeur	86	Professeur : cours et exercices
+BREVET	APMEP, annales de mathématiques	https://www.apmep.fr/Annales-du-Brevet-des-colleges	autre	84	Association de professeurs : annales corrigées
+BREVET	Lumni, collège	https://www.lumni.fr/college	autre	82	Audiovisuel public : cours
+BREVET	MathALÉA	https://coopmaths.fr/alea/	professeur	80	Association de professeurs : exercices
+BREVET	Mathenpoche	https://mathenpoche.sesamath.net/	professeur	78	Association de professeurs : exercices
+BREVET	Physagreg	https://www.physagreg.fr/	professeur	76	Professeur : cours et vidéos
+BREVET	L'histoire par l'image	https://histoire-image.org/	autre	72	Institution : études de documents
+BREVET	Mathovore	https://www.mathovore.fr/	professeur	70	Professeur : cours et exercices
+BREVET	Alloprof	https://www.alloprof.qc.ca/	autre	66	Service public du Québec : fiches
+BREVET	Éduscol	https://eduscol.education.gouv.fr/	autre	64	Ministère : programmes
+BAC	maths et tiques	https://www.maths-et-tiques.fr/	professeur	86	Professeur : cours et exercices
+BAC	Labolycée, physique-chimie	https://labolycee.org/	professeur	85	Professeurs : annales corrigées
+BAC	APMEP, annales de mathématiques	https://www.apmep.fr/Annales-Terminale-Generale	autre	86	Association de professeurs : annales
+BAC	Sujet de bac	https://www.sujetdebac.fr/	autre	84	Annales, toutes matières
+BAC	SES Webclass	https://ses.webclass.fr/	professeur	82	Professeurs : cours
+BAC	Melchior	https://www.melchior.fr/	autre	80	Association : économie
+BAC	Physagreg	https://www.physagreg.fr/	professeur	78	Professeur : cours et vidéos
+BAC	Commentaire composé	https://commentairecompose.fr/	professeur	77	Professeur : français
+BAC	Magister	https://www.site-magister.com/	professeur	76	Professeur : français
+BAC	Informatique au lycée	https://pixees.fr/informatiquelycee/	professeur	75	Professeur : cours de NSI
+BAC	Les Clionautes	https://www.clionautes.org/	professeur	72	Association de professeurs : histoire-géographie
+BAC	Lumni, lycée	https://www.lumni.fr/lycee	autre	70	Audiovisuel public : cours
+BAC	Vie publique	https://www.vie-publique.fr/	autre	66	Institution : fiches
+BACPRO	maths-sciences.fr	https://www.maths-sciences.fr/	professeur	86	Professeur : cours et exercices
+BACPRO	Lettres-histoire, académie de Versailles	https://lettres-histoire.ac-versailles.fr/	autre	84	Académie : cours et annales
+BACPRO	Éduscol STI	https://sti.eduscol.education.fr/	autre	83	Ministère : cours et annales
+BACPRO	CERPEG, métiers du tertiaire	https://j4.cerpeg.fr/	autre	82	Réseau national : commerce, gestion
+BACPRO	Centre de ressources Hôtellerie-restauration	https://www.hotellerie-restauration.ac-versailles.fr/	autre	80	Académie : cours et annales
+BACPRO	Centre de ressources Métiers de l'alimentation	https://www.metiers-alimentation.ac-versailles.fr/	autre	79	Académie : cours et annales
+BACPRO	Santé et sciences sociales, académie de Versailles	https://sbssa.ac-versailles.fr/	autre	78	Académie : santé, social, coiffure
+BACPRO	Mathématiques et physique-chimie, académie de Versailles	https://mathsciences.ac-versailles.fr/	autre	74	Académie : cours
+BTS	APMEP, annales de mathématiques	https://www.apmep.fr/Annales-BTS	autre	86	Association de professeurs : annales
+BTS	Éduscol STI	https://sti.eduscol.education.fr/	autre	84	Ministère : cours et annales
+BTS	Réseau CERTA	https://www.reseaucerta.org/	autre	83	Réseau national : informatique et gestion
+BTS	CRCOM, économie et gestion	https://crcom.ac-versailles.fr/	autre	82	Réseau national : commerce, gestion
+BTS	Sitelec	https://sitelec.org/	professeur	80	Professeur : génie électrique
+BTS	Centre de ressources Hôtellerie-restauration	https://www.hotellerie-restauration.ac-versailles.fr/	autre	78	Académie : cours et annales
+BTS	Magister	https://www.site-magister.com/	professeur	76	Professeur : culture générale
+BTS	ChloroFil, enseignement agricole	https://chlorofil.fr/	autre	72	Ministère de l'Agriculture : textes

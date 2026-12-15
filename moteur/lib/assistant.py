@@ -374,7 +374,7 @@ class Ecrans(EcranDomaine):
         sug = [(k, n, s) for k, n, d, _ in catalogues() for s in self.sources_de(d) if not any(hote(s["url"]) == hote(o["url"]) for o in L)]
         out = '<p>Par ordre d\'importance. Pour revoir la liste proposée : <a href="domaine#sites">État des lieux</a>.</p>' if self.audit() else ""
         out += section("Les sites retenus (%d)" % len(L), form("<table><tbody>%s</tbody></table>" % tab, "Enregistrer", "maj")) if L else ""
-        out += section("Ajouter des sites", "<p>Les meilleurs sites, dans l'ordre : sites officiels des concours, universités et grandes écoles, sites de professeurs, revues. Coller l'adresse de la page qui <b>liste</b> les documents plutôt que l'accueil.</p>" + form(
+        out += section("Ajouter des sites", "<p>Les meilleurs sites, dans l'ordre : sites officiels des examens et des concours, universités et écoles, académies, sites de professeurs, revues. Coller l'adresse de la page qui <b>liste</b> les documents plutôt que l'accueil.</p>" + form(
             '<label>Adresses <span class="x">— une par ligne, en https</span></label>%s<label>Nature de ces sites</label>%s' % (zone("urls", "", "https://www.univ-exemple.fr/cours-de-droit"), choix("type", list(NOMS_TYPES.items()), "universite")), "Vérifier et ajouter", "ajout"))
         if sug:
             out += "<details><summary>Sites des catalogues (%d)</summary>%s</details>" % (len(sug), section("", form('<div class="o">%s</div>' % "".join(

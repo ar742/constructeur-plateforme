@@ -1,0 +1,34 @@
+{
+ "texte": "D'après les sujets de 2021 à 2025 : une heure, réponses sur le sujet. Une première partie porte sur la santé et l'environnement, une seconde sur une situation de travail, suivie d'un accident.",
+ "conseils": [
+  {
+   "titre": "Deux thèmes de vie, un thème de métier",
+   "texte": "Sommeil en 2024 et en 2025, séisme en 2024, activité physique et pollution numérique en 2023, contraception et risques majeurs en 2021.",
+   "epreuves": [
+    "pse-2025-nat",
+    "pse-2024-nat",
+    "pse-2023-nat",
+    "pse-2021-nat"
+   ]
+  },
+  {
+   "titre": "Savoir raconter comment le dommage apparaît",
+   "texte": "Danger, situation dangereuse, événement, dommage : le schéma est à compléter dans la seconde partie.",
+   "epreuves": [
+    "pse-2021-nat"
+   ]
+  },
+  {
+   "titre": "Protéger, examiner, alerter, secourir",
+   "texte": "L'accident final demande l'ordre des gestes, le numéro à appeler et le contenu du message.",
+   "epreuves": [
+    "pse-2023-nat",
+    "pse-2021-nat"
+   ]
+  }
+ ],
+ "erreurs": [
+  "Proposer un équipement individuel avant d'avoir cherché à supprimer le danger.",
+  "Donner un conseil général au lieu d'utiliser le document."
+ ]
+}

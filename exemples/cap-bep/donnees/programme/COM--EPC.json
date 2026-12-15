@@ -1,0 +1,97 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_EPC.html",
+  "titre": "Référentiel du CAP Équipier polyvalent du commerce"
+ },
+ "chapitres": [
+  {
+   "id": "epc1",
+   "num": "EP1",
+   "titre": "Réception et suivi des commandes",
+   "partie": "Coefficient 3",
+   "notions": [
+    {
+     "id": "epc11",
+     "titre": "Participer à la passation des commandes",
+     "mots": "commande, rupture, seuil"
+    },
+    {
+     "id": "epc12",
+     "titre": "Réceptionner et contrôler",
+     "mots": "livraison, bon de livraison, réserve, anomalie"
+    },
+    {
+     "id": "epc13",
+     "titre": "Stocker",
+     "mots": "réserve, rotation, inventaire"
+    },
+    {
+     "id": "epc14",
+     "titre": "Préparer les commandes des clients",
+     "mots": "retrait, colis, livraison"
+    }
+   ]
+  },
+  {
+   "id": "epc2",
+   "num": "EP2",
+   "titre": "Mise en valeur et approvisionnement",
+   "partie": "Coefficient 5",
+   "notions": [
+    {
+     "id": "epc21",
+     "titre": "Approvisionner, mettre en rayon, ranger",
+     "mots": "facing, balisage, linéaire"
+    },
+    {
+     "id": "epc22",
+     "titre": "Mettre en valeur les produits et l'espace",
+     "mots": "vitrine, implantation, signalétique"
+    },
+    {
+     "id": "epc23",
+     "titre": "Participer à la gestion des stocks",
+     "mots": "démarque, inventaire, casse"
+    },
+    {
+     "id": "epc24",
+     "titre": "Participer à la lutte contre la démarque et le gaspillage",
+     "mots": "perte, vol, invendu"
+    }
+   ]
+  },
+  {
+   "id": "epc3",
+   "num": "EP3",
+   "titre": "Conseil et accompagnement du client dans son parcours d'achat",
+   "partie": "Coefficient 6",
+   "notions": [
+    {
+     "id": "epc31",
+     "titre": "Préparer son environnement de travail",
+     "mots": "tenue, caisse, point de vente"
+    },
+    {
+     "id": "epc32",
+     "titre": "Prendre contact avec le client",
+     "mots": "accueil, digital, téléphone"
+    },
+    {
+     "id": "epc33",
+     "titre": "Accompagner le parcours d'achat",
+     "mots": "besoin, argumentation, vente complémentaire"
+    },
+    {
+     "id": "epc34",
+     "titre": "Finaliser la prise en charge",
+     "mots": "encaissement, prise de congé, fidélité"
+    },
+    {
+     "id": "epc35",
+     "titre": "Recevoir les réclamations courantes",
+     "mots": "retour, échange, réclamation"
+    }
+   ]
+  }
+ ]
+}

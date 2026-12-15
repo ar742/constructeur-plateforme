@@ -24,7 +24,8 @@
     if(SITE.filieres.length<2)sel.parentNode.hidden=true;};
   C.poserDomaines=function(seg,doms,courant,chg){
     seg.innerHTML=doms.map(function(id){var d=C.dom(id);return '<button type="button" class="seg-btn'+(id===courant?' on':'')+'" data-d="'+C.esc(id)+'" aria-pressed="'+(id===courant)+'" title="'+C.esc(d.nom)+'"><span class="lg">'+C.esc(d.nom)+'</span><span class="moy">'+C.esc(d.moyen||d.nom)+'</span><span class="ct">'+C.esc(d.court||d.moyen||d.nom)+'</span></button>';}).join('');
-    seg.style.gridTemplateColumns='repeat('+(doms.length>4?3:(doms.length===1?1:2))+',1fr)';
+    var dense=doms.length>8;seg.classList.toggle('dense',dense);
+    seg.style.gridTemplateColumns=dense?'repeat(auto-fill,minmax(10.5rem,1fr))':'repeat('+(doms.length>4?3:(doms.length===1?1:2))+',1fr)';
     seg.onclick=function(ev){var b=ev.target.closest('button[data-d]');if(b)chg(b.getAttribute('data-d'));};};
   C.plur=function(n,un,des){return n+' '+(n>1?des:un);};
   /* Bandeau d'usage, masquable */
@@ -53,21 +54,22 @@
   C.analyseHtml=function(f,d,vue){
     var A=window.ANA&&ANA[C.cle(f,d)+'|'+vue]||{},eps=(window.EP||[]).filter(function(e){return e.v===(vue==='oraux'?'o':'e')&&C.concerne(e,f,d);});
     var F=C.fil(f),D=C.dom(d),n=eps.length,ids={};eps.forEach(function(e){ids[e.i]=1;});
-    var h='<h2>'+(vue==='oraux'?'Synthèse des oraux':'Analyse des épreuves écrites')+' — <em>'+C.esc(F.court||F.nom)+' · '+C.esc(D.nom)+'</em></h2>';
+    var W=SITE.ecrits||'Écrits',rap=eps.some(function(e){return e.doc.some(function(x){return x[0]==='rapport';});});
+    var h='<h2>'+(vue==='oraux'?'Synthèse des oraux':'Analyse des épreuves'+(W==='Écrits'?' écrites':''))+' — <em>'+C.esc(F.court||F.nom)+' · '+C.esc(D.nom)+'</em></h2>';
     var ans=eps.map(function(e){return e.a;}).sort();
-    h+='<p class="es-n">'+C.plur(n,'épreuve recensée','épreuves recensées')+(n?', '+(ans[0]===ans[n-1]?ans[0]:ans[0]+'-'+ans[n-1]):'')+'. Conseils rédigés par une IA d’après les énoncés et les rapports du jury ; non officiels.</p>';
+    h+='<p class="es-n">'+C.plur(n,'épreuve recensée','épreuves recensées')+(n?', '+(ans[0]===ans[n-1]?ans[0]:ans[0]+'-'+ans[n-1]):'')+'. Conseils rédigés par une IA d’après les énoncés'+(rap?' et les rapports du jury':'')+' ; non officiels.</p>';
     if(A.texte)h+='<p>'+A.texte+'</p>';
     if(n){var pb={};eps.forEach(function(e){(pb[e.b]=pb[e.b]||[]).push(e);});
-      h+='<h3>Par banque</h3><table class="es-t"><thead><tr><th>Banque</th><th>Épreuves</th><th>Sessions</th><th>Corrigés</th><th>Rapports</th></tr></thead><tbody>'+
+      h+='<h3>Par '+C.esc((SITE.banque||'Banque').toLowerCase())+'</h3><table class="es-t"><thead><tr><th>'+C.esc(SITE.banque||'Banque')+'</th><th>Épreuves</th><th>Sessions</th><th>Corrigés</th>'+(rap?'<th>Rapports</th>':'')+'</tr></thead><tbody>'+
         Object.keys(pb).map(function(b){var L=pb[b],y=L.map(function(e){return e.a;}).sort();function nb(k){return L.filter(function(e){return e.doc.some(function(x){return x[0]===k;});}).length;}
-          return '<tr><td>'+C.esc(C.bq(b).nom)+(A.banques&&A.banques[b]?'<br><span class="es-n">'+A.banques[b]+'</span>':'')+'</td><td>'+L.length+'</td><td>'+(y[0]===y[y.length-1]?y[0]:y[0]+'-'+y[y.length-1])+'</td><td>'+nb('corrige')+'</td><td>'+nb('rapport')+'</td></tr>';}).join('')+'</tbody></table>';
+          return '<tr><td>'+C.esc(C.bq(b).nom)+(A.banques&&A.banques[b]?'<br><span class="es-n">'+A.banques[b]+'</span>':'')+'</td><td>'+L.length+'</td><td>'+(y[0]===y[y.length-1]?y[0]:y[0]+'-'+y[y.length-1])+'</td><td>'+nb('corrige')+'</td>'+(rap?'<td>'+nb('rapport')+'</td>':'')+'</tr>';}).join('')+'</tbody></table>';
       var ch=[],vues={};C.filAvecInclus(f).forEach(function(ff){C.chapitres(ff,d).forEach(function(c){var s={};C.concordances(c).forEach(function(x){if(ids[x.e])s[x.e]=vues[x.e]=1;});var k=Object.keys(s).length;if(k)ch.push([c,k]);});});
       ch.sort(function(a,b){return b[1]-a[1];});
       var m=Object.keys(vues).length;
       if(ch.length)h+='<h3>Chapitres les plus présents</h3><p class="es-n">Part des '+m+' épreuves rattachées à un chapitre.</p>'+C.barres(ch.slice(0,12).map(function(x){return ['<a href="chapitres/'+x[0].u+'">'+C.esc(x[0].n+'. '+x[0].t)+'</a>',100*x[1]/m,Math.round(100*x[1]/m)+' %'];}));}
     function liste(t,L){if(!L||!L.length)return '';return '<h3>'+t+'</h3><ul>'+L.map(function(x){var ep=(x.epreuves||[]).map(function(i){var e=C.epreuve(i);return e?'<a href="annales.html?f='+f+'&d='+d+'&v='+(e.v==='o'?'oraux':'annee')+'&e='+encodeURIComponent(i)+'">'+C.esc(C.bq(e.b).nom+' '+e.a)+'</a>':'';}).filter(Boolean).join(', ');
       return '<li>'+(x.titre?'<b>'+x.titre+'</b> — ':'')+x.texte+(ep?' <span class="es-n">('+ep+')</span>':'')+'</li>';}).join('')+'</ul>';}
-    h+=liste('Conseils',A.conseils)+liste('Erreurs relevées par les jurys',A.erreurs);
+    h+=liste('Conseils',A.conseils)+liste(rap?'Erreurs relevées par les jurys':'Erreurs à éviter',A.erreurs);
     return h;};
   C.aAnalyse=function(f,d,vue){var A=window.ANA&&ANA[C.cle(f,d)+'|'+vue];return !!A;};
   C.concerne=function(e,f,d){return (e.f==='*'||e.f.indexOf(f)>=0)&&(e.d==='*'||e.d.indexOf(d)>=0);};

@@ -1,0 +1,69 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_BOUCHER.html",
+  "titre": "Référentiel du CAP Boucher"
+ },
+ "chapitres": [
+  {
+   "id": "bch1",
+   "num": "EP1",
+   "titre": "Approvisionnement, organisation et transformation des viandes",
+   "partie": "Coefficient 11",
+   "notions": [
+    {
+     "id": "bch11",
+     "titre": "Réceptionner et stocker",
+     "mots": "carcasse, traçabilité, estampille, température"
+    },
+    {
+     "id": "bch12",
+     "titre": "Connaître les espèces et les morceaux",
+     "mots": "bœuf, veau, agneau, porc, classement"
+    },
+    {
+     "id": "bch13",
+     "titre": "Découper, désosser, séparer",
+     "mots": "coupe, muscle, quartier"
+    },
+    {
+     "id": "bch14",
+     "titre": "Parer, éplucher, ficeler",
+     "mots": "préparation, rôti"
+    },
+    {
+     "id": "bch15",
+     "titre": "Hygiène, sciences et gestion appliquées",
+     "mots": "HACCP, maturation, rendement"
+    }
+   ]
+  },
+  {
+   "id": "bch2",
+   "num": "EP2",
+   "titre": "Préparation à la commercialisation",
+   "partie": "Coefficient 7",
+   "notions": [
+    {
+     "id": "bch21",
+     "titre": "Trancher et présenter",
+     "mots": "bavette, entrecôte, barquette"
+    },
+    {
+     "id": "bch22",
+     "titre": "Préparations bouchères",
+     "mots": "farce, paupiette, brochette"
+    },
+    {
+     "id": "bch23",
+     "titre": "Conseiller le client",
+     "mots": "mode de cuisson, argumentation, poids"
+    },
+    {
+     "id": "bch24",
+     "titre": "Calculer un prix et étiqueter",
+     "mots": "prix de vente, rendement, étiquetage"
+    }
+   ]
+  }
+ ]
+}

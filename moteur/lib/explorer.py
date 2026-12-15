@@ -71,6 +71,9 @@ class Exploration:
         larges = {o["nom"] for o in audit.concours(sect) if len(o["secteurs"].split()) >= 8}
         cles = [m.replace("-", "[^a-z0-9]+") for o in audit.disciplines() if o["code"] in sect for m in o["mots"].split() if len(m) > 3] + [re.escape(sans_accents(d["nom"])) for d in site["domaines"]]
         filtre = re.compile(r"(?<![a-z])(%s)" % "|".join(cles)) if cles else None
+        # diplôme d'un niveau donné (brevet, CAP, bac…) : les mots d'un autre niveau écartent le document
+        hors = [o.get("hors", "") for o in audit.disciplines() if o["code"] in sect]
+        self.hors = re.compile(hors[0]) if len(hors) == 1 and hors[0] else None
         self.filtres = {s["id"]: filtre for s in self.sources if s["remarque"].startswith("concours : ") and s["remarque"][11:] in larges}
         # pages regroupant plusieurs concours : le catalogue dit quels mots retenir
         self.sites_concours = {"concours : " + o["nom"]: o["site"] for o in audit.concours(sect)}
@@ -175,7 +178,8 @@ class Exploration:
                         annales += not self.trieur.annale(v, self.cand[v])["manque"]
                     return
                 ici = re.match("(%s)([/?#]|$)" % "|".join(re.escape(y) for y in depuis if not y.endswith("/")), v) or v.startswith(tuple(y for y in depuis if y.endswith("/")))
-                if officiel and (not ici and bout(v) != bout(officiel) or precise and prof < 9 and not ici and not ANNALES.search(nom)):
+                an = prof == 1 and bout(v) == bout(s["url"]) and ANNALES.search(lib) and re.search(r"\b20\d\d\b", lib)      # « Brevet 2025 — 14 sujets » : la page d'une année
+                if officiel and not an and (not ici and bout(v) != bout(officiel) or precise and prof < 9 and not ici and not ANNALES.search(nom)):
                     return
                 suite = prof < 9 and re.search(r"[?&]page=\d+|/page/\d+", v)      # page suivante d'une liste
                 score, chap = 4 if suite else 3 * bool(ANNALES.search(nom)) + 2 * mat, None
@@ -241,8 +245,11 @@ class Exploration:
                 continue
             if typ == "html":
                 titre = self.titre(f, fond) or lib
+                page = urllib.parse.unquote(urllib.parse.urlsplit(u).path) + " " + titre
+                if prof and not PAGE_ANNALES.search(sans_accents(page)):
+                    page += " " + lib      # « Brevet 2025 », atteinte par « Brevet 2025 — 14 sujets — 14 corrigés »
                 for v, l in liens:
-                    proposer(v.split("#", 1)[0], l, prof + 1, 0.4, urllib.parse.unquote(urllib.parse.urlsplit(u).path) + " " + titre)
+                    proposer(v.split("#", 1)[0], l, prof + 1, 0.4, page)
             elif len(lib) > 6 and self.cl.noter(lib) == [] and self.cl.noter(self.titre_pdf(texte)):
                 titre = self.titre_pdf(texte)      # « le diaporama associé » : la première ligne du document en dit plus
             else:
@@ -302,6 +309,8 @@ class Exploration:
         net = re.sub(r"\s*\([\d.,]+ *[KMG]o?B?\)$|^(t[ée]l[ée]charger\s+)+(le |la |les )?", "", lib, flags=re.I).strip(" ,;–—-")
         if re.fullmatch(r"[0-9a-f _-]{16,}", fic) or not re.search(r"[A-Za-z]{3}", fic):
             return net or lib
+        if len(net) < 90 and re.search(r"[^\W\d_]{4,}.* \d+(er)? [a-zéû]{3,9} 20\d\d\b", net):      # « Asie 9 juin 2025 » vaut mieux que « Brevet Asie 9 06 2025 FH2 »
+            return net
         return net if n(net) >= 3 and n(net) >= n(fic) and len(net) < 140 else fic
 
     @staticmethod
@@ -315,6 +324,8 @@ class Exploration:
     def garder(self, s, url, titre, lib, texte, typ, nbp, page=""):
         """Retient le document s'il ressemble au programme, ou si c'est une annale d'un site officiel."""
         if normaliser(url) in self.connus:
+            return False
+        if self.hors and self.hors.search(sans_accents(re.sub(r"[-_/.+%]+", " ", titre + " " + lib + " " + urllib.parse.unquote(urllib.parse.urlsplit(url).path)))):
             return False
         court = " ".join(texte.split())
         notes = self.cl.noter(titre + " " + lib, court[:5000])

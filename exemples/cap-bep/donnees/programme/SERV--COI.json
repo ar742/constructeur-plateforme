@@ -1,0 +1,69 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_MDC.html",
+  "titre": "Référentiel du CAP Métiers de la coiffure"
+ },
+ "chapitres": [
+  {
+   "id": "coi1",
+   "num": "EP1",
+   "titre": "Techniques de coiffure",
+   "partie": "Coefficient 13",
+   "notions": [
+    {
+     "id": "coi11",
+     "titre": "Diagnostic du cheveu et du cuir chevelu",
+     "mots": "cheveu, kératine, anomalie, cuir chevelu"
+    },
+    {
+     "id": "coi12",
+     "titre": "Hygiène et soins capillaires",
+     "mots": "shampooing, soin, pH"
+    },
+    {
+     "id": "coi13",
+     "titre": "Coupes femme, homme, enfant",
+     "mots": "dégradé, séparation, contour"
+    },
+    {
+     "id": "coi14",
+     "titre": "Couleur",
+     "mots": "échelle des tons, reflet, oxydation, éclaircissement"
+    },
+    {
+     "id": "coi15",
+     "titre": "Mise en forme temporaire et durable",
+     "mots": "brushing, permanente, réducteur, fixateur"
+    },
+    {
+     "id": "coi16",
+     "titre": "Biologie, produits et matériels",
+     "mots": "peau, cosmétique, stérilisation"
+    }
+   ]
+  },
+  {
+   "id": "coi2",
+   "num": "EP2",
+   "titre": "Relation clientèle et participation à l'activité de l'entreprise",
+   "partie": "Coefficient 3",
+   "notions": [
+    {
+     "id": "coi21",
+     "titre": "Accueillir et prendre congé",
+     "mots": "accueil, rendez-vous, fiche client"
+    },
+    {
+     "id": "coi22",
+     "titre": "Conseiller et vendre",
+     "mots": "produit, argument, service"
+    },
+    {
+     "id": "coi23",
+     "titre": "Vie de l'entreprise",
+     "mots": "stock, salon, encaissement, équipe"
+    }
+   ]
+  }
+ ]
+}

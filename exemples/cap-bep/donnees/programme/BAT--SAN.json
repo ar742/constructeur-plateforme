@@ -1,0 +1,72 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/cap_mis.html",
+  "titre": "Référentiel du CAP Monteur en installations sanitaires"
+ },
+ "chapitres": [
+  {
+   "id": "san1",
+   "num": "EP1",
+   "titre": "Étude et préparation d'une intervention",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "san11",
+     "titre": "Lire plans et schémas d'installation",
+     "mots": "plan, schéma, eau froide, évacuation"
+    },
+    {
+     "id": "san12",
+     "titre": "Choisir équipements et matériaux",
+     "mots": "robinetterie, cuivre, PER, PVC"
+    },
+    {
+     "id": "san13",
+     "titre": "Quantifier et organiser",
+     "mots": "nomenclature, métré, mode opératoire"
+    }
+   ]
+  },
+  {
+   "id": "san2",
+   "num": "EP2",
+   "titre": "Réalisation d'un ouvrage courant",
+   "partie": "Coefficient 8",
+   "notions": [
+    {
+     "id": "san21",
+     "titre": "Façonner et assembler les tubes",
+     "mots": "cintrage, brasage, emboîture, sertissage"
+    },
+    {
+     "id": "san22",
+     "titre": "Poser appareils et canalisations",
+     "mots": "lavabo, WC, douche, fixation"
+    },
+    {
+     "id": "san23",
+     "titre": "Contrôler et mettre en eau",
+     "mots": "pression, étanchéité, essai"
+    }
+   ]
+  },
+  {
+   "id": "san3",
+   "num": "EP3",
+   "titre": "Réalisation de travaux spécifiques",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "san31",
+     "titre": "Raccorder un appareil",
+     "mots": "chauffe-eau, groupe de sécurité, raccordement électrique"
+    },
+    {
+     "id": "san32",
+     "titre": "Entretenir et dépanner",
+     "mots": "fuite, détartrage, remplacement"
+    }
+   ]
+  }
+ ]
+}

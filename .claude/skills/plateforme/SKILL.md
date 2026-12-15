@@ -1,6 +1,6 @@
 ---
 name: plateforme
-description: Construit, étape par étape, un site de ressources et d'annales de concours pour un domaine d'études (droit, économie, lettres, sciences…) à partir des deux réponses du formulaire. À utiliser quand l'utilisateur tape /plateforme, demande de construire, reprendre, compléter, contrôler ou exporter une plateforme.
+description: Construit, étape par étape, un site de ressources et d'annales d'examens ou de concours pour un domaine d'études (droit, économie, lettres, sciences, CAP, brevet…) à partir des deux réponses du formulaire. À utiliser quand l'utilisateur tape /plateforme, demande de construire, reprendre, compléter, contrôler ou exporter une plateforme.
 argument-hint: "[nom du projet] [hebdo | étape N | export]"
 ---
 
@@ -14,7 +14,8 @@ Commande, depuis le dossier de l'outil : `py -3 -X utf8 moteur/plateforme.py <co
 
 1. Lis `projets/<nom>/depart.txt` (les deux réponses) et lance `etat -p <nom>` : il donne la prochaine étape.
    - `projets/<nom>/candidats.json` existe : le projet a été commencé **sans Claude**, par le questionnaire. Les tableaux sont les mêmes : ne refais rien de ce qui est rempli. Ce fichier contient aussi les documents trouvés par l'exploration et pas encore triés (`etat` vide) : commence par eux, ils coûtent moins qu'une recherche. `etat-des-lieux.json`, s'il existe, donne discipline, effectifs, masters et universités classées.
-   - Le domaine figure dans `catalogue/` ou `exemples/` : pars de ses `donnees/` (programme, sites), à revérifier. Sinon, `catalogue/matieres.tsv`, `concours.tsv` et `sites.tsv` listent, par discipline, matières, concours (avec leurs pages d'annales) et sites de référence.
+   - Le domaine figure dans `catalogue/` ou `exemples/` : pars de ses `donnees/` (programme, sites), à revérifier. Sinon, `catalogue/matieres.tsv`, `concours.tsv` et `sites.tsv` listent, par discipline, matières, examens et concours (avec leurs pages d'annales) et sites de référence.
+   - Toutes les études conviennent, de l'université au CAP, si des annales et des sites de cours ou d'exercices sont en accès libre. Vérifie-le avant le plan : deux ou trois recherches suffisent ; s'il n'y a presque rien, dis-le et laisse choisir. Diplôme à spécialités : `exemples/cap-bep` sert de modèle (familles en `filieres`, métiers en `domaines`).
    - Pas de projet du tout, mais une demande claire dans la conversation : crée-le avec `nouveau --domaines "…" --banques "…"`.
    - `hebdo` en argument : va à [etapes/10-controle-export.md](etapes/10-controle-export.md).
 2. Lis [reference/regles.md](reference/regles.md) **en entier**, une fois. Les formats sont dans [reference/donnees.md](reference/donnees.md).

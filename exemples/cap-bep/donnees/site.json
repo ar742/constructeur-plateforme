@@ -1,0 +1,708 @@
+{
+ "nom": "CAP et BEP",
+ "textes": {
+  "accueil_titre": "Réviser un <em>CAP</em>",
+  "accueil_texte": "Cours, exercices, sujets et corrigés en accès libre, par matière et par métier.",
+  "plateformes_texte": "Ressources par notion des programmes et référentiels, annales par métier.",
+  "p1_chapeau": "Pour chaque matière et chaque métier : textes officiels, cours, fiches, exercices et vidéos.",
+  "p2_surtitre": "Sujets d'examen",
+  "p2_titre": "<em>Annales</em> des CAP",
+  "p2_nom": "Annales des CAP",
+  "p2_chapeau": "Sujets, dossiers techniques et corrigés, par métier et par année.",
+  "filiere": "Famille",
+  "domaine": "Matière ou métier",
+  "banque": "Origine",
+  "vue_ecrits": "Épreuves",
+  "sujets_de": "d'examen",
+  "concordances": "Rattachement d'après le numéro de l'épreuve dans le référentiel et le vocabulaire de l'énoncé",
+  "avertissement": "<strong>Avant de cliquer.</strong> Ces pages recensent des ressources triées par notion et par épreuve ; elles ne remplacent ni le cours, ni l'atelier, ni l'entreprise : <em>un index, pas un manuel</em>."
+ },
+ "filieres": [
+  {
+   "id": "GEN",
+   "nom": "Matières générales",
+   "court": "Général"
+  },
+  {
+   "id": "ALIM",
+   "nom": "Alimentation et restauration",
+   "court": "Alimentation"
+  },
+  {
+   "id": "SERV",
+   "nom": "Services à la personne",
+   "court": "Services"
+  },
+  {
+   "id": "COM",
+   "nom": "Commerce, logistique et fleurs",
+   "court": "Commerce"
+  },
+  {
+   "id": "BAT",
+   "nom": "Bâtiment et travaux publics",
+   "court": "Bâtiment"
+  },
+  {
+   "id": "IND",
+   "nom": "Automobile et métal",
+   "court": "Auto, métal"
+  },
+  {
+   "id": "MOD",
+   "nom": "Mode et cuir",
+   "court": "Mode, cuir"
+  },
+  {
+   "id": "MER",
+   "nom": "Mer et conchyliculture",
+   "court": "Mer"
+  }
+ ],
+ "filiere_annales": "GEN",
+ "domaines": [
+  {
+   "id": "FRA",
+   "nom": "Français",
+   "moyen": "Français",
+   "court": "Français",
+   "icone": "plume",
+   "filieres": [
+    "GEN"
+   ],
+   "reconnaitre": "francais lettres"
+  },
+  {
+   "id": "HGE",
+   "nom": "Histoire-géographie et EMC",
+   "moyen": "Histoire-géo, EMC",
+   "court": "Histoire-géo, EMC",
+   "icone": "globe",
+   "filieres": [
+    "GEN"
+   ],
+   "reconnaitre": "histoire geographie emc"
+  },
+  {
+   "id": "MSC",
+   "nom": "Mathématiques et physique-chimie",
+   "moyen": "Maths, physique-chimie",
+   "court": "Maths, physique-chimie",
+   "icone": "courbe",
+   "filieres": [
+    "GEN"
+   ],
+   "reconnaitre": "mathematiques maths physique chimie sciences"
+  },
+  {
+   "id": "PSE",
+   "nom": "Prévention-santé-environnement",
+   "moyen": "PSE",
+   "court": "PSE",
+   "icone": "croix",
+   "filieres": [
+    "GEN"
+   ],
+   "reconnaitre": "pse prevention sante environnement"
+  },
+  {
+   "id": "ANG",
+   "nom": "Anglais",
+   "moyen": "Anglais",
+   "court": "Anglais",
+   "icone": "bulle",
+   "filieres": [
+    "GEN"
+   ],
+   "reconnaitre": "anglais langue"
+  },
+  {
+   "id": "ART",
+   "nom": "Arts appliqués et cultures artistiques",
+   "moyen": "Arts appliqués",
+   "court": "Arts appliqués",
+   "icone": "etoile",
+   "filieres": [
+    "GEN"
+   ],
+   "reconnaitre": "arts appliques design"
+  },
+  {
+   "id": "CUI",
+   "nom": "Cuisine",
+   "moyen": "Cuisine",
+   "court": "Cuisine",
+   "icone": "toque",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "cuisine cuisinier cuisiniere commis-de-cuisine"
+  },
+  {
+   "id": "CSH",
+   "nom": "Commercialisation et services en hôtel-café-restaurant",
+   "moyen": "Service HCR",
+   "court": "Service HCR",
+   "icone": "cloche",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "service hotel cafe restaurant serveur serveuse barman salle hcr hotellerie"
+  },
+  {
+   "id": "PSR",
+   "nom": "Production et service en restaurations",
+   "moyen": "Restauration rapide et collective",
+   "court": "Restauration rapide et collective",
+   "icone": "panier",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "restauration-rapide restauration-collective cafeteria psr"
+  },
+  {
+   "id": "PAT",
+   "nom": "Pâtissier",
+   "moyen": "Pâtisserie",
+   "court": "Pâtisserie",
+   "icone": "toque",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "patissier patissiere patisserie"
+  },
+  {
+   "id": "BOU",
+   "nom": "Boulanger",
+   "moyen": "Boulangerie",
+   "court": "Boulangerie",
+   "icone": "toque",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "boulanger boulangere boulangerie pain"
+  },
+  {
+   "id": "CHO",
+   "nom": "Chocolatier-confiseur",
+   "moyen": "Chocolaterie",
+   "court": "Chocolaterie",
+   "icone": "toque",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "chocolatier chocolatiere chocolaterie confiseur confiserie chocolat"
+  },
+  {
+   "id": "GLA",
+   "nom": "Glacier-fabricant",
+   "moyen": "Glacerie",
+   "court": "Glacerie",
+   "icone": "toque",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "glacier glaciere glaces sorbets"
+  },
+  {
+   "id": "BCH",
+   "nom": "Boucher",
+   "moyen": "Boucherie",
+   "court": "Boucherie",
+   "icone": "toque",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "boucher bouchere boucherie viande"
+  },
+  {
+   "id": "CHA",
+   "nom": "Charcutier-traiteur",
+   "moyen": "Charcuterie",
+   "court": "Charcuterie",
+   "icone": "toque",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "charcutier charcutiere charcuterie traiteur"
+  },
+  {
+   "id": "POI",
+   "nom": "Poissonnier-écailler",
+   "moyen": "Poissonnerie",
+   "court": "Poissonnerie",
+   "icone": "goutte",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "poissonnier poissonniere poissonnerie ecailler"
+  },
+  {
+   "id": "CRE",
+   "nom": "Crémier-fromager",
+   "moyen": "Crèmerie-fromagerie",
+   "court": "Crèmerie-fromagerie",
+   "icone": "panier",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "cremier cremiere fromager fromagere fromagerie cremerie"
+  },
+  {
+   "id": "PRI",
+   "nom": "Primeur",
+   "moyen": "Primeur",
+   "court": "Primeur",
+   "icone": "panier",
+   "filieres": [
+    "ALIM"
+   ],
+   "reconnaitre": "primeur fruits-et-legumes maraicher"
+  },
+  {
+   "id": "AEP",
+   "nom": "Accompagnant éducatif petite enfance",
+   "moyen": "Petite enfance",
+   "court": "Petite enfance",
+   "icone": "tete",
+   "filieres": [
+    "SERV"
+   ],
+   "reconnaitre": "aepe petite-enfance accompagnant-educatif atsem creche assistante-maternelle"
+  },
+  {
+   "id": "COI",
+   "nom": "Métiers de la coiffure",
+   "moyen": "Coiffure",
+   "court": "Coiffure",
+   "icone": "ciseaux",
+   "filieres": [
+    "SERV"
+   ],
+   "reconnaitre": "coiffure coiffeur coiffeuse"
+  },
+  {
+   "id": "EST",
+   "nom": "Esthétique, cosmétique, parfumerie",
+   "moyen": "Esthétique",
+   "court": "Esthétique",
+   "icone": "ciseaux",
+   "filieres": [
+    "SERV"
+   ],
+   "reconnaitre": "esthetique estheticienne esthetique-cosmetique cosmetique parfumerie onglerie"
+  },
+  {
+   "id": "PRO",
+   "nom": "Propreté et prévention des biocontaminations",
+   "moyen": "Propreté",
+   "court": "Propreté",
+   "icone": "goutte",
+   "filieres": [
+    "SERV"
+   ],
+   "reconnaitre": "proprete nettoyage biocontaminations agent-d-entretien ppb hygiene-des-locaux"
+  },
+  {
+   "id": "EPC",
+   "nom": "Équipier polyvalent du commerce",
+   "moyen": "Commerce",
+   "court": "Commerce",
+   "icone": "panier",
+   "filieres": [
+    "COM"
+   ],
+   "reconnaitre": "epc commerce vente vendeur vendeuse equipier-polyvalent caissier"
+  },
+  {
+   "id": "LOG",
+   "nom": "Opérateur logistique",
+   "moyen": "Logistique",
+   "court": "Logistique",
+   "icone": "panier",
+   "filieres": [
+    "COM"
+   ],
+   "reconnaitre": "logistique operateur-logistique cariste magasinier entrepot manutention"
+  },
+  {
+   "id": "FLE",
+   "nom": "Fleuriste",
+   "moyen": "Fleuriste",
+   "court": "Fleuriste",
+   "icone": "fleur",
+   "filieres": [
+    "COM"
+   ],
+   "reconnaitre": "fleuriste fleurs art-floral"
+  },
+  {
+   "id": "ELE",
+   "nom": "Électricien",
+   "moyen": "Électricité",
+   "court": "Électricité",
+   "icone": "eclair",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "electricien electricienne electricite"
+  },
+  {
+   "id": "MAC",
+   "nom": "Maçon",
+   "moyen": "Maçonnerie",
+   "court": "Maçonnerie",
+   "icone": "maison",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "macon maconne maconnerie gros-oeuvre"
+  },
+  {
+   "id": "COU",
+   "nom": "Couvreur",
+   "moyen": "Couverture",
+   "court": "Couverture",
+   "icone": "maison",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "couvreur couvreuse couverture toiture zinguerie"
+  },
+  {
+   "id": "CAR",
+   "nom": "Carreleur-mosaïste",
+   "moyen": "Carrelage",
+   "court": "Carrelage",
+   "icone": "maison",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "carreleur carreleuse carrelage mosaiste mosaique"
+  },
+  {
+   "id": "PEI",
+   "nom": "Peintre applicateur de revêtements",
+   "moyen": "Peinture, revêtements",
+   "court": "Peinture, revêtements",
+   "icone": "goutte",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "peintre-applicateur peintre-en-batiment peinture-batiment revetements"
+  },
+  {
+   "id": "MEF",
+   "nom": "Menuisier fabricant",
+   "moyen": "Menuiserie, fabrication",
+   "court": "Menuiserie, fabrication",
+   "icone": "outil",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "menuisier-fabricant menuisier menuisiere menuiserie agencement"
+  },
+  {
+   "id": "MEI",
+   "nom": "Menuisier installateur",
+   "moyen": "Menuiserie, pose",
+   "court": "Menuiserie, pose",
+   "icone": "outil",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "menuisier-installateur menuisier menuisiere menuiserie pose-menuiserie"
+  },
+  {
+   "id": "CHB",
+   "nom": "Charpentier bois",
+   "moyen": "Charpente",
+   "court": "Charpente",
+   "icone": "outil",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "charpentier charpentiere charpente"
+  },
+  {
+   "id": "SAN",
+   "nom": "Monteur en installations sanitaires",
+   "moyen": "Plomberie",
+   "court": "Plomberie",
+   "icone": "goutte",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "plombier plombiere plomberie sanitaire installations-sanitaires"
+  },
+  {
+   "id": "THE",
+   "nom": "Monteur en installations thermiques",
+   "moyen": "Chauffage",
+   "court": "Chauffage",
+   "icone": "goutte",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "chauffagiste chauffage installations-thermiques climatisation"
+  },
+  {
+   "id": "MTB",
+   "nom": "Maintenance des bâtiments",
+   "moyen": "Maintenance, bâtiment",
+   "court": "Maintenance, bâtiment",
+   "icone": "outil",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "maintenance-batiment maintenance-de-batiments agent-de-maintenance interventions-en-maintenance"
+  },
+  {
+   "id": "PLA",
+   "nom": "Métiers du plâtre et de l'isolation",
+   "moyen": "Plâtrerie, isolation",
+   "court": "Plâtrerie, isolation",
+   "icone": "maison",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "platrier platriere plaquiste platrerie isolation"
+  },
+  {
+   "id": "FRO",
+   "nom": "Installateur en froid et conditionnement d'air",
+   "moyen": "Froid, climatisation",
+   "court": "Froid, climatisation",
+   "icone": "flocon",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "frigoriste froid climatisation conditionnement-d-air"
+  },
+  {
+   "id": "ROU",
+   "nom": "Constructeur de routes et d'aménagements urbains",
+   "moyen": "Routes, voirie",
+   "court": "Routes, voirie",
+   "icone": "route",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "routes travaux-publics voirie amenagements-urbains"
+  },
+  {
+   "id": "CAN",
+   "nom": "Constructeur de réseaux de canalisations de travaux publics",
+   "moyen": "Canalisations",
+   "court": "Canalisations",
+   "icone": "goutte",
+   "filieres": [
+    "BAT"
+   ],
+   "reconnaitre": "canalisations canalisateur canalisatrice travaux-publics reseaux"
+  },
+  {
+   "id": "MET",
+   "nom": "Métallier",
+   "moyen": "Métallerie",
+   "court": "Métallerie",
+   "icone": "outil",
+   "filieres": [
+    "IND"
+   ],
+   "reconnaitre": "metallier metalliere metallerie serrurier serrurerie ferronnerie"
+  },
+  {
+   "id": "CHD",
+   "nom": "Réalisations industrielles en chaudronnerie ou soudage",
+   "moyen": "Chaudronnerie, soudage",
+   "court": "Chaudronnerie, soudage",
+   "icone": "outil",
+   "filieres": [
+    "IND"
+   ],
+   "reconnaitre": "chaudronnier chaudronniere chaudronnerie soudeur soudeuse soudage"
+  },
+  {
+   "id": "MVE",
+   "nom": "Maintenance des véhicules",
+   "moyen": "Mécanique automobile",
+   "court": "Mécanique automobile",
+   "icone": "voiture",
+   "filieres": [
+    "IND"
+   ],
+   "reconnaitre": "mecanicien mecanicienne automobile maintenance-des-vehicules mecanique-auto moto garage"
+  },
+  {
+   "id": "CRS",
+   "nom": "Carrossier automobile",
+   "moyen": "Carrosserie",
+   "court": "Carrosserie",
+   "icone": "voiture",
+   "filieres": [
+    "IND"
+   ],
+   "reconnaitre": "carrossier carrossiere carrosserie tolier"
+  },
+  {
+   "id": "PEA",
+   "nom": "Peintre automobile",
+   "moyen": "Peinture auto",
+   "court": "Peinture auto",
+   "icone": "voiture",
+   "filieres": [
+    "IND"
+   ],
+   "reconnaitre": "peintre-automobile peintre-auto peinture-en-carrosserie peinture-auto"
+  },
+  {
+   "id": "VET",
+   "nom": "Métiers de la mode, vêtement flou",
+   "moyen": "Couture",
+   "court": "Couture",
+   "icone": "ciseaux",
+   "filieres": [
+    "MOD"
+   ],
+   "reconnaitre": "couture couturier couturiere mode vetement stylisme"
+  },
+  {
+   "id": "MRQ",
+   "nom": "Maroquinerie",
+   "moyen": "Maroquinerie",
+   "court": "Maroquinerie",
+   "icone": "ciseaux",
+   "filieres": [
+    "MOD"
+   ],
+   "reconnaitre": "maroquinerie maroquinier maroquiniere cuir sellerie"
+  },
+  {
+   "id": "MAR",
+   "nom": "CAP maritime",
+   "moyen": "Maritime",
+   "court": "Maritime",
+   "icone": "ancre",
+   "filieres": [
+    "MER"
+   ],
+   "reconnaitre": "maritime marin matelot peche pecheur"
+  },
+  {
+   "id": "CON",
+   "nom": "Conchyliculture",
+   "moyen": "Conchyliculture",
+   "court": "Conchyliculture",
+   "icone": "ancre",
+   "filieres": [
+    "MER"
+   ],
+   "reconnaitre": "conchyliculture conchyliculteur ostreiculture ostreiculteur mytiliculture huitre coquillage"
+  },
+  {
+   "id": "MRY",
+   "nom": "Mareyage",
+   "moyen": "Mareyage",
+   "court": "Mareyage",
+   "icone": "ancre",
+   "filieres": [
+    "MER"
+   ],
+   "reconnaitre": "mareyage mareyeur mareyeuse filetage"
+  }
+ ],
+ "banques": [
+  {
+   "id": "NAT",
+   "nom": "CAP",
+   "couleur": "bleu",
+   "site": "https://eduscol.education.gouv.fr/5568/le-certificat-d-aptitude-professionnelle-cap",
+   "officiel": true
+  },
+  {
+   "id": "OM",
+   "nom": "CAP, Antilles-Guyane et outre-mer",
+   "court": "Outre-mer",
+   "couleur": "petrole",
+   "site": "https://sti.eduscol.education.fr/",
+   "officiel": true
+  },
+  {
+   "id": "POL",
+   "nom": "CAP, Polynésie française",
+   "court": "Polynésie",
+   "couleur": "violet",
+   "site": "https://www.education.pf/",
+   "officiel": true
+  },
+  {
+   "id": "MER",
+   "nom": "CAP du ministère de la Mer",
+   "court": "Mer",
+   "couleur": "encre",
+   "site": "https://formations.mer.gouv.fr/",
+   "officiel": true
+  },
+  {
+   "id": "ZERO",
+   "nom": "Sujet zéro",
+   "couleur": "vert",
+   "site": "https://sti.eduscol.education.fr/",
+   "officiel": true
+  },
+  {
+   "id": "COP",
+   "nom": "CAP (copie du sujet)",
+   "court": "CAP, copie",
+   "couleur": "ardoise",
+   "site": "",
+   "officiel": false
+  },
+  {
+   "id": "BEP",
+   "nom": "BEP",
+   "couleur": "brun",
+   "site": "",
+   "officiel": false
+  },
+  {
+   "id": "ENT",
+   "nom": "Sujet blanc",
+   "court": "Blanc",
+   "couleur": "orange",
+   "site": "",
+   "officiel": false
+  }
+ ],
+ "types_ressources": [
+  {
+   "id": "officiel",
+   "nom": "Textes officiels",
+   "court": "Textes",
+   "couleur": "bleu"
+  },
+  {
+   "id": "cours",
+   "nom": "Cours",
+   "couleur": "accent"
+  },
+  {
+   "id": "fiches",
+   "nom": "Fiches et dossiers",
+   "court": "Fiches",
+   "couleur": "green"
+  },
+  {
+   "id": "exo",
+   "nom": "Exercices et jeux",
+   "court": "Exercices",
+   "couleur": "gold"
+  },
+  {
+   "id": "videos",
+   "nom": "Vidéos",
+   "couleur": "violet"
+  }
+ ]
+}

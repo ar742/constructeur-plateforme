@@ -1,0 +1,64 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/index2774.html",
+  "titre": "Référentiel du CAP Glacier fabricant"
+ },
+ "chapitres": [
+  {
+   "id": "gla1",
+   "num": "EP1",
+   "titre": "Technologie et sciences appliquées à l'activité professionnelle",
+   "partie": "Coefficient 3",
+   "notions": [
+    {
+     "id": "gla11",
+     "titre": "Réceptionner et stocker les produits",
+     "mots": "livraison, chaîne du froid, surgelé"
+    },
+    {
+     "id": "gla12",
+     "titre": "Technologie des glaces et sorbets",
+     "mots": "foisonnement, pasteurisation, sucres, extrait sec"
+    },
+    {
+     "id": "gla13",
+     "titre": "Sciences appliquées",
+     "mots": "hygiène, lait, œuf, allergène"
+    },
+    {
+     "id": "gla14",
+     "titre": "Connaissance de l'entreprise",
+     "mots": "facture, coût, prix de vente"
+    }
+   ]
+  },
+  {
+   "id": "gla2",
+   "num": "EP2",
+   "titre": "Production et valorisation",
+   "partie": "Coefficient 11",
+   "notions": [
+    {
+     "id": "gla21",
+     "titre": "Équilibrer un mix",
+     "mots": "table analytique, matière grasse, degré Brix"
+    },
+    {
+     "id": "gla22",
+     "titre": "Glaces, sorbets, parfaits",
+     "mots": "turbinage, maturation"
+    },
+    {
+     "id": "gla23",
+     "titre": "Entremets glacés et sorbets en coupe",
+     "mots": "montage, bombe, vacherin"
+    },
+    {
+     "id": "gla24",
+     "titre": "Arts appliqués",
+     "mots": "croquis, décor, thème"
+    }
+   ]
+  }
+ ]
+}

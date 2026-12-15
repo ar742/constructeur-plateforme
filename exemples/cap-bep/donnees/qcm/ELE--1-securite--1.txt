@@ -1,0 +1,51 @@
+titre: Protéger, vérifier, calculer
+groupe: Électricité
+Q: Le conducteur vert-et-jaune est réservé :
++ à la protection (terre)
+- au neutre
+- à la phase
+- à la commande
+C: Le bleu clair est réservé au neutre, quand il est distribué.
+N: ele13 ele24
+Q: Dans un logement, le dispositif différentiel qui protège les personnes a une sensibilité de :
++ 30 mA
+- 500 mA
+- 3 A
+- 16 A
+C: Il compare les courants de phase et de neutre, et coupe quand une fuite apparaît.
+N: ele24
+Q: La première étape d'une consignation est :
++ la séparation de l'installation de ses sources
+- la vérification d'absence de tension
+- la mise à la terre
+- la remise sous tension
+C: Séparer, condamner, identifier, vérifier l'absence de tension, puis mettre à la terre et en court-circuit si nécessaire.
+N: ele14 ele24
+Q: L'habilitation électrique est délivrée par :
++ l'employeur
+- le fournisseur d'électricité
+- le client
+- le lycée, une fois pour toutes
+C: Elle atteste une formation et vaut pour des tâches précises ; elle se renouvelle.
+N: ele14
+Q: Un appareil de résistance 46 Ω est branché sous 230 V. L'intensité vaut :
++ 5 A
+- 0,2 A
+- 184 A
+- 10 580 A
+C: U = R × I, donc I = 230 ÷ 46 = 5 A.
+N: ele22
+Q: Dans un contacteur, la bobine appartient au circuit :
++ de commande
+- de puissance
+- de terre
+- d'éclairage de sécurité
+C: La bobine, une fois alimentée, ferme les contacts de puissance qui alimentent le moteur.
+N: ele12
+Q: Le relais thermique protège un moteur contre :
++ les surcharges prolongées
+- les courts-circuits
+- la foudre
+- les contacts directs
+C: Les courts-circuits relèvent des fusibles ou du disjoncteur.
+N: ele24 ele21

@@ -1,0 +1,74 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_CSHCR.html",
+  "titre": "Référentiel du CAP Commercialisation et services en HCR"
+ },
+ "chapitres": [
+  {
+   "id": "csh1",
+   "num": "EP1",
+   "titre": "Organisation des prestations en hôtel-café-restaurant",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "csh11",
+     "titre": "Réceptionner et stocker",
+     "mots": "livraison, cave, économat, inventaire"
+    },
+    {
+     "id": "csh12",
+     "titre": "Entretenir les locaux et le matériel",
+     "mots": "nettoyage, linge, désinfection"
+    },
+    {
+     "id": "csh13",
+     "titre": "Organiser les mises en place",
+     "mots": "plan de salle, carcasse, chambre"
+    },
+    {
+     "id": "csh14",
+     "titre": "Connaître les produits et les vins",
+     "mots": "boisson, fromage, vignoble, accord"
+    },
+    {
+     "id": "csh15",
+     "titre": "Hygiène et sécurité",
+     "mots": "HACCP, plan de maîtrise sanitaire"
+    }
+   ]
+  },
+  {
+   "id": "csh2",
+   "num": "EP2",
+   "titre": "Accueil, commercialisation et services",
+   "partie": "Coefficient 13",
+   "notions": [
+    {
+     "id": "csh21",
+     "titre": "Accueillir le client",
+     "mots": "réservation, prise de congé, téléphone"
+    },
+    {
+     "id": "csh22",
+     "titre": "Prendre la commande et argumenter",
+     "mots": "carte, menu, bon de commande, allergène"
+    },
+    {
+     "id": "csh23",
+     "titre": "Servir les mets et les boissons",
+     "mots": "service à l'assiette, plateau, découpe, flambage"
+    },
+    {
+     "id": "csh24",
+     "titre": "Petit déjeuner et étages",
+     "mots": "hébergement, recouche, chambre"
+    },
+    {
+     "id": "csh25",
+     "titre": "Encaisser et gérer les réclamations",
+     "mots": "caisse, addition, règlement"
+    }
+   ]
+  }
+ ]
+}

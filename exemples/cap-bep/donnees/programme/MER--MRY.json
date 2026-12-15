@@ -1,0 +1,82 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/B034.html",
+  "titre": "Référentiel du CAP Mareyage"
+ },
+ "chapitres": [
+  {
+   "id": "mry1",
+   "num": "EP1",
+   "titre": "Pratique et technologie professionnelles",
+   "partie": "Coefficient 12",
+   "notions": [
+    {
+     "id": "mry11",
+     "titre": "Réceptionner et trier",
+     "mots": "criée, espèce, fraîcheur, calibre"
+    },
+    {
+     "id": "mry12",
+     "titre": "Fileter et préparer",
+     "mots": "filet, pelage, parage, rendement"
+    },
+    {
+     "id": "mry13",
+     "titre": "Conditionner et expédier",
+     "mots": "caisse, glace, étiquetage"
+    },
+    {
+     "id": "mry14",
+     "titre": "Technologie",
+     "mots": "outillage, machine, froid, qualité"
+    }
+   ]
+  },
+  {
+   "id": "mry2",
+   "num": "EP2",
+   "titre": "Sciences appliquées",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "mry21",
+     "titre": "Hygiène et microbiologie",
+     "mots": "HACCP, altération, histamine"
+    },
+    {
+     "id": "mry22",
+     "titre": "Connaissance des espèces",
+     "mots": "poisson, crustacé, zone de pêche"
+    },
+    {
+     "id": "mry23",
+     "titre": "Prévention et sécurité",
+     "mots": "froid, coupure, port de charge"
+    }
+   ]
+  },
+  {
+   "id": "mry3",
+   "num": "EP3",
+   "titre": "Connaissance de l'entreprise",
+   "partie": "Coefficient 2",
+   "notions": [
+    {
+     "id": "mry31",
+     "titre": "La filière pêche",
+     "mots": "armateur, criée, grossiste"
+    },
+    {
+     "id": "mry32",
+     "titre": "Documents commerciaux et calculs",
+     "mots": "facture, prix de revient, commande"
+    },
+    {
+     "id": "mry33",
+     "titre": "Contrat de travail et salaire",
+     "mots": "contrat, bulletin de salaire"
+    }
+   ]
+  }
+ ]
+}

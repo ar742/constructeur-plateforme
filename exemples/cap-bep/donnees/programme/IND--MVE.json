@@ -1,0 +1,64 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/CAP_MDV.html",
+  "titre": "Référentiel du CAP Maintenance des véhicules"
+ },
+ "chapitres": [
+  {
+   "id": "mve1",
+   "num": "EP1",
+   "titre": "Entretien périodique des véhicules",
+   "partie": "Coefficient 9",
+   "notions": [
+    {
+     "id": "mve11",
+     "titre": "Réceptionner et restituer un véhicule",
+     "mots": "ordre de réparation, état des lieux"
+    },
+    {
+     "id": "mve12",
+     "titre": "Entretien courant",
+     "mots": "vidange, filtre, niveau, révision"
+    },
+    {
+     "id": "mve13",
+     "titre": "Pneumatiques et freinage",
+     "mots": "pneu, équilibrage, plaquette, disque"
+    },
+    {
+     "id": "mve14",
+     "titre": "Éclairage, batterie, mise à jour",
+     "mots": "ampoule, batterie, valise"
+    }
+   ]
+  },
+  {
+   "id": "mve2",
+   "num": "EP2",
+   "titre": "Maintenance corrective des véhicules",
+   "partie": "Coefficient 6",
+   "notions": [
+    {
+     "id": "mve21",
+     "titre": "Identifier un dysfonctionnement",
+     "mots": "symptôme, contrôle, mesure"
+    },
+    {
+     "id": "mve22",
+     "titre": "Remplacer un élément mécanique",
+     "mots": "distribution, embrayage, suspension"
+    },
+    {
+     "id": "mve23",
+     "titre": "Moteur et transmission",
+     "mots": "quatre temps, injection, boîte de vitesses"
+    },
+    {
+     "id": "mve24",
+     "titre": "Électricité et hybrides",
+     "mots": "capteur, habilitation, haute tension"
+    }
+   ]
+  }
+ ]
+}

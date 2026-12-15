@@ -2,7 +2,8 @@
 (function(){
   var E=C.esc,p=C.params(),f=C.fil(p.f)?p.f:null,d=p.d,v=p.v||'annee',retour=null,voletsVus={};
   var selF=C.id('filiere'),selB=C.id('banque'),inQ=C.id('recherche'),cont=C.id('content');
-  var MODES=[['annee','Écrits — corrigés','Corrigés'],['chap','Écrits — par notion','Notions'],['oraux','Oraux — rapports','Oraux']];
+  var W=SITE.ecrits||'Écrits',WE=W==='Écrits';   /* textes.vue_ecrits : « Écrits », ou « Épreuves » quand elles sont aussi pratiques */
+  var MODES=[['annee',W+' — corrigés','Corrigés'],['chap',W+' — par notion','Notions'],['oraux','Oraux — rapports','Oraux']];
   var filieres=SITE.filieres.filter(function(x){return (window.EP||[]).some(function(e){return e.f==='*'||e.f.indexOf(x.id)>=0;});});
   if(!filieres.length)filieres=SITE.filieres;
   if(!f||!filieres.some(function(x){return x.id===f;}))f=(filieres.filter(function(x){return x.id===SITE.defaut;})[0]||filieres[0]).id;
@@ -43,7 +44,7 @@
     var tous=epreuves(vue==='oraux'?'o':'e'),L=tous.filter(function(e){return bOk(e)&&q(C.bq(e.b).nom+' '+e.a+' '+e.e+' '+(e.s||''));});
     C.id('countPill').textContent=vue==='oraux'?C.plur(L.reduce(function(s,e){return s+e.doc.length;},0),'document','documents'):C.plur(L.length,'épreuve','épreuves');
     var ana=btnAna(vue==='oraux'?'oraux':'ecrits');
-    var t=vue==='oraux'?'Oraux — rapports — ':'Épreuves écrites — ',s=vue==='oraux'?'Une ligne par épreuve d’oral, années décroissantes ; libellé entier au survol.':'Une ligne par épreuve d’écrit des différentes banques, années décroissantes.';
+    var t=vue==='oraux'?'Oraux — rapports — ':(WE?'Épreuves écrites':W)+' — ',s=vue==='oraux'?'Une ligne par épreuve d’oral, années décroissantes ; libellé entier au survol.':WE?'Une ligne par épreuve d’écrit des différentes banques, années décroissantes.':'Une ligne par épreuve, années décroissantes.';
     var vol=vue!=='oraux'&&window.VOL&&L.some(function(e){return VOL[e.i];});
     cont.innerHTML=legende(L)+'<div class="ens-panel'+(ana?' a-esyn':'')+'">'+ana+'<h3>'+t+E(nomFD())+'</h3><p class="ens-sub">'+s+'</p>'+(vol||ana?'<p class="ia-fil">'+(vol?'Volets des épreuves (clic sur un libellé) et analyse':'Analyse')+'&nbsp;: rédigés par une IA — non officiels.</p>':'')+'</div>'+(listes(L)||'<div class="placeholder">'+(tous.length?'Aucune épreuve ne correspond à la recherche.':'Aucune épreuve recensée pour ce choix.')+'</div>');}
   function boutonAnn(x){var e=C.epreuve(x.e);if(!e)return '';var b=C.bq(e.b);
@@ -67,8 +68,8 @@
       if(corps)h+=(multi?'<div class="year-band">'+E(C.fil(ff).nom)+'</div>':'')+corps;});
     C.id('countPill').textContent=C.plur(nb,'chapitre','chapitres')+' · '+avec+' avec annales';
     var ana=btnAna('ecrits');
-    cont.innerHTML='<div class="note'+(ana?' a-esyn':'')+'">'+ana+'<strong class="sn-titre">Notions — Écrits — '+E(nomFD())+'</strong>Notions du programme et épreuves rattachées des différentes banques. Concordances établies par analyse du contenu des énoncés, jamais par simple recherche de mot-clé ; libellé entier au survol.</div>'+
-      '<div class="legend"><span><span class="dot" style="--c:var(--green)"></span> Sujet concordant</span><span><span class="dot" style="--c:var(--border)"></span> Aucune annale identifiée</span></div>'+(Object.keys(bqs).length>1?'<div class="legend"><span>Couleur des boutons = banque :</span>'+Object.keys(bqs).map(function(b){return '<span class="pas" style="--c:var(--bq-'+E(C.bq(b).couleur||'gris')+')">'+E(C.bq(b).court||C.bq(b).nom)+'</span>';}).join('')+'</div>':'')+(h||'<div class="placeholder">Aucune notion ne correspond à la recherche.</div>');}
+    cont.innerHTML='<div class="note'+(ana?' a-esyn':'')+'">'+ana+'<strong class="sn-titre">Notions — '+W+' — '+E(nomFD())+'</strong>Notions du programme et épreuves rattachées'+(WE?' des différentes banques':'')+'. '+E(SITE.conc)+' ; une erreur reste possible. Libellé entier au survol.</div>'+
+      '<div class="legend"><span><span class="dot" style="--c:var(--green)"></span> Sujet concordant</span><span><span class="dot" style="--c:var(--border)"></span> Aucune annale identifiée</span></div>'+(Object.keys(bqs).length>1?'<div class="legend"><span>Couleur des boutons = '+E((SITE.banque||'Banque').toLowerCase())+' :</span>'+Object.keys(bqs).map(function(b){return '<span class="pas" style="--c:var(--bq-'+E(C.bq(b).couleur||'gris')+')">'+E(C.bq(b).court||C.bq(b).nom)+'</span>';}).join('')+'</div>':'')+(h||'<div class="placeholder">Aucune notion ne correspond à la recherche.</div>');}
 
   /* ── barre de sélection et rendu ── */
   function adresse(rempl){C.url({f:f,d:d,v:v},rempl);}
@@ -81,7 +82,7 @@
     C.id('affField').hidden=M.length<2;
     seg.onclick=function(ev){var b=ev.target.closest('button[data-v]');if(!b)return;var m=b.getAttribute('data-v');if(m==='!retour'){revenir();return;}if(m===v)return;retour=null;v=m;adresse();rendre();};}
   function poserBanques(){var cur=selB.value,ids={};(window.EP||[]).forEach(function(e){if(C.concerne(e,f,d)&&e.v===(v==='oraux'?'o':'e'))ids[e.b]=1;});
-    selB.innerHTML='<option value="">Toutes les banques</option>'+SITE.banques.filter(function(b){return ids[b.id];}).map(function(b){return '<option value="'+E(b.id)+'">'+E(b.nom)+'</option>';}).join('');selB.value=ids[cur]?cur:'';}
+    selB.innerHTML='<option value="">'+(SITE.banque&&SITE.banque!=='Banque'?'Tout':'Toutes les banques')+'</option>'+SITE.banques.filter(function(b){return ids[b.id];}).map(function(b){return '<option value="'+E(b.id)+'">'+E(b.nom)+'</option>';}).join('');selB.value=ids[cur]?cur:'';}
   function rendre(){
     var L=doms();if(L.indexOf(d)<0)d=L.filter(function(x){return (window.EP||[]).some(function(e){return e.d!=='*'&&C.concerne(e,f,x);});})[0]||L[0];C.fermerVolet();
     C.poserDomaines(C.id('domaine'),L,d,function(x){d=x;retour=null;adresse();rendre();});C.id('domField').hidden=L.length<2;

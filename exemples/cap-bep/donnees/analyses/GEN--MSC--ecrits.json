@@ -1,0 +1,34 @@
+{
+ "texte": "Relevé du vocabulaire de 20 sujets de 2021 à 2026. En mathématiques, les notions les plus fréquentes sont : séries statistiques (12), proportionnalité, pourcentages, échelles (12), notion de fonction (10). En physique-chimie : acidité et pH (13), sons (12), circuit, tension, intensité (10). Entre parenthèses, le nombre de sujets.",
+ "conseils": [
+  {
+   "titre": "Répartir son temps : environ 50 minutes, puis 35",
+   "texte": "Douze points de mathématiques et huit de physique-chimie en une heure trente ; garder cinq minutes pour relire les unités.",
+   "epreuves": [
+    "msc-2025-nat-groupement-1",
+    "msc-2025-nat-groupement-2"
+   ]
+  },
+  {
+   "titre": "Connaître son groupement",
+   "texte": "Groupement 1 (production) : géométrie et trigonométrie. Groupement 2 (services) : calculs commerciaux et financiers.",
+   "epreuves": [
+    "msc-2026-nat-groupement-1",
+    "msc-2026-nat-groupement-2"
+   ]
+  },
+  {
+   "titre": "Écrire la formule avant le nombre",
+   "texte": "Formule, remplacement, résultat avec l'unité : trois lignes qui rapportent même si le calcul est faux.",
+   "epreuves": [
+    "msc-2023-nat-groupement-1",
+    "msc-2023-nat-groupement-2"
+   ]
+  }
+ ],
+ "erreurs": [
+  "Confondre prix hors taxe et prix toutes taxes comprises.",
+  "Laisser des minutes dans une formule qui attend des heures.",
+  "Oublier l'unité."
+ ]
+}

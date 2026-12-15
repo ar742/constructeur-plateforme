@@ -1,0 +1,130 @@
+{
+ "titre": "Repères d'histoire et de construction européenne",
+ "groupe": "Histoire-géographie",
+ "ordre": 2,
+ "domaine": "HGE",
+ "description": "frise de 1789 à 2020",
+ "type": "frise",
+ "evenements": [
+  {
+   "date": "1789",
+   "titre": "Déclaration des droits de l'homme et du citoyen",
+   "texte": "Liberté, égalité devant la loi, souveraineté de la nation.",
+   "theme": "République"
+  },
+  {
+   "date": "1792",
+   "titre": "Première République",
+   "texte": "Abolition de la royauté en septembre.",
+   "theme": "République"
+  },
+  {
+   "date": "1848",
+   "titre": "Seconde République",
+   "texte": "Suffrage universel masculin, abolition de l'esclavage.",
+   "theme": "République"
+  },
+  {
+   "date": "1870",
+   "titre": "Troisième République",
+   "texte": "Proclamée le 4 septembre, en pleine guerre.",
+   "theme": "République"
+  },
+  {
+   "date": "1881-1882",
+   "titre": "Lois scolaires de Jules Ferry",
+   "texte": "École publique gratuite, laïque et obligatoire.",
+   "theme": "République"
+  },
+  {
+   "date": "1905",
+   "titre": "Séparation des Églises et de l'État",
+   "texte": "La République assure la liberté de conscience.",
+   "theme": "République"
+  },
+  {
+   "date": "1936",
+   "titre": "Front populaire",
+   "texte": "Congés payés, semaine de quarante heures.",
+   "theme": "République"
+  },
+  {
+   "date": "1940-1944",
+   "titre": "Occupation et Résistance",
+   "texte": "Régime de Vichy ; appel du 18 juin 1940.",
+   "theme": "République"
+  },
+  {
+   "date": "1944",
+   "titre": "Droit de vote des femmes",
+   "texte": "Ordonnance du 21 avril.",
+   "theme": "République"
+  },
+  {
+   "date": "1945",
+   "titre": "Sécurité sociale",
+   "texte": "Ordonnances d'octobre.",
+   "theme": "République"
+  },
+  {
+   "date": "1950",
+   "titre": "Déclaration Schuman",
+   "texte": "9 mai : mettre en commun le charbon et l'acier.",
+   "theme": "Europe"
+  },
+  {
+   "date": "1957",
+   "titre": "Traité de Rome",
+   "texte": "Six États fondent la Communauté économique européenne.",
+   "theme": "Europe"
+  },
+  {
+   "date": "1958",
+   "titre": "Cinquième République",
+   "texte": "Constitution du 4 octobre.",
+   "theme": "République"
+  },
+  {
+   "date": "1973",
+   "titre": "Premier élargissement",
+   "texte": "Danemark, Irlande, Royaume-Uni.",
+   "theme": "Europe"
+  },
+  {
+   "date": "1975",
+   "titre": "Loi Veil",
+   "texte": "Dépénalisation de l'interruption volontaire de grossesse.",
+   "theme": "République"
+  },
+  {
+   "date": "1979",
+   "titre": "Parlement européen élu",
+   "texte": "Premières élections au suffrage universel direct.",
+   "theme": "Europe"
+  },
+  {
+   "date": "1992",
+   "titre": "Traité de Maastricht",
+   "texte": "Union européenne, citoyenneté, monnaie unique.",
+   "theme": "Europe"
+  },
+  {
+   "date": "2002",
+   "titre": "Pièces et billets en euros",
+   "texte": "Douze États au 1er janvier.",
+   "theme": "Europe"
+  },
+  {
+   "date": "2004",
+   "titre": "Élargissement à l'Est",
+   "texte": "Dix nouveaux États membres.",
+   "theme": "Europe"
+  },
+  {
+   "date": "2020",
+   "titre": "Départ du Royaume-Uni",
+   "texte": "L'Union compte vingt-sept États.",
+   "theme": "Europe"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "officiel": {
+  "url": "https://referentiels-professionnels.eduscol.education.fr/indexa9a8.html",
+  "titre": "Référentiel du CAP Boulanger"
+ },
+ "chapitres": [
+  {
+   "id": "bou1",
+   "num": "EP1",
+   "titre": "Technologie professionnelle, sciences appliquées et gestion appliquée",
+   "partie": "Coefficient 4",
+   "notions": [
+    {
+     "id": "bou11",
+     "titre": "Matières premières",
+     "mots": "blé, farine, levure, sel, eau"
+    },
+    {
+     "id": "bou12",
+     "titre": "Les étapes de la panification",
+     "mots": "pétrissage, pointage, façonnage, apprêt, cuisson"
+    },
+    {
+     "id": "bou13",
+     "titre": "Fermentation et méthodes",
+     "mots": "poolish, levain, pousse contrôlée"
+    },
+    {
+     "id": "bou14",
+     "titre": "Sciences appliquées à l'alimentation et à l'hygiène",
+     "mots": "micro-organisme, nutriment, allergène"
+    },
+    {
+     "id": "bou15",
+     "titre": "L'entreprise et son environnement",
+     "mots": "fournisseur, facture, salaire, statut"
+    }
+   ]
+  },
+  {
+   "id": "bou2",
+   "num": "EP2",
+   "titre": "Production",
+   "partie": "Coefficient 12",
+   "notions": [
+    {
+     "id": "bou21",
+     "titre": "Organiser sa production",
+     "mots": "calcul, température de base, ordonnancement"
+    },
+    {
+     "id": "bou22",
+     "titre": "Pain de tradition française et pain courant",
+     "mots": "baguette, grigne"
+    },
+    {
+     "id": "bou23",
+     "titre": "Autres pains",
+     "mots": "pain complet, campagne, seigle, mie"
+    },
+    {
+     "id": "bou24",
+     "titre": "Viennoiseries levées et levées feuilletées",
+     "mots": "croissant, brioche, pain au chocolat"
+    },
+    {
+     "id": "bou25",
+     "titre": "Produits de base en restauration boulangère",
+     "mots": "sandwich, quiche"
+    },
+    {
+     "id": "bou26",
+     "titre": "Présenter et contrôler",
+     "mots": "étal, défaut, commercialisation"
+    }
+   ]
+  }
+ ]
+}
