@@ -3,6 +3,8 @@
 Verdicts : ok · casse · telechargement · connexion · http · page (une page au lieu du PDF attendu) · refuse (le site refuse
 les robots : à ouvrir soi-même) · panne (site muet ou en erreur : à revoir).
 Seuls casse, telechargement, connexion et http empêchent l'export.
+
+« cadre » (oui ou non) dit si le document peut s'afficher à côté de la page : voir affichage.py.
 """
 import concurrent.futures as cf
 import datetime
@@ -13,11 +15,13 @@ import shutil
 import socket
 import ssl
 import subprocess
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
+from . import affichage
 from .donnees import dire, ecrire_json, lire_texte
 from .regles import CONNEXION, hote
 
@@ -63,8 +67,21 @@ def _ascii(u):
                                     urllib.parse.quote(p.path, safe="/%:@!$&'()*+,;=~-._"), urllib.parse.quote(p.query, safe="=&%/:@!$'()*+,;?~-._"), ""))
 
 
+FIL = threading.local()      # propre à chaque contrôle en cours : une redirection refuse-t-elle l'affichage dans une autre page ?
+
+
+def _tetes(paires):
+    """Entêtes en minuscules ; les règles d'affichage peuvent venir en plusieurs lignes, toutes valables."""
+    d = {}
+    for k, v in paires:
+        k = k.strip().lower()
+        d[k] = d[k] + ", " + v.strip() if k in d and k in ("x-frame-options", "content-security-policy") else v.strip()
+    return d
+
+
 class _Redir(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
+        FIL.refus = getattr(FIL, "refus", False) or affichage.refuse(_tetes(headers.items()))
         return super().redirect_request(req, fp, code, msg, headers, _ascii(newurl))
 
 
@@ -73,11 +90,12 @@ OUVREUR = urllib.request.build_opener(_Redir)
 
 def ouvrir(url, methode="GET", octets=4096, delai=25):
     """→ (code, entêtes, adresse finale, premiers octets) ; code 0 = pas de réponse (entêtes = {"erreur": …})"""
+    FIL.refus = False
     try:
         req = urllib.request.Request(_ascii(url), headers=dict(TETES), method=methode)
         with OUVREUR.open(req, timeout=delai) as r:
             corps = b"" if methode == "HEAD" else (r.read() if octets is None else r.read(octets))
-            return r.status, {k.lower(): v for k, v in r.headers.items()}, r.geturl(), corps
+            return r.status, dict(_tetes(r.headers.items()), **({"x-cadre": "non"} if FIL.refus else {})), r.geturl(), corps
     except urllib.error.HTTPError as e:
         return e.code, {k.lower(): v for k, v in (e.headers or {}).items()}, e.geturl() or url, b""
     except (urllib.error.URLError, socket.timeout, ssl.SSLError, ConnectionError, OSError, ValueError) as e:
@@ -104,14 +122,13 @@ def ouvrir_curl(url, octets=4096):
     if p.returncode and not code:
         return 0, {"erreur": p.stderr.decode("utf-8", "replace").strip()[:160]}, url, b""
     blocs = brut.split(b"\r\n\r\n")
-    tetes, i = {}, 0
+    tetes, i, refus = {}, 0, False
     while i < len(blocs) and blocs[i].startswith(b"HTTP/"):
-        tetes = {}
-        for x in blocs[i].decode("latin-1").split("\r\n")[1:]:
-            if ":" in x:
-                k, v = x.split(":", 1)
-                tetes[k.strip().lower()] = v.strip()
+        refus = refus or affichage.refuse(tetes)      # celles des redirections
+        tetes = _tetes(x.split(":", 1) for x in blocs[i].decode("latin-1").split("\r\n")[1:] if ":" in x)
         i += 1
+    if refus:
+        tetes["x-cadre"] = "non"
     return code, tetes, final, b"\r\n\r\n".join(blocs[i:])[:octets]
 
 
@@ -126,9 +143,9 @@ def _video(url):
             o = json.loads(corps.decode("utf-8", "replace"))
         except ValueError:
             o = {}
-        return {"verdict": "ok", "code": 200, "type": "vidéo", "titre": o.get("title", ""), "auteur": o.get("author_name", "")}
+        return {"verdict": "ok", "code": 200, "type": "vidéo", "titre": o.get("title", ""), "auteur": o.get("author_name", ""), "cadre": "oui"}
     if code == 401:
-        return {"verdict": "ok", "code": 401, "type": "vidéo", "titre": "(lecture hors de YouTube interdite)"}
+        return {"verdict": "ok", "code": 401, "type": "vidéo", "titre": "(lecture hors de YouTube interdite)", "cadre": "non"}
     return {"verdict": "casse" if code in (400, 403, 404) else "panne", "code": code, "type": "vidéo"}
 
 
@@ -186,6 +203,8 @@ def juger(url):
             r["verdict"] = "ok"
     else:
         r["verdict"] = "ok"
+    if r["verdict"] == "ok":
+        r["cadre"] = affichage.cadre(t, corps, r["type"] == "application/pdf")
     return r
 
 
@@ -197,7 +216,7 @@ def controler(projet, tout=False, urls=None, jours=7, muet=False):
 
     def ancien(u):
         x = etat.get(u)
-        if not x or x.get("verdict") not in ("ok", "refuse"):
+        if not x or x.get("verdict") not in ("ok", "refuse") or (x["verdict"] == "ok" and "cadre" not in x):
             return True
         try:
             return (ce_jour - datetime.date.fromisoformat(x["date"])).days >= jours
@@ -239,7 +258,7 @@ def controler(projet, tout=False, urls=None, jours=7, muet=False):
             if not muet and n[0] % 25 == 0:
                 dire("  %d / %d liens contrôlés (%d s)" % (n[0], len(a_faire), time.time() - t0))
         return out
-    nouveaux = {}
+    nouveaux, vus = {}, None
     with cf.ThreadPoolExecutor(max_workers=10) as ex:
         for lot in ex.map(serie, par_hote.values()):
             for u, r in lot:
@@ -249,9 +268,10 @@ def controler(projet, tout=False, urls=None, jours=7, muet=False):
     else:
         res = {u: nouveaux.get(u, etat.get(u)) for u in d if nouveaux.get(u) or etat.get(u)}
         ecrire_json(projet.controles / "liens.json", res)
+        vus = affichage.relever(projet, res, d)
     compte = {}
     for u in d:
         v = res.get(u, {}).get("verdict", "non contrôlé")
         compte[v] = compte.get(v, 0) + 1
     return {"total": len(d), "controles": len(a_faire), "secondes": round(time.time() - t0), "compte": compte,
-            "ennuis": [(u, res[u], d[u]) for u in d if res.get(u) and res[u]["verdict"] != "ok"], "tous": res}
+            "ennuis": [(u, res[u], d[u]) for u in d if res.get(u) and res[u]["verdict"] != "ok"], "tous": res, "affichage": vus}

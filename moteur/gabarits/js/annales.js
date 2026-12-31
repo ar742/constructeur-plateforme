@@ -24,7 +24,7 @@
       return L.map(function(x,i){var t=x[1]||(k==='corrige'&&L.length>1?'Cor.'+(i+1):NOM[k]+(L.length>1&&k!=='corrige'?' '+(i+1):''));return lien(x,t);}).join('');}).join('');}
   function ligne(e){
     var vo=window.VOL&&VOL[e.i],t=E(C.bq(e.b).nom)+(e.e?' · '+E(e.e):'');
-    return '<div class="chapter" data-ep="'+E(e.i)+'"><div class="row has"><span class="chap-num">'+E(e.a)+'</span>'+
+    return '<div class="chapter'+(e.v==='o'?' oral':'')+'" data-ep="'+E(e.i)+'" data-nom="'+E(C.bq(e.b).nom+' '+e.a+(e.e?' · '+e.e:''))+'"><div class="row has"><span class="chap-num">'+E(e.a)+'</span>'+
       (vo?'<span class="chap-title a-volet" role="button" tabindex="0" aria-expanded="false" title="Présentation de l’épreuve">'+t+'</span>':'<span class="chap-title"'+(e.s?' title="'+E(e.s)+'"':'')+'>'+t+'</span>')+
       '<span class="ann-links">'+boutons(e)+'</span></div></div>';}
   function parAnnee(L){var h='',a='';L.forEach(function(e){if(e.a!==a){a=e.a;h+='<div class="year-band">'+E(a)+'</div>';}h+=ligne(e);});return h;}
@@ -37,7 +37,7 @@
   function nomFD(){var F=C.fil(f);return (SITE.filieres.length>1?(F.court||F.nom)+' · ':'')+C.dom(d).nom;}
   function btnAna(vue){return C.aAnalyse(f,d,vue)?'<button type="button" class="esyn-btn" data-ana="'+vue+'" aria-expanded="false">'+(vue==='oraux'?'Synthèse<small>des oraux</small>':'Analyse<small>des épreuves</small>')+'</button>':'';}
   function legende(L){var N={enonce:'énoncé',corrige:'corrigé',rapport:'rapport',methode:'méthodes',video:'vidéo',info:'informations'},vus={};L.forEach(function(e){e.doc.forEach(function(x){vus[x[0]]=1;});});
-    var K=ORDRE.filter(function(k){return vus[k]&&N[k];});return K.length>1?'<div class="legend">Couleur des boutons = nature du document : '+K.map(function(k){return '<span class="pas n-'+k+'">'+N[k]+'</span>';}).join('')+'</div>':'';}
+    var K=ORDRE.filter(function(k){return vus[k]&&N[k];}),s='<span class="vf-legende">↗ nouvel onglet</span>';return K.length>1?'<div class="legend">Couleur des boutons = nature du document : '+K.map(function(k){return '<span class="pas n-'+k+'">'+N[k]+'</span>';}).join('')+s+'</div>':s;}
 
   /* ── vues ── */
   function vueAnnee(vue){
@@ -122,7 +122,8 @@
     z=document.createElement('div');z.className='ep-volet';
     z.innerHTML=l('Sujet',x.sujet)+l('Notions',nots.join(' · ')+(x.notions?(nots.length?'<br>':'')+x.notions:''))+l('Difficultés',x.difficultes)+l('Préparation',x.preparation)+l('Résolution',x.resolution);
     ch.appendChild(z);t.setAttribute('aria-expanded','true');}
-  window.addEventListener('popstate',function(){var q2=C.params();if(C.fil(q2.f))f=q2.f;d=q2.d||d;v=q2.v||'annee';retour=null;selF.value=f;rendre();});
+  window.addEventListener('popstate',function(ev){if(window.DOCUMENTS&&DOCUMENTS.etape(ev))return;   /* « Précédent » a refermé un document (volet.js) */
+    var q2=C.params();if(C.fil(q2.f))f=q2.f;d=q2.d||d;v=q2.v||'annee';retour=null;selF.value=f;rendre();});
 
   rendre();
   document.documentElement.classList.add('pret');

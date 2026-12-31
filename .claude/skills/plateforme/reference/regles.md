@@ -18,6 +18,7 @@ Elles viennent d'un site construit en près de 400 livraisons ; chacune répond 
 | Tri par **contenu** : ouvrir le document, lire le texte, puis le classer. Un titre de page ment souvent | toi |
 | Un polycopié entier va sur la partie ou le premier chapitre, pas sur toutes les notions ; s'il est long, un lien par partie avec `#page=N` (page du PDF, trouvée par `lire --chercher`) | toi |
 | L'année en cours remplace l'ancienne version d'un cours | toi |
+| Un site qui interdit l'affichage à côté de la page est respecté : nouvel onglet, signe « ↗ » ; ni copie du document, ni détour | moteur |
 
 ## Où les ranger
 

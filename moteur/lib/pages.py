@@ -5,7 +5,9 @@ import json
 import re
 import shutil
 
+from . import affichage
 from .donnees import GABARITS, Erreur, ecrire, lire_json, ecrire_json, lire_texte, slug
+from .liens import adresses
 from .regles import hote
 from .rendu import e, markdown, md_fichier, page, vignettes
 
@@ -17,6 +19,7 @@ TYPES_LIB = {"officiel": ("Concours, examens et institutions", "Ils publient leu
              "video": ("Vidéos", "Chaînes et vidéos d'enseignement."),
              "autre": ("Autres sites", "Recueils, revues et sites associatifs.")}
 
+SIGNE = '<span class="vf-legende">&nbsp;« ↗ » : nouvel onglet.</span>'      # visible seulement quand d'autres documents s'affichent à côté (volet.js)
 TEXTES = {
     "accueil_surtitre": "", "accueil_titre": "Plateformes et outils pour <em>enseigner et apprendre</em>", "accueil_suite": "",
     "accueil_texte": "Ce site recense, par notion du programme et par épreuve, des ressources choisies et des annales de concours.",
@@ -41,8 +44,21 @@ Le **programme par notion** suit le programme officiel, chapitre par chapitre : 
 - Partir d'une question précise : une notion mal comprise, un type d'exercice, une épreuve à préparer.
 - Chercher d'abord dans le cours reçu ; le recensement vient en complément, pas à la place.
 - Traiter un sujet en temps limité avant d'ouvrir le corrigé, puis lire le rapport du jury.
-- Le bouton ☾ / ☀ change le thème. Chaque document s'ouvre dans un nouvel onglet, sur le site qui le publie.
+- Le bouton ☾ / ☀ change le thème.
+
+{{affichage}}
 """
+# ce que vaut {{affichage}} dans une page d'informations
+ONGLET = "Chaque document s'ouvre dans un nouvel onglet, sur le site qui le publie."
+A_COTE = """## Lire un document à côté de la page
+
+Sur un ordinateur, ou une tablette tenue en largeur, un document s'affiche à droite de la page, qui reste à la même ligne.
+
+- Le document suivant prend sa place. Sur un écran large, le premier reste et le second seul est remplacé ; le bouton **Garder** permet d'en ajouter un troisième. Trois documents au plus, dont une seule vidéo.
+- Un corrigé, un rapport ou une vidéo s'ouvre avec l'énoncé de son épreuve.
+- **Replier le site** donne toute la largeur aux documents ; la bande de gauche rend le site. Les barres orange règlent les largeurs, un double clic rend celles d'origine.
+- **Fermer**, **Tout fermer**, la touche Échap ou le bouton « Précédent » du navigateur ramènent à la page.
+- Le signe **↗** annonce un nouvel onglet : le site qui publie le document n'autorise pas cet affichage. Sur téléphone, tous les documents s'ouvrent dans un nouvel onglet."""
 METHODOLOGIE = """titre: Méthodologie
 desc: comment les sources sont choisies et les concordances établies.
 
@@ -68,6 +84,7 @@ class Generateur:
     def __init__(self, projet):
         self.p = projet
         self.site = projet.site()
+        self.cote = self.site.get("affichage") != "onglet"      # documents à côté de la page (volet.js)
         self.t = dict(TEXTES, **self.site.get("textes", {}))
         auto = "sans_notion_auto" in projet.etat()      # rattachements faits par l'outil seul, d'après le vocabulaire : le site le dit
         self.t.setdefault("concordances", "Concordances établies par un programme, d'après le vocabulaire des énoncés" if auto else "Concordances établies par lecture des énoncés, à l'aide d'une intelligence artificielle")
@@ -171,13 +188,24 @@ class Generateur:
         for nom, var, val in (("site", "SITE", site), ("programme", "PROG", prog), ("ressources", "RES", res), ("epreuves", "EP", ep),
                               ("concordances", "CC", cc), ("analyses", "ANA", ana), ("volets", "VOL", {k: v for k, v in self.volets.items() if k in self.ep})):
             self.poser("donnees/%s.js" % nom, "window.%s=%s;\n" % (var, js(val)))
+        if self.cote:
+            self.poser("donnees/affichage.js", "window.AFF=%s;\n" % js(affichage.pour_le_site(self.p, self.site)))
 
     def scripts(self, dernier):
         v = self.site["_v"]
         noms = ["donnees/" + x for x in ("site", "programme", "ressources", "epreuves", "concordances", "analyses", "volets")]
         if dernier == "annales":
             noms.remove("donnees/ressources")
-        return "".join('<script src="%s.js?v=%s"></script>\n' % (n, v) for n in noms + ["js/commun", "js/" + dernier])
+        return "".join('<script src="%s.js?v=%s"></script>\n' % (n, v) for n in noms + ["js/commun", "js/" + dernier]) + self.script_volet()
+
+    def script_volet(self, base=""):
+        """Documents à côté de la page : en dernier, après les programmes de la page."""
+        v = self.site["_v"]
+        return "".join('<script src="%s%s.js?v=%s"></script>\n' % (base, n, v) for n in ("donnees/affichage", "js/volet")) if self.cote else ""
+
+    def fin(self):
+        """Fin des pages fixes (chapitres/, epreuves/)."""
+        return "<script>document.documentElement.classList.add('pret');</script>\n" + self.script_volet("../")
 
     def avert(self):
         return ('<aside class="avert" id="avertUsage" hidden><button class="avert-x" type="button" title="Masquer cet avertissement" aria-label="Masquer cet avertissement">&times;</button>'
@@ -199,7 +227,7 @@ class Generateur:
 %s%s<button type="button" class="prog-off" id="btnEcrits" aria-expanded="false" hidden><span class="lg">Analyse des %s</span><span class="ct">%s</span></button>
 <button type="button" class="prog-off" id="btnOraux" aria-expanded="false" hidden><span class="lg">Synthèse des oraux</span><span class="ct">Oraux</span></button>
 </div></div></div>
-<main class="vive"><div class="legend">%s</div><div id="content"></div><noscript><p>Cette page nécessite JavaScript.</p></noscript></main></div>
+<main class="vive"><div class="legend">%s<span class="vf-legende">↗ nouvel onglet</span></div><div id="content"></div><noscript><p>Cette page nécessite JavaScript.</p></noscript></main></div>
 <aside id="volet" hidden aria-label="Analyse des épreuves"></aside>
 %s""" % (e(t["filiere"]), e(t["domaine"]), '<a class="prog-off" id="versAnnales" href="annales.html">Annales</a>\n' if self.eps else "",
           '<a class="prog-off" id="versChapitres" href="chapitres/index.html"><span class="lg">Annales par chapitre</span><span class="ct">Par chapitre</span></a>\n' if self.conc else "",
@@ -252,6 +280,10 @@ class Generateur:
                 h += '<a class="lnk n-%s" href="%s" target="_blank" rel="noopener"%s>%s</a>' % (k, e(x["url"]), ' title="%s"' % e(x["note"]) if x["note"] else "", e(lib))
         return h
 
+    def tr(self, o):
+        """Début de la ligne d'une épreuve ; data-nom : ce que dit la barre d'un document ouvert à côté."""
+        return '<tr data-nom="%s"%s>' % (e(" · ".join(x for x in (self.titre_ep(o), o["epreuve"]) if x)), ' class="oral"' if o["vue"] == "oraux" else "")
+
     def titre_ep(self, o, annee=True):
         return "%s%s" % (self.bq.get(o["banque"], {}).get("nom", o["banque"]), (" " + o["annee"]) if annee else "")
 
@@ -289,35 +321,35 @@ class Generateur:
                 ans = [o["annee"] for o in L]
                 per = ans[-1] if ans[-1] == ans[0] else "%s-%s" % (ans[-1], ans[0])
                 bqs = ", ".join(dict.fromkeys(self.titre_ep(o, False) for o in L))
-                lig = "".join('<tr><th scope="row">%s</th><td data-l="Épreuve">%s</td><td data-l="Sujet traité">%s</td><td data-l="Documents">%s</td></tr>' % (
-                    e(self.titre_ep(o)), e(o["epreuve"]), e(" ; ".join(dict.fromkeys(x for x in th[o["id"]] if x)) or o["sujet"]), self.boutons(o)) for o in L)
+                lig = "".join('%s<th scope="row">%s</th><td data-l="Épreuve">%s</td><td data-l="Sujet traité">%s</td><td data-l="Documents">%s</td></tr>' % (
+                    self.tr(o), e(self.titre_ep(o)), e(o["epreuve"]), e(" ; ".join(dict.fromkeys(x for x in th[o["id"]] if x)) or o["sujet"]), self.boutons(o)) for o in L)
                 ses = dict.fromkeys((o["banque"], ff, o["annee"]) for o in L if o["vue"] == "ecrits" for ff in self.fils_de(o)[:1])
                 desc = "%s (%s) : %d sujet%s %s portant sur cette notion (%s, %s), avec énoncés%s et corrigés." % (
                     c["titre"], self.dom[d]["nom"], len(L), "s" if len(L) > 1 else "", de, bqs, per, self.rap.replace(" de jury", ""))
                 corps = """<main><section class="ens-panel"><h2>Cours, exercices et vidéos sur cette notion</h2><p>Les ressources rattachées à « %s » sont réunies dans <a href="../notions.html?f=%s&amp;d=%s&amp;c=%s">%s</a> (la page s'ouvre sur cette notion).%s</p></section>
-<section class="ens-panel"><h2>Sujets %s portant sur cette notion</h2><p class="ens-sub">%s ; une erreur reste possible (voir la <a href="../methodologie.html">méthodologie</a>).</p>
+<section class="ens-panel"><h2>Sujets %s portant sur cette notion</h2><p class="ens-sub">%s ; une erreur reste possible (voir la <a href="../methodologie.html">méthodologie</a>).%s</p>
 <table class="ann-table"><thead><tr><th scope="col">%s</th><th scope="col">Épreuve</th><th scope="col">Sujet traité</th><th scope="col">Documents</th></tr></thead><tbody>%s</tbody></table></section>
 %s</main>
 """ % (e(c["titre"]), e(f), e(d), e(cid), e(self.t["p1_nom"]),
-       (" Le chapitre comprend : " + e(" ; ".join(n["titre"] for n in c["notions"][:12])) + ".") if c.get("notions") else "", e(de), e(self.t["concordances"]), "Concours" if de == "de concours" else e(self.t["banque"]), lig,
+       (" Le chapitre comprend : " + e(" ; ".join(n["titre"] for n in c["notions"][:12])) + ".") if c.get("notions") else "", e(de), e(self.t["concordances"]), SIGNE, "Concours" if de == "de concours" else e(self.t["banque"]), lig,
        '<section class="ens-panel"><h2>Ces épreuves, année par année</h2><ul class="year-list">%s</ul></section>\n' % "".join(
            '<li><a href="../%s">%s %s</a></li>' % (e(self.a_ses(b, ff, a)), e(self.bq[b]["nom"]), e(a)) for b, ff, a in ses) if ses else "")
                 ch = self.a_chap(cid)
                 self.poser(ch, page(s, ch, "%s — %s — sujets %s" % (c["titre"], self.dom[d]["nom"], de), corps, desc,
                            self.menu("chap", ("Plateformes", "index.html#annales-par-chapitre", ""), [("↑ Notions", "notions.html", "Remonter à la plateforme")]),
-                           "page", e(("%s · " % self.fil[f]["nom"] if len(self.fil) > 1 else "") + self.dom[d]["nom"]), "<em>%s</em>" % e(c["titre"]), e(desc)))
+                           "page", e(("%s · " % self.fil[f]["nom"] if len(self.fil) > 1 else "") + self.dom[d]["nom"]), "<em>%s</em>" % e(c["titre"]), e(desc), scripts=self.fin()))
             if li:
                 off = (pr.get("officiel") or {}).get("url")
                 index += '<section class="ens-panel" id="a-%s-%s"><h2>%s%s</h2>%s<ul>%s</ul></section>\n' % (
                     e(f), e(d), e(("%s — " % self.fil[f]["nom"] if len(self.fil) > 1 else "") + self.dom[d]["nom"]),
-                    ' <a class="lnk-sec" href="%s" target="_blank" rel="noopener">programme officiel ↗</a>' % e(off) if off else "", "", li)
+                    ' <a class="lnk-sec" href="%s" target="_blank" rel="noopener" title="Programme officiel — %s">programme officiel <span class="po-ext">↗</span></a>' % (e(off), e(("%s · " % self.fil[f]["nom"] if len(self.fil) > 1 else "") + self.dom[d]["nom"])) if off else "", "", li)
         self.nb_chapitres = total
         ch = "chapitres/index.html"
         self.poser(ch, page(s, ch, "Annales par chapitre du programme — %s" % s["nom"],
                    '<main><div class="intro-notion"><p>Une fiche par chapitre du programme : elle réunit les sujets %s qui portent sur ce chapitre. %s ; une erreur reste possible (voir la <a href="../methodologie.html">méthodologie</a>). Pour les cours, exercices et vidéos, voir <a href="../notions.html">%s</a>.</p></div>%s</main>\n' % (e(de), e(self.t["concordances"]), e(self.t["p1_nom"]), index),
                    "Sujets %s classés par chapitre du programme." % de,
                    self.menu("chap", ("Plateformes", "index.html#annales-par-chapitre", ""), [("↑ Notions", "notions.html", "")]),
-                   "page", "Programme officiel", "<em>Annales</em> par chapitre du programme", e("%d fiches de chapitre, %d rattachements d'épreuves." % (total, len(self.conc)))))
+                   "page", "Programme officiel", "<em>Annales</em> par chapitre du programme", e("%d fiches de chapitre, %d rattachements d'épreuves." % (total, len(self.conc))), scripts=self.fin()))
 
     # ── annales par filière et année ──
     def pages_epreuves(self):
@@ -361,15 +393,15 @@ class Generateur:
                             e(self.chap[c]["filiere"]), e(d), e(c), e(self.chap[c]["titre"]), e(self.a_chap(c))) for c in nots[d])) for d in self.ordre_dom if d in nots)
                     suj = any(o["sujet"] for o in L)
                     corps = """<main><section class="ens-panel"><h2>Épreuves%s</h2><table class="ann-table"><thead><tr><th scope="col">Épreuve</th><th scope="col">Domaine</th>%s<th scope="col">Documents</th></tr></thead><tbody>%s</tbody></table>
-<p class="ens-sub">Les documents s'ouvrent sur les sites qui les publient.</p></section>
+<p class="ens-sub">%s</p></section>
 %s<section class="ens-panel"><h2>Autres sessions</h2><ul class="year-list">%s</ul></section></main>
-""" % (self.ecr, '<th scope="col">Sujet</th>' if suj else "", "".join('<tr><th scope="row"><a href="../annales.html?f=%s&amp;d=%s&amp;e=%s">%s</a></th><td data-l="Domaine">%s</td>%s<td data-l="Documents">%s</td></tr>' % (
-                        e(f), e((self.doms_de(o) or [""])[0]), e(o["id"]), e(o["epreuve"] or self.bq[b]["nom"]), e(", ".join(self.dom[d].get("moyen") or self.dom[d]["nom"] for d in self.doms_de(o))), '<td data-l="Sujet">%s</td>' % e(o["sujet"]) if suj else "", self.boutons(o)) for o in L),
+""" % (self.ecr, '<th scope="col">Sujet</th>' if suj else "", "".join('%s<th scope="row"><a href="../annales.html?f=%s&amp;d=%s&amp;e=%s">%s</a></th><td data-l="Domaine">%s</td>%s<td data-l="Documents">%s</td></tr>' % (
+                        self.tr(o), e(f), e((self.doms_de(o) or [""])[0]), e(o["id"]), e(o["epreuve"] or self.bq[b]["nom"]), e(", ".join(self.dom[d].get("moyen") or self.dom[d]["nom"] for d in self.doms_de(o))), '<td data-l="Sujet">%s</td>' % e(o["sujet"]) if suj else "", self.boutons(o)) for o in L), ("Les documents restent sur les sites qui les publient ; sur un ordinateur, ils s'affichent à droite de la page." if self.cote else "Les documents s'ouvrent sur les sites qui les publient.") + SIGNE,
                        '<section class="ens-panel"><h2>Notions du programme abordées</h2><p class="ens-sub">%s (voir la <a href="../methodologie.html">méthodologie</a>).</p>%s</section>\n' % (e(self.t["concordances"]), h_not) if h_not else "",
                        "".join('<li><a href="%s">%s</a></li>' % (e(self.a_ses(b, f, x).split("/")[-1]), e(x)) for x in ans if x != a) or "<li>—</li>")
                     desc = "Épreuves%s %s %s : %s. Énoncés%s et corrigés." % (self.ecr, nb, a, ", ".join(o["epreuve"] for o in L)[:180], self.rap)
                     self.poser(ch, page(s, ch, "Annales %s %s" % (nb, a), corps, desc, self.menu("ep", ret, [("↑ Annales", "annales.html", "Remonter à la plateforme")]),
-                               "page", '<a href="%s">%s</a> · %s' % (e(hub.split("/")[-1]), e(nb), e(a)), "<em>Annales %s %s</em>" % (e(nb), e(a)), e(desc)))
+                               "page", '<a href="%s">%s</a> · %s' % (e(hub.split("/")[-1]), e(nb), e(a)), "<em>Annales %s %s</em>" % (e(nb), e(a)), e(desc), scripts=self.fin()))
                 # page de banque : épreuve par épreuve
                 fam = {}
                 for a in ans:
@@ -378,11 +410,11 @@ class Generateur:
                 cle = {n: (min([self.ordre_dom.index(d) for d in self.doms_de(L[0])] or [9]), -int(L[0]["annee"])) for n, L in fam.items()}
                 corps = "<main>" + "".join(
                     '<section class="ens-panel" id="a-%s"><h2>%s</h2><table class="ann-table"><thead><tr><th scope="col">Session</th>%s<th scope="col">Documents</th></tr></thead><tbody>%s</tbody></table></section>\n' % (
-                        slug(n), e(n), '<th scope="col">Sujet</th>' if any(o["sujet"] for o in fam[n]) else "", "".join('<tr><th scope="row"><a href="%s">%s</a></th>%s<td data-l="Documents">%s</td></tr>' % (
-                            e(self.a_ses(b, f, o["annee"]).split("/")[-1]), e(o["annee"]), '<td data-l="Sujet">%s</td>' % e(o["sujet"]) if any(y["sujet"] for y in fam[n]) else "", self.boutons(o)) for o in fam[n])) for n in sorted(fam, key=lambda n: cle[n])) + "</main>\n"
+                        slug(n), e(n), '<th scope="col">Sujet</th>' if any(o["sujet"] for o in fam[n]) else "", "".join('%s<th scope="row"><a href="%s">%s</a></th>%s<td data-l="Documents">%s</td></tr>' % (
+                            self.tr(o), e(self.a_ses(b, f, o["annee"]).split("/")[-1]), e(o["annee"]), '<td data-l="Sujet">%s</td>' % e(o["sujet"]) if any(y["sujet"] for y in fam[n]) else "", self.boutons(o)) for o in fam[n])) for n in sorted(fam, key=lambda n: cle[n])) + "</main>\n"
                 desc = "Toutes les épreuves%s %s (%s), épreuve par épreuve : énoncés%s et corrigés." % (self.ecr, nb, per, self.rap)
                 self.poser(hub, page(s, hub, "Annales %s (%s)" % (nb, per), corps, desc, self.menu("ep", ret, [("↑ Annales", "annales.html", "")]),
-                           "page", e("%s · %s" % (nb, per)), "<em>Annales %s</em>" % e(nb), e(desc)))
+                           "page", e("%s · %s" % (nb, per)), "<em>Annales %s</em>" % e(nb), e(desc) + SIGNE, scripts=self.fin()))
             idx += '<section class="ens-panel" id="a-%s">%s%s</section>\n' % (e(f), "<h2>%s</h2>" % e(nf) if nf else "", bloc)
         ch = "epreuves/index.html"
         self.poser(ch, page(s, ch, "%s par année — %s" % (self.t["p2_nom"], s["nom"]), '<main><div class="intro-notion"><p>Une page par session et une page par %s, épreuve par épreuve. Pour chercher par notion%s, voir <a href="../annales.html">%s</a>.</p></div>%s</main>\n' % (e(self.t["banque"].lower()), " ou consulter les oraux" if any(o["vue"] == "oraux" for o in self.ep.values()) else "", e(self.t["p2_nom"]), idx),
@@ -398,7 +430,7 @@ class Generateur:
             for f in sorted(d.glob("*.md")):
                 textes[f.stem] = lire_texte(f)
         for k, t in textes.items():
-            tete, corps = md_fichier(t)
+            tete, corps = md_fichier(t.replace("{{affichage}}", A_COTE if self.cote else ONGLET))
             self.infos.append(dict(tete, id=k, corps=corps, titre=tete.get("titre", k), desc=tete.get("desc", "")))
         rang = {"utilisation": 0, "methodologie": 1}
         self.infos.sort(key=lambda i: (float(i.get("ordre", rang.get(i["id"], 5))), i["titre"]))
@@ -630,6 +662,8 @@ class Generateur:
 
     # ── tout ──
     def tout(self):
+        if self.cote:
+            affichage.relever(self.p, self.p.liens(), adresses(self.p))
         ver = hashlib.md5()
         for f in sorted((GABARITS / "js").glob("*.js")) + sorted((GABARITS / "css").glob("*.css")):
             ver.update(f.read_bytes())
@@ -654,7 +688,7 @@ class Generateur:
         coul = "#c8401a"
         self.poser("favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="%s"/><text x="32" y="45" font-family="Georgia,serif" font-size="38" font-weight="700" text-anchor="middle" fill="#fff">%s</text></svg>\n' % (coul, e(self.site["nom"][:1].upper())))
         for f in (GABARITS / "js").glob("*.js"):
-            if f.name == "qcm.js" and not self.qcm or f.name == "labos.js" and not self.labos:
+            if f.name == "qcm.js" and not self.qcm or f.name == "labos.js" and not self.labos or f.name == "volet.js" and not self.cote:
                 continue
             self.poser("js/" + f.name, f.read_text(encoding="utf-8"))
         self.poser("css/plateforme.css", (GABARITS / "css" / "plateforme.css").read_text(encoding="utf-8"))

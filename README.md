@@ -14,6 +14,7 @@ Il reprend la structure de **[MPCI Lab](https://enseignantpostbac.nexgate.ch)**,
 |---|---|
 | Programme par notion | le programme officiel, chapitre par chapitre ; cours, fiches, exercices, vidéos |
 | Annales des examens et concours | une ligne par épreuve : énoncé, corrigé, rapport du jury ; écrits, oraux, classement par notion |
+| Lecture à côté de la page | sur ordinateur et tablette, le document cliqué s'affiche à droite du site ; jusqu'à trois ensemble : énoncé, corrigé, vidéo |
 | Analyse des épreuves | chapitres les plus présents, conseils et erreurs relevés par les jurys |
 | Annales par chapitre, par filière et année | pages fabriquées d'elles-mêmes |
 | Outils | chronologies, cartes de mémorisation, graphiques à curseurs, dissertation guidée |
@@ -24,6 +25,10 @@ Il reprend la structure de **[MPCI Lab](https://enseignantpostbac.nexgate.ch)**,
 | Programme par notion | Analyse des épreuves | QCM |
 |---|---|---|
 | ![Programme par notion](captures/3-notions.png) | ![Analyse des épreuves écrites](captures/4-annales-analyse.png) | ![QCM](captures/5-qcm.png) |
+
+![Un sujet et son corrigé ouverts à côté du site](captures/9-documents.png)
+
+Les documents restent sur les sites qui les publient. Le contrôle des liens relève ceux qui acceptent cet affichage : 71 % des documents de l'exemple CAP, 78 % de l'exemple ECG. Les autres s'ouvrent dans un nouvel onglet, signalé par « ↗ ».
 
 Le site est fait de pages ordinaires : il s'ouvre d'un double-clic, se met en ligne chez n'importe quel hébergeur, s'affiche sur téléphone, en thème clair ou sombre.
 

@@ -108,6 +108,8 @@ def c_controler(a):
 
 def montrer_liens(r):
     dire("%d adresses, %d contrôlées en %d s : %s" % (r["total"], r["controles"], r["secondes"], ", ".join("%s %d" % x for x in sorted(r["compte"].items()))))
+    if r["affichage"] is not None:
+        dire("  s'affichent à côté de la page : %d ; les autres, dans un nouvel onglet" % r["affichage"])
     for u, x, ou in r["ennuis"]:
         dire("  %-14s %s%s   [%s]" % (x["verdict"], u, " → " + x["final"] if x.get("final") and x["verdict"] in ("http", "connexion", "page") else "", ", ".join(ou[:3]) + (" " + str(x.get("code") or x.get("erreur", "")))))
 
@@ -117,7 +119,7 @@ def c_liens(a):
     if a.url:
         r = controler(None, urls=a.url)
         for u, x in r["tous"].items():
-            dire("%-14s %s  %s %s" % (x["verdict"], u, x.get("code") if x["verdict"] != "ok" else x.get("type", ""), x.get("titre", "") or x.get("erreur", "")))
+            dire("%-14s %s  %s %s%s" % (x["verdict"], u, x.get("code") if x["verdict"] != "ok" else x.get("type", ""), x.get("titre", "") or x.get("erreur", ""), "  [nouvel onglet]" if x.get("cadre") == "non" else ""))
         return
     if a.fichier:
         urls = [x.strip() for x in Path(a.fichier).read_text(encoding="utf-8-sig").split("\n") if x.strip().startswith("https://")]

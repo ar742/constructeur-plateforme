@@ -20,4 +20,6 @@ Par chapitre, dans l'ordre du programme :
 4. Repère : 5 à 15 liens par chapitre, de natures variées. Au-delà, garder les meilleurs.
 5. `liens --url …` sur les nouvelles adresses, puis `ajouter ressources <fichier.tsv>` (sans doublon, adresses interdites refusées). Écrire directement dans le tableau marche aussi : `verifier` contrôle les mêmes règles.
 
-À la fin de chaque matière : `verifier`, `generer`, une phrase de bilan. Puis `manques` pour les trous : une seconde recherche ciblée par notion vide ; toujours rien : la laisser vide.
+Nommer un corrigé comme son énoncé quand l'épreuve en a plusieurs (« Énoncé 2 », « Corrigé 2 » ; « TD 3 », « TD 3 — corrigé ») : le site les ouvre alors ensemble, à côté de la page.
+
+À la fin de chaque matière : `liens` (il relève aussi quels sites acceptent cet affichage), `verifier`, `generer`, une phrase de bilan. Puis `manques` pour les trous : une seconde recherche ciblée par notion vide ; toujours rien : la laisser vide.

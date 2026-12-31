@@ -20,7 +20,8 @@ Tout est dans `projets/<nom>/donnees/`, y compris les sous-dossiers `programme/`
 - `domaines` : les matières. `filieres` (facultatif) : les seules filières où la matière est enseignée, `["ECT"]`. `icone` : balance, courbe, globe, livre, colonne, bulle, plume, cloche, atome, hexagone, arbre, croix, tete, etoile, et pour les métiers toque, outil, ciseaux, fleur, ancre, maison, voiture, panier, eclair, goutte, route, flocon (absente : livre). Au-delà de huit matières dans une filière, le menu passe en grille.
 - `couleur` d'une banque : vert, bleu, rouge, violet, orange, rose, olive, petrole, brun, ardoise, encre, gris. Types de ressources : accent, green, bleu, petrole, violet, gold, rouge.
 - Mots adaptés au domaine par `textes` : `filiere`, `domaine`, `banque` (« Parcours », « Métier », « Origine »…), `vue_ecrits` (« Épreuves » au lieu d'« Écrits »), `sujets_de` (« d'examen » au lieu de « de concours »), `concordances` (comment les épreuves ont été rattachées aux chapitres ; par défaut, le moteur l'écrit selon que le rattachement est automatique ou non).
-- `polices` : `google` ou `systeme` (rien n'est chargé ailleurs).
+- `polices` : `google` ou `systeme` (rien n'est chargé ailleurs ; sur iPad et Android, les PDF s'ouvrent alors dans un onglet, car leur affichage à côté de la page passe par le lecteur de Google).
+- `affichage` : `cote` (par défaut : sur ordinateur et tablette, les documents s'affichent à droite de la page) ou `onglet` (toujours un nouvel onglet).
 
 ## `programme/<filiere>--<domaine>.json`
 
@@ -43,13 +44,17 @@ Champ facultatif `"mots"` d'un chapitre : mots clés qui aident le tri sans Clau
 | `calendrier.tsv` | banque, evenement, debut, fin, url, note | dates AAAA-MM-JJ, officielles seulement |
 | `ecartes.tsv` | url, raison | adresses qui ne doivent jamais revenir |
 
+## `affichage.json`
+
+Quels sites acceptent que leurs documents s'affichent à côté de la page. Écrit par `liens` et `hebdo`, jamais à la main, sauf `onglet` : les noms de sites à toujours ouvrir dans un nouvel onglet, `["www.exemple.fr"]`. `sites` : `tout`, `pdf` (ses PDF seulement), `pages` ou `aucun` ; `oui`, `non` : adresses qui font exception à la règle de leur site. Un site absent de la liste s'ouvre dans un nouvel onglet.
+
 ## Un exemple ou un catalogue
 
 `exemples/<id>/catalogue.json` (ou `catalogue/<id>/`) le rend reconnaissable par l'état des lieux : `nom`, `note`, `reconnaitre` (mots qui le désignent, séparés par une espace, tirets dans les expressions), et `communs` (facultatif : `id` des matières communes à toutes les spécialités). Avec `communs`, nommer une spécialité (« CAP boulanger ») ne garde qu'elle et les matières communes, avec leurs liens, épreuves, QCM et calendrier.
 
 ## Textes et outils
 
-- `infos/<id>.md` : page d'informations. En-têtes `titre:`, `desc:`, `surtitre:`, `menu:`, `ordre:`, ligne vide, puis du texte (`##`, `-`, `**gras**`, `[lien](https://…)`, `{{calendrier}}`). « Bien utiliser » et « Méthodologie » sont fournies ; un fichier `utilisation.md` ou `methodologie.md` les remplace.
+- `infos/<id>.md` : page d'informations. En-têtes `titre:`, `desc:`, `surtitre:`, `menu:`, `ordre:`, ligne vide, puis du texte (`##`, `-`, `**gras**`, `[lien](https://…)`, `{{calendrier}}`, `{{affichage}}` : comment s'ouvrent les documents). « Bien utiliser » et « Méthodologie » sont fournies ; un fichier `utilisation.md` ou `methodologie.md` les remplace.
 - `analyses/<filiere>--<domaine>--ecrits.json` (ou `--oraux`) : `{"texte": "…", "conseils": [{"titre", "texte", "epreuves": ["id"]}], "erreurs": ["…"], "banques": {"BCE": "…"}}`. Les parts de chapitres et le tableau par banque sont calculés.
 - `volets.json` : `{"id d'épreuve": {"sujet", "notions", "difficultes", "preparation", "resolution"}}`, une ou deux phrases chacun ; champ inutile : absent.
 - `qcm/<domaine>--<groupe>--<n>.txt`, un fichier par lot ; `<domaine>` est l'`id` du domaine, le reste sert à ranger les lots dans l'ordre (`ESH--1-fondements--1.txt`). Le titre affiché vient des en-têtes `titre:` et `groupe:`.

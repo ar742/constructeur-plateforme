@@ -226,10 +226,11 @@ class Ecrans(EcranDomaine):
             '<label>Concours ou banques d\'épreuves <span class="x">— un par ligne : nom | adresse officielle (https)</span></label>%s'
             '<label>Types de documents <span class="x">— un par ligne ; l\'outil ajoute lui-même ceux qu\'il rencontre</span></label>%s'
             '<label>Adresse future du site <span class="x">— facultatif, en https ; sert au plan du site pour les moteurs de recherche</span></label>%s'
-            '<label style="font-weight:400"><input type="checkbox" name="systeme" value="1"%s> polices de caractères de l\'ordinateur (sans cela, elles viennent de Google)</label>' % (
+            '<label style="font-weight:400"><input type="checkbox" name="systeme" value="1"%s> polices de caractères de l\'ordinateur (sans cela, elles viennent de Google)</label>'
+            '<label style="font-weight:400"><input type="checkbox" name="onglet" value="1"%s> toujours ouvrir les documents dans un nouvel onglet (sans cela, sur ordinateur, ils s\'affichent à droite de la page quand leur site l\'autorise)</label>' % (
                 texte("nom", s.get("nom", ""), "Prépa ECG — économie et géopolitique"), texte("accueil", html.unescape(re.sub("<[^>]+>", "", s.get("textes", {}).get("accueil_titre", ""))), "Concours des écoles de commerce"),
                 zone("filieres", fl, "ECG, 1re année | ECG 1\nECG, 2e année | ECG 2 | ECG 1"), zone("domaines", dl, "Économie, sociologie et histoire | ESH"),
-                zone("banques", bl, "BCE | https://www.concours-bce.com/"), zone("types", tl), texte("adresse", s.get("adresse", ""), "https://…", "url"), " checked" if s.get("polices") == "systeme" else ""), "Enregistrer le plan", "plan"))
+                zone("banques", bl, "BCE | https://www.concours-bce.com/"), zone("types", tl), texte("adresse", s.get("adresse", ""), "https://…", "url"), " checked" if s.get("polices") == "systeme" else "", " checked" if s.get("affichage") == "onglet" else ""), "Enregistrer le plan", "plan"))
 
     def post_plan(self, q):
         if q["action"] == "catalogue":
@@ -246,6 +247,7 @@ class Ecrans(EcranDomaine):
         if s["adresse"] and not re.fullmatch(r"https://[\w.-]+\.\w+(/[\w./-]*)?", s["adresse"]):
             raise Erreur("Adresse du site à corriger (https://…) : %s" % s["adresse"])
         s["polices"] = "systeme" if q.get("systeme") else "google"
+        s["affichage"] = "onglet" if q.get("onglet") else "cote"
 
         def refaire(cle, texte_, champs, defaut):
             avant, pris, out = {x["nom"]: x for x in s.get(cle, [])}, set(), []

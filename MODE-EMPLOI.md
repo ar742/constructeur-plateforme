@@ -119,6 +119,19 @@ Pour sauvegarder un site : copier son dossier, `projets/nom-du-site`, sur une cl
 
 **Voir** : `DEMARRER.bat`, puis « Voir le site ». Ou ouvrir `projets/nom-du-site/site/index.html` d'un double-clic.
 
+**Les documents à côté de la page.** Sur un ordinateur, ou une tablette tenue en largeur, un clic sur un document l'affiche à droite du site, qui reste à la même ligne.
+
+| Geste | Effet |
+|---|---|
+| Cliquer sur un autre document | il prend la place du premier ; sur un écran large, le premier reste et le second seul est remplacé |
+| **Garder** | le prochain clic ajoute un document (trois au plus, dont une vidéo) |
+| Corrigé, rapport, vidéo d'une épreuve | s'ouvre avec l'énoncé |
+| **Replier le site** | les documents prennent toute la largeur ; la bande de gauche rend le site |
+| Barres orange | règlent les largeurs ; double clic : largeurs d'origine |
+| **Fermer**, **Tout fermer**, Échap, « Précédent » | retour à la page |
+
+Le signe « ↗ » annonce un nouvel onglet : le site du document interdit cet affichage, et l'outil respecte ce choix. C'est le contrôle des liens qui le relève : **le lancer au moins une fois**, sinon la plupart des documents s'ouvrent dans un nouvel onglet. Sur téléphone, rien ne change : un document, un onglet. Pour s'en passer tout à fait : case « toujours ouvrir les documents dans un nouvel onglet », écran **Plan**.
+
 **Corriger sans Claude** : écran **Liens** du questionnaire pour un lien, **Programmes** pour un chapitre, **Plan** pour les matières et les concours.
 
 **Corriger avec Claude** : le lui dire, simplement.
@@ -133,7 +146,7 @@ Les commandes, pour qui préfère s'en servir directement :
 |---|---|
 | `py -3 -X utf8 moteur/plateforme.py etat -p nom-du-site` | où en est le site |
 | `py -3 -X utf8 moteur/plateforme.py generer -p nom-du-site` | refaire les pages |
-| `py -3 -X utf8 moteur/plateforme.py liens -p nom-du-site` | contrôler les liens |
+| `py -3 -X utf8 moteur/plateforme.py liens -p nom-du-site` | contrôler les liens et relever ceux qui s'affichent à côté de la page (puis `generer`) |
 | `py -3 -X utf8 moteur/plateforme.py exporter -p nom-du-site` | tout vérifier et préparer l'archive |
 
 ## 7. Mettre en ligne
@@ -173,6 +186,7 @@ Le contrôle seul peut se lancer tous les lundis : la commande `hebdo` affiche l
 | Certains domaines ont peu de documents libres | droit et médecine : beaucoup de contenus payants ; métiers du bâtiment, carrosserie, maroquinerie : presque aucun cours en ligne, parfois aucun sujet officiel ; le site sera plus court |
 | Certains sites refusent les robots (la Cour de cassation, ou la BCE après beaucoup de demandes) | l'outil n'insiste pas et en dresse la liste, écran **Recherche** : y choisir ses liens soi-même. Il ne contrôle pas plus de 200 liens d'un même site à la fois : relancer le contrôle pour les suivants |
 | Un catalogue vieillit | le programme de khâgne et le thème de culture générale des prépas commerciales changent chaque année : ceux fournis valent pour la session 2027 |
+| Certains sites interdisent d'afficher leurs documents à côté de la page (Ecricome, HEC, Éduscol STI pour ses pages…) | ils s'ouvrent dans un nouvel onglet, avec le signe « ↗ » |
 | Les sujets anciens sont parfois des images | intitulé à recopier à la main |
 | Les courriels ne sont pas envoyés | les modèles sont dans `courriels`, à relire et à envoyer soi-même |
 
@@ -187,6 +201,9 @@ Le contrôle seul peut se lancer tous les lundis : la commande `hebdo` affiche l
 | « Export refusé » | l'outil dit quelle règle n'est pas respectée : demander à Claude de corriger |
 | Beaucoup de liens en « panne » | connexion coupée, ou antivirus : réessayer plus tard |
 | Le site affiché n'a pas changé | recharger la page avec Ctrl + F5 |
+| Aucun document ne s'affiche à côté de la page | écran **Liens**, « Contrôler tous les liens », puis « voir le site ». Il faut aussi une fenêtre assez large (plus de la moitié d'un écran d'ordinateur) |
+| Un document reste vide à côté de la page | son site a changé de règle : lien « ↗ » en haut du document ; le prochain contrôle des liens le relèvera |
+| Les vidéos s'ouvrent dans un onglet quand le site est ouvert d'un double-clic | YouTube l'exige ; elles s'affichent à côté de la page par « Voir le site », ou une fois en ligne |
 | La recherche propose trop de documents sans rapport | retirer le site en cause à l'écran **Sites**, écarter le reste |
 | L'état des lieux n'affiche pas de chiffres | le service public de données ne répond pas : bouton « Refaire l'état des lieux », ou continuer sans |
 | « La page avait expiré » | l'outil a été relancé entre-temps : recommencer la dernière saisie |

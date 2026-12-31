@@ -11,3 +11,5 @@ Le **programme par notion** suit les programmes et référentiels officiels, mat
 - Traiter un sujet en temps limité avant d'ouvrir le corrigé.
 - Vérifier l'année : plusieurs diplômes ont été rénovés, et un sujet d'ancien référentiel ne suit plus le déroulement de l'épreuve actuelle.
 - Le dernier mot revient aux professeurs, au maître d'apprentissage et au règlement d'examen.
+
+{{affichage}}

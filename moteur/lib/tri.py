@@ -10,6 +10,7 @@ import re
 import urllib.parse
 
 from . import liens as mod_liens
+from .affichage import en_pdf
 from .classer import Classeur, Matieres, epreuve_devinee, mots, nature_devinee, sans_accents
 from .donnees import VERROU, ecrire_json, lire_json, slug
 from .regles import hote
@@ -480,15 +481,17 @@ class Tri:
                     annales.append((u, x, c))
         p.changer_candidats({u: d for u, d in fait.items()})
         self.rang("", "")
-        # chaque lien rangé est ouvert une fois
+        # chaque lien rangé est ouvert une fois ; ceux que l'exploration vient de lire, un par site et par genre : le site accepte-t-il l'affichage à côté de la page ?
         a_voir = [u for u, _ in ranges] + [u for u, _, _ in annales]
         verd, n = {}, 0
         par_hote = collections.defaultdict(list)
-        cand = p.candidats()
+        cand, genres = p.candidats(), set()
         for u in a_voir:
-            if cand.get(u, {}).get("ouvert"):      # l'exploration vient de le lire
+            genre = (hote(u), en_pdf(u))
+            if cand.get(u, {}).get("ouvert") and genre in genres:
                 verd[u] = {"verdict": "ok", "code": 200}
             else:
+                genres.add(genre)
                 par_hote[hote(u)].append(u)
         a_voir = [u for L2 in par_hote.values() for u in L2]
 
